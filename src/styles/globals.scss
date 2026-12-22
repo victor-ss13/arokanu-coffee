@@ -82,6 +82,10 @@ img {
   padding-inline: var(--gutter);
 }
 
+.section {
+  padding-block: var(--section-pad);
+}
+
 // Off screen until it receives focus
 .skip-link {
   @include tap-target;

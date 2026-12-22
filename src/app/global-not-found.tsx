@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { RootDocument } from "@/components/RootDocument";
 import { locales, rootLocale } from "@/i18n/locales";
+import { PageShell } from "@/components/PageShell";
 
 const { dict, htmlLang } = locales[rootLocale];
 
@@ -11,13 +12,14 @@ export const metadata: Metadata = { title: dict.notFound.metaTitle };
 export default function GlobalNotFound() {
   return (
     <RootDocument lang={htmlLang} skipLabel={dict.a11y.skipToContent}>
-      <main id="main" className="container">
-        <p>{dict.demoNotice}</p>
-        <h1>{dict.notFound.title}</h1>
-        <p>{dict.notFound.text}</p>
-        {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- <Link> here would also send JavaScript to the home page */}
-        <a href="/">{dict.notFound.home}</a>
-      </main>
+      <PageShell locale={rootLocale}>
+        <div className="container section">
+          <h1>{dict.notFound.title}</h1>
+          <p>{dict.notFound.text}</p>
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- <Link> here would also send JavaScript to the home page */}
+          <a href="/">{dict.notFound.home}</a>
+        </div>
+      </PageShell>
     </RootDocument>
   );
 }

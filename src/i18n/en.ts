@@ -6,11 +6,36 @@ const meta: Record<PageKey, { title: string; description: string }> = {
     title: "Arokanu Coffee: green coffee from Kainantu, Papua New Guinea",
     description: "Green coffee processed in Kainantu and prepared for export. A fictional company.",
   },
+  coffees: {
+    title: "Coffees: Arokanu Coffee",
+    description: "Example lots of green coffee from a fictional exporter in Kainantu.",
+  },
+  origin: {
+    title: "Origin: Arokanu Coffee",
+    description: "Where coffee grows near Kainantu, Papua New Guinea, and how it is processed.",
+  },
+  quality: {
+    title: "Quality & Export: Arokanu Coffee",
+    description: "How green coffee is graded and prepared for export from Papua New Guinea.",
+  },
+  request: {
+    title: "Request a sample: Arokanu Coffee",
+    description: "Sample and quote requests for a fictional green coffee exporter.",
+  },
+};
+
+const nav: Record<PageKey, string> = {
+  home: "Home",
+  coffees: "Coffees",
+  origin: "Origin",
+  quality: "Quality & Export",
+  request: "Request a sample",
 };
 
 // Every visible or spoken text lives here, never inside a component.
 export const en = {
   meta,
+  nav,
   a11y: {
     skipToContent: "Skip to content",
   },
@@ -19,6 +44,7 @@ export const en = {
     title: "From the highlands to your roastery.",
     text: "Green coffee processed in Kainantu and prepared for export.",
   },
+  placeholder: "This page is still being built.",
   notFound: {
     metaTitle: "Page not found: Arokanu Coffee",
     title: "This page isn't here.",
