@@ -84,18 +84,20 @@ async function centerOn(source, center, aspect) {
     .toBuffer();
 }
 
-// Crop only, no resize, so it never upscales
+// Crop, then optionally shrink to `resize`; it never upscales.
+// `left` places the crop; without it, the crop is centered
 async function portraitCrop(source, photo, outputDir) {
   const meta = await sharp(source).metadata();
-  const { width, quality } = photo.portrait;
-  if (width > meta.width) {
-    throw new Error(
-      `${photo.name}: portrait width ${width} is larger than the photo ${meta.width}`,
-    );
+  const { width, quality, resize = width } = photo.portrait;
+  const left = photo.portrait.left ?? Math.round((meta.width - width) / 2);
+  if (left < 0 || left + width > meta.width) {
+    throw new Error(`${photo.name}: the portrait crop does not fit in the photo ${meta.width}`);
   }
-  const target = path.join(outputDir, `${photo.name}-portrait-${width}.webp`);
+  if (resize > width) throw new Error(`${photo.name}: portrait resize would upscale`);
+  const target = path.join(outputDir, `${photo.name}-portrait-${resize}.webp`);
   const info = await sharp(source)
-    .extract({ left: Math.round((meta.width - width) / 2), top: 0, width, height: meta.height })
+    .extract({ left, top: 0, width, height: meta.height })
+    .resize({ width: resize })
     .webp({ quality, effort: 6 })
     .toFile(target);
 
@@ -108,9 +110,12 @@ async function processPhoto(photo, config) {
 
   // Apply the EXIF orientation first, so angle, center and crops refer to the upright photo
   let source = await sharp(original).rotate().png().toBuffer();
-  const { width, height } = await sharp(source).metadata();
   if (photo.angle) source = await straighten(source, photo.angle);
-  if (photo.center) source = await centerOn(source, photo.center, width / height);
+  if (photo.crop) source = await sharp(source).extract(photo.crop).png().toBuffer();
+  if (photo.center) {
+    const { width, height } = await sharp(source).metadata();
+    source = await centerOn(source, photo.center, width / height);
+  }
 
   // File names carry the REAL generated width, so srcset is exact after a crop
   const { width: sourceWidth } = await sharp(source).metadata();
@@ -122,7 +127,7 @@ async function processPhoto(photo, config) {
     // Without keepMetadata()/withMetadata(), sharp copies no metadata
     const info = await sharp(source)
       .resize({ width: targetWidth })
-      .webp({ quality: config.quality })
+      .webp({ quality: photo.quality ?? config.quality })
       .toFile(target);
 
     await assertClean(target);
