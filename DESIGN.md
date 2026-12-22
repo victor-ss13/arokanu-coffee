@@ -1,0 +1,324 @@
+---
+# These values are the source of src/styles/_tokens.scss. Keep both in step.
+name: "Arokanu Coffee"
+description: "Fictional exporter of green coffee from Kainantu, Papua New Guinea: dark highland opening, warm paper below, trade data in plain sight"
+colors:
+  bg: "#F6F0E1"
+  surface: "#FFFDF7"
+  surface-strong: "#E3D3AE"
+  text: "#10292B"
+  muted: "#4B5F5E"
+  accent: "#7A4F12"
+  accent-hover: "#5E3B0C"
+  line: "#DDD3BC"
+  line-strong: "#66736F"
+  focus: "#10292B"
+colors-dark:
+  bg: "#10292B"
+  surface: "#1B3A3C"
+  text: "#EDF3F1"
+  muted: "#A9C0BC"
+  accent: "#F2B84B"
+  accent-hover: "#FFCF78"
+  line: "#2F4D4E"
+  line-strong: "#7F9A96"
+  focus: "#EDF3F1"
+typography:
+  h1:
+    fontFamily: "Newsreader"
+    fontSize: "clamp(min(2.75rem, 14vw), 6.6667vw, 6rem)"
+    fontWeight: "400"
+    lineHeight: "1.02"
+    letterSpacing: "-0.025em"
+  display:
+    fontFamily: "Newsreader"
+    fontSize: "clamp(min(2.75rem, 14vw), 5.5556vw, 5rem)"
+    fontWeight: "400"
+    lineHeight: "1.02"
+    letterSpacing: "-0.0225em"
+  h2:
+    fontFamily: "Newsreader"
+    fontSize: "clamp(min(2.375rem, 11vw), 3.3334vw, 3rem)"
+    fontWeight: "400"
+    lineHeight: "1.05"
+    letterSpacing: "-0.015em"
+  h3:
+    fontFamily: "Newsreader"
+    fontSize: "clamp(min(1.875rem, 9vw), 2.5vw, 2.25rem)"
+    fontWeight: "400"
+    lineHeight: "1.1"
+    letterSpacing: "-0.01em"
+  figure:
+    fontFamily: "Newsreader"
+    fontSize: "clamp(min(1.375rem, 7vw), 2.0834vw, 1.875rem)"
+    fontWeight: "400"
+    lineHeight: "1.2"
+  price:
+    fontFamily: "Hanken Grotesk"
+    fontSize: "min(1.375rem, 7vw)"
+    fontWeight: "600"
+    lineHeight: "1.3"
+  body:
+    fontFamily: "Hanken Grotesk"
+    fontSize: "1.125rem"
+    fontWeight: "400"
+    lineHeight: "1.5"
+  label:
+    fontFamily: "Hanken Grotesk"
+    fontSize: "1rem"
+    fontWeight: "500"
+    lineHeight: "1.3"
+  small:
+    fontFamily: "Hanken Grotesk"
+    fontSize: "0.875rem"
+    fontWeight: "400"
+    lineHeight: "1.35"
+spacing:
+  "4": "4px"
+  "8": "8px"
+  "12": "12px"
+  "16": "16px"
+  "24": "24px"
+  "32": "32px"
+  "48": "48px"
+  "64": "64px"
+  "96": "96px"
+  "128": "128px"
+rounded:
+  sm: "2px"
+  md: "4px"
+---
+
+# Arokanu Coffee: DESIGN.md
+
+## Overview
+
+Status: source of truth. Direction D, approved on 2026-12-22 with four adjustments, listed under "Changes from the mockup". The mockup is `design/direcao-d.pen`. Where the two differ, this file wins.
+
+**Creative North Star: "From the highlands to the cupping table"**
+
+The page opens inside a coffee garden, dark and green, and then moves to warm paper where a buyer can read altitude, grade, process and price. Photos say where coffee grows; the lots panel says what can be ordered. Depth comes from paper overlapping photos. Motion only explains height and order.
+
+**Key characteristics:**
+
+- Dark opening and dark closing, light paper between them.
+- A large, quiet serif for names and headings; a plain sans for data.
+- The altitude meter in the opening, repeated in small in every lot.
+- Gold marks the action on dark green. Bronze does the same job on paper.
+
+### Principles (testable)
+
+1. "Request a sample" is visible on the first screen at 390 x 800 and 1440 x 900.
+2. The hero photo shows coffee plants, not only mountains.
+3. Every lot shows altitude, grade, process and price without a click.
+4. Two neighboring sections never differ by background color alone: a panel, a photo or an overlap also separates them.
+5. Every example, illustrative image and demo statement is labeled where it appears.
+
+## Colors
+
+Two sets with the same role names. The light set is the default (`:root`). A dark section sets `data-theme="dark"`, which gives the same tokens the dark values, so a component works in both without a color of its own.
+
+### Light (default)
+
+| Token          | Value   | Use                                                     |
+| -------------- | ------- | ------------------------------------------------------- |
+| bg             | #F6F0E1 | Page background                                         |
+| surface        | #FFFDF7 | Lots panel, cards, forms                                |
+| surface-strong | #E3D3AE | The processing steps block. Site-specific token         |
+| text           | #10292B | Primary text                                            |
+| muted          | #4B5F5E | Secondary text on solid backgrounds                     |
+| accent         | #7A4F12 | Links, buttons on paper, altitude marks, the steps line |
+| accent-hover   | #5E3B0C | Hover of the accent                                     |
+| line           | #DDD3BC | Decorative dividers only, never on `surface-strong`     |
+| line-strong    | #66736F | Borders of controls                                     |
+| focus          | #10292B | Focus outline                                           |
+
+### Dark (`data-theme="dark"`: hero, closing section, footer)
+
+| Token        | Value   | Use                                     |
+| ------------ | ------- | --------------------------------------- |
+| bg           | #10292B | Section background and photo shade      |
+| surface      | #1B3A3C | Demo notice, open phone menu            |
+| text         | #EDF3F1 | Primary text, links and the hero meter  |
+| muted        | #A9C0BC | Secondary text on solid backgrounds     |
+| accent       | #F2B84B | Button background only                  |
+| accent-hover | #FFCF78 | Hover of the button background          |
+| line         | #2F4D4E | Decorative dividers only                |
+| line-strong  | #7F9A96 | Borders of controls                     |
+| focus        | #EDF3F1 | Focus outline                           |
+
+Button text is `--color-bg` in both sets: paper on bronze, dark green on gold.
+
+## Contrast (WCAG 2.x)
+
+Computed from the hex values above.
+
+| Foreground         | Background           | Ratio   | Allowed for                 |
+| ------------------ | -------------------- | ------- | --------------------------- |
+| text               | bg                   | 13.44:1 | Text                        |
+| text               | surface              | 15.02:1 | Text                        |
+| text               | surface-strong       | 10.33:1 | Text                        |
+| muted              | bg                   | 5.96:1  | Text                        |
+| muted              | surface              | 6.66:1  | Text                        |
+| muted              | surface-strong       | 4.58:1  | Text, no smaller than label |
+| accent             | bg                   | 6.25:1  | Links, marks, button        |
+| accent             | surface              | 6.99:1  | Links, marks                |
+| accent             | surface-strong       | 4.80:1  | Marks, links                |
+| accent-hover       | bg                   | 8.77:1  | Links, button               |
+| accent-hover       | surface              | 9.80:1  | Links                       |
+| line-strong        | bg                   | 4.35:1  | Borders of controls         |
+| line-strong        | surface              | 4.86:1  | Borders of controls         |
+| text (dark)        | bg (dark)            | 13.60:1 | Text, focus outline         |
+| text (dark)        | surface (dark)       | 10.89:1 | Text, focus outline         |
+| muted (dark)       | bg (dark)            | 7.97:1  | Text                        |
+| muted (dark)       | surface (dark)       | 6.38:1  | Text                        |
+| bg (dark)          | accent (dark)        | 8.54:1  | Button text                 |
+| bg (dark)          | accent-hover (dark)  | 10.51:1 | Button text                 |
+| line-strong (dark) | bg (dark)            | 5.07:1  | Borders of controls         |
+| line-strong (dark) | surface (dark)       | 4.06:1  | Borders of controls         |
+
+**Forbidden pairs:**
+
+| Foreground    | Background | Ratio  | Why                                                  |
+| ------------- | ---------- | ------ | ---------------------------------------------------- |
+| accent (dark) | bg (light) | 1.57:1 | Gold cannot be read, or seen as a control, on paper  |
+| line          | bg         | 1.31:1 | Dividers only, never the border of a field or button |
+| surface       | bg         | 1.12:1 | Two backgrounds: the difference cannot carry meaning |
+
+**Text over photos.** Samples of the mockup beside the text, at the lightest 2% of the pixels:
+
+| Place                                | Ratio                                        |
+| ------------------------------------ | -------------------------------------------- |
+| Desktop, lowest sample ("Port of Lae") | 5.07:1                                     |
+| Phone, beside "Port of Lae"          | 3.78:1, or 6.76:1 with the added shade below |
+| Desktop, new caption position        | 7.87:1 in `muted`                            |
+
+These numbers belong to the generated photo of the mockup. Measure again with the final photo, against the lightest area behind each text, before the hero is accepted.
+
+## Typography
+
+Newsreader for headings, lot names and altitudes: an editorial serif that stays calm at large sizes. Hanken Grotesk for everything a buyer reads or compares. Both are loaded with `next/font`, so they are served by the site itself. Check the license of each when it is installed and record it in `CREDITS.md`.
+
+| Role    | Size, phone to 1440 px / line height | Used for                                 |
+| ------- | ------------------------------------ | ---------------------------------------- |
+| h1      | 44 to 96 px / 1.02                   | One per page                             |
+| display | 44 to 80 px / 1.02                   | Heading of the closing section           |
+| h2      | 38 to 48 px / 1.05                   | Section headings                         |
+| h3      | 30 to 36 px / 1.1                    | Lot names, processing steps              |
+| figure  | 22 to 30 px / 1.2                    | Altitudes in the hero meter              |
+| price   | 22 px / 1.3                          | Prices, with `tabular-nums`              |
+| body    | 18 px / 1.5                          | Text, links, buttons, navigation         |
+| label   | 16 px / 1.3                          | Column names, captions, "Example data"   |
+| small   | 14 px / 1.35                         | The demo notice on phones, nothing else  |
+
+Wordmark: Newsreader 500, 24 px on phones and 30 px from `lg`. Links and navigation use weight 500; buttons and lot actions use 600. Text lines stay under 65 characters. Headings are in sentence case.
+
+## Layout
+
+- Content width 1280 px. Gutter 24 px, 64 px from `lg`. At 1440 px this leaves the 80 px margins of the mockup.
+- Breakpoints from the standards: `md` 768, `lg` 1024, `xl` 1440.
+- Section padding 64 px, 96 px from `lg`; the closing section uses 128 px from `lg`.
+- Header 64 px, 96 px from `lg`.
+- Spacing only from the scale. Mockup values outside it move to the nearest step: 14 to 12 or 16, 20 to 16 or 24, 28 to 24 or 32, 36 to 32, 56 to 48 or 64.
+
+**Home, in order:** demo notice, header, hero, current lots, processing, closing section, footer.
+
+- **Hero:** 864 px high at 1440 px and 800 px at 390 px, as minimum heights so that larger text can grow. Text on the left on desktop, at the bottom on phones; the meter on the right in both.
+- **Current lots:** from `lg`, the panel rises 160 px over the hero photo. On phones it is a full-width band directly below the hero.
+- **Processing:** from `lg`, the photo takes about two thirds of the width and the steps block covers its right edge. On phones the block overlaps the bottom of the photo by 56 px and reaches the right edge of the screen.
+- **Closing section:** heading on the left, text and button on the right; stacked on phones.
+
+Overlap distances are layout sizes, not spacing, and live in the section's own file.
+
+## Elevation and depth
+
+Depth is paper over a photo. One shadow exists, on the lots panel from `lg`: `0 16px 40px rgb(16 41 43 / 18%)`, as `--shadow-panel`. Nothing else has a shadow.
+
+## Shapes
+
+- Buttons, fields, panel and steps block: `md` (4 px).
+- `sm` (2 px): skip link and small marks.
+- Photos are square and run to the edge of the screen. No pills, no circles.
+
+## Components
+
+- **Primary button:** `accent` background, `bg` text, 56 px high in sections and 48 px in the header, 32 px of side padding. Hover changes to `accent-hover`. Full width on phones.
+- **Text link:** underlined, at least 48 px high as a target. `text` on dark, `accent` on paper.
+- **Focus:** 2 px `focus` outline with a 3 px offset on every control.
+- **Demo notice:** first line of every page: "Demo project. Arokanu Coffee is a fictional company." It contains nothing else.
+- **Header:** over the photo on the home page, not sticky. Wordmark, Coffees, Origin, Quality & Export, and "Request a sample". On phones, the wordmark and a 48 px menu button. The language switcher has its place reserved beside the menu and renders only when a second language exists.
+- **Altitude meter (hero):** a vertical line with two ends, "Coffee farms near Kainantu, 1,300–1,850 m" and "Port of Lae, Sea level". The range joins two published sources about real farms in the region. The Origin page cites both, and the site never says that it is the altitude of an Arokanu farm.
+- **Lots panel:** columns Lot, Altitude, Grade, Process, Price and the action, with "Example data" beside the heading. Below `lg`, each lot is a block with its name and price first and every value labeled.
+- **Altitude mark (lot):** a 64 px line, 52 px on phones, with a 3 px tick. **The scale runs from 1,300 m at the bottom to 1,850 m at the top**, not from sea level. Position from the bottom is `(altitude - 1300) / 550`: 82% for 1,750 m, 55% for 1,600 m and 18% for 1,400 m. The column name states the scale: "Altitude (scale 1,300–1,850 m)"; on phones it is written once above the lots. The mark is `aria-hidden`, because the altitude is always written beside it.
+- **Processing steps:** an ordered list with a line and ticks in `accent`: Picking, Pulping, Fermenting, Washing, Drying, Sorting. **The label "Washed process" stands directly above the list**, because this sequence is not true for the natural lot. The natural process is explained on the Origin page.
+- **Forms:** label above the field, 48 px minimum height, `line-strong` border, `surface` background. An error is text beside the field, never color alone. In the demo, the form says before and after submitting that nothing is sent.
+- **Footer:** dark. Navigation, contact, image credits and the demo statement.
+
+## Imagery
+
+- Subjects: coffee plants, cherries, green beans, drying and sorting, highland landscape with coffee in the foreground.
+- The hero photo needs dark, quiet areas on the left and at the top right. On phones it needs its own crop.
+- Shade: `bg` (dark) gradients from the top and the left on desktop, from the top and the bottom on phones. **On phones, the area behind the meter gets 45% more shade than in the mockup.** Photos are not tinted in any other way.
+- Every photo has the caption "Illustrative image" on or directly beside it. **In the desktop hero, it sits inside the photo at the bottom left, aligned with the text and just above the lots panel**, not in the demo notice. Steps block and panel never cover a caption.
+- The mockup photos are AI-generated and are placeholders. Final photos come from Unsplash. Origin and license of every image go in `CREDITS.md`.
+- Never: smiling models in cafés, latte art, roasted beans as a background, invented farm portraits, certification seals.
+
+## Motion
+
+| What                         | Effect                                        | Duration | Curve                         |
+| ---------------------------- | --------------------------------------------- | -------- | ----------------------------- |
+| Hero meter line              | Draws once from the port up to the farms      | 500ms    | cubic-bezier(0.22, 1, 0.36, 1) |
+| Processing line              | Draws with the scroll (`animation-timeline`)  | Scroll   | linear                        |
+| Buttons and links            | Color change on hover                         | 200ms    | ease-out                      |
+| Phone menu                   | Opens with opacity and a short vertical move  | 200ms    | ease-out                      |
+
+The meter shows height and the steps line shows order; that is their reason to move. Sections do not fade in.
+
+**Never animated:** the demo notice, "Example data", captions, the hero photo, headings and prices.
+
+**Reduced motion:** both lines are complete and still. Color changes remain.
+
+**Library:** None
+
+## Named rules
+
+**The Gold Rule.** Gold is only the background of a button on dark green. It is never text and never appears on paper. There is no red.
+
+**The Coffee in Frame Rule.** A landscape needs coffee plants in it. Mountains alone are not enough.
+
+**The Honest Scale Rule.** A drawn measure states its two ends beside it. A lot outside 1,300 to 1,850 m changes the scale for every lot; it is never clamped.
+
+**The Right Process Rule.** A sequence of steps names the process it belongs to.
+
+**The Label Stays Close Rule.** "Illustrative image" stays with its photo and "Example data" with its data.
+
+## Changes from the mockup
+
+Approved:
+
+1. The altitude mark of the lots uses a 1,300 to 1,850 m scale. It ran from sea level, so the three lots looked the same.
+2. The hero caption on desktop moves from the demo notice into the photo.
+3. The processing steps carry the label "Washed process".
+4. More shade behind the meter on phones.
+
+Made while writing this file, to fit the standards:
+
+5. "Current lots" (44 px) and "From cherry to green bean." (52 px) share one h2 size, 48 px. Lot names and steps share one h3 size.
+6. Spacing moves to the scale, as listed under Layout.
+7. The language switcher is hidden while English is the only language.
+8. Data labels on phones go from 14 to 16 px.
+
+## Do's and don'ts
+
+### Do
+
+- **Do** keep "Request a sample" as the only filled button in a section.
+- **Do** let a photo or an overlap mark the change of section.
+- **Do** write units and currency in full: 1,750 m, US$5.60/lb.
+
+### Don't
+
+- **Don't** state a certification, award, volume, client or testimonial. The company is fictional.
+- **Don't** explain the meaning of the name "Arokanu". It is invented.
+- **Don't** add a color to separate sections.
+- **Don't** put `muted` text over a photo without measuring it.
