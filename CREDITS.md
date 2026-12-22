@@ -22,7 +22,12 @@ The company, its lots and its prices are invented. The facts about the region ar
 
 ## Fonts
 
-None installed yet. `DESIGN.md` names Newsreader and Hanken Grotesk, both under the SIL Open Font License.
+Loaded with `next/font` in `src/styles/fonts.ts`, which downloads them at build time. The site serves the files itself.
+
+| Font | Copyright | License |
+| --- | --- | --- |
+| [Newsreader](https://github.com/productiontype/Newsreader) | 2020 The Newsreader Project Authors | [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/newsreader/OFL.txt) |
+| [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) | 2021 The Hanken Grotesk Project Authors | [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/hankengrotesk/OFL.txt) |
 
 ## Icons
 
