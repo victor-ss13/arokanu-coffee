@@ -4,7 +4,16 @@ Items marked **TO CONFIRM** are not verified yet. None may remain at publishing.
 
 ## Photos
 
-None on the site yet.
+All from Unsplash, under the [Unsplash License](https://unsplash.com/license), collected 2026-12-22. They are illustrative: none shows Arokanu, which does not exist, and none is presented as Kainantu. Each one needs the caption "Illustrative image".
+
+| File in `public/images/work/` | Photo | Author | Used for | Edits |
+| --- | --- | --- | --- | --- |
+| `coffee-hillside-*` | [zOVRgigQMQA](https://unsplash.com/photos/a-lush-green-hillside-covered-in-lots-of-trees-zOVRgigQMQA) | Projeto Café Gato-Mourisco | Home, hero; also `public/images/share.jpg` | Cropped to the coffee rows, which leaves out a tractor spraying; separate crop for phones |
+| `green-beans-*` | [m4RoI2SxA-o](https://unsplash.com/photos/raw-green-coffee-beans-in-basket-m4RoI2SxA-o) | stephan de MARANTHI | Home, processing | Cropped to the beans |
+| `coffee-branch-*` | [p7xchIkJrJA](https://unsplash.com/photos/a-bunch-of-coffee-beans-hanging-from-a-tree-p7xchIkJrJA) | David Restrepo | Origin | None |
+| `drying-washed-*` | [119ijF4bWzo](https://unsplash.com/photos/a-row-of-wooden-boats-sitting-on-top-of-a-pile-of-gravel-119ijF4bWzo) | Jonathan Sanchez | Origin, washed process | None |
+| `drying-natural-*` | [RqvgyrWPccE](https://unsplash.com/photos/dried-and-fresh-coffee-beans-side-by-side-RqvgyrWPccE) | Hi zhee | Origin, natural process | None |
+| `coffee-sacks-*` | [1JRQNpbakjM](https://unsplash.com/photos/brown-sack-lot-close-up-photography-1JRQNpbakjM) | Diego Catto | Quality & Export | Cropped to the sack marked "Papua New Guinea" |
 
 ## AI-generated material
 
