@@ -1,5 +1,6 @@
 // The <html> shared by every root layout and by the 404: only the language changes.
 import type { ReactNode } from "react";
+import { fontVariables } from "@/styles/fonts";
 import "@/styles/globals.scss";
 
 type RootDocumentProps = {
@@ -10,8 +11,7 @@ type RootDocumentProps = {
 
 export function RootDocument({ lang, skipLabel, children }: RootDocumentProps) {
   return (
-    // Fonts are per site: put the next/font variable classes on <html>
-    <html lang={lang}>
+    <html lang={lang} className={fontVariables}>
       <body>
         {/* First focusable element: skips the header. Every page needs <main id="main"> */}
         <a className="skip-link" href="#main">

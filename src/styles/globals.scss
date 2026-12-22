@@ -26,29 +26,42 @@ body {
   margin: 0;
   background: var(--color-bg);
   color: var(--color-text);
-  font-family: system-ui, sans-serif;
+  font-family: var(--font-body);
   font-size: var(--text-body);
-  line-height: 1.6;
+  line-height: 1.5;
+}
+
+// The colors must be set again here: body has already computed the light ones
+[data-theme="dark"] {
+  background: var(--color-bg);
+  color: var(--color-text);
 }
 
 h1,
 h2,
 h3 {
-  line-height: 1.15;
+  font-family: var(--font-heading);
+  font-weight: 400;
   text-wrap: balance;
   overflow-wrap: break-word;
 }
 
 h1 {
   font-size: var(--text-h1);
+  line-height: 1.02;
+  letter-spacing: -0.025em;
 }
 
 h2 {
   font-size: var(--text-h2);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
 }
 
 h3 {
   font-size: var(--text-h3);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
 }
 
 img {
