@@ -1,9 +1,57 @@
 # Arokanu Coffee
 
-Website for a fictional green coffee exporter in Kainantu, Papua New Guinea. Study project: the company, its lots and its prices are not real.
+Website for a fictional green coffee exporter in Kainantu, Papua New Guinea, in English. Study project: the company, its lots and its prices are not real.
 
-**Status:** design phase. There is no site code yet.
+Next.js (App Router), TypeScript and SCSS Modules, exported as static files. No backend.
 
-- `design/`: briefs, visual directions and pen.dev mockups (`.pen`). Images used in the mockups are AI-generated.
+**Status:** the base of the project is ready. The pages are not built yet.
+
+## Run
+
+Requires Node.js 26.
+
+```sh
+npm ci
+npm run dev
+```
+
+The dev server runs at http://localhost:3000. `npm run build` writes the static site to `out/`.
+
+## Where things live
+
+| What                              | Where                 |
+| --------------------------------- | --------------------- |
+| Text                              | `src/i18n/`           |
+| Languages and their paths         | `src/i18n/locales.ts` |
+| List of pages                     | `src/config/pages.ts` |
+| Site address and preview mode     | `src/config/site.ts`  |
+| Lots and prices (not created yet) | `src/data/`           |
+| Design rules                      | `DESIGN.md`           |
+| Credits and sources               | `CREDITS.md`          |
+| Briefs and pen.dev mockups        | `design/`             |
+
+`preview` in `src/config/site.ts` keeps every page out of search engines.
 
 Technical standards: [site-standards](https://github.com/victor-ss13/site-standards).
+
+## Validate
+
+```sh
+npm run lint
+npm run format:check
+npm run build
+npx tsc --noEmit
+```
+
+## Publish
+
+Not published yet. `wrangler.jsonc` is ready for Cloudflare Workers Static Assets, as in `docs/hosting.md` of the standards.
+
+## Set up another computer
+
+```sh
+git clone https://github.com/victor-ss13/arokanu-coffee.git
+cd arokanu-coffee
+git config core.hooksPath .githooks
+npm ci
+```
