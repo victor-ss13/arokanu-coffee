@@ -1,0 +1,760 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Desktop",
+      "children": [
+        {
+          "type": "frame",
+          "id": "ga2Da",
+          "x": 0,
+          "y": 0,
+          "name": "Desktop",
+          "width": 1440,
+          "height": 900,
+          "fill": "$background",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "QYULV",
+              "name": "Demo Notice",
+              "width": "fill_container",
+              "height": 40,
+              "fill": "$ink",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "TaXtX",
+                  "name": "Demo Notice Text",
+                  "fill": "$on-ink",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "500",
+                  "content": "Demo project. Arokanu Coffee is a fictional company."
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "w4eiS",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 88,
+              "padding": [
+                0,
+                48
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "qB1pB",
+                  "name": "Wordmark",
+                  "fill": "$ink",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 28,
+                  "fontWeight": "normal",
+                  "content": "Arokanu Coffee"
+                },
+                {
+                  "type": "frame",
+                  "id": "daiJH",
+                  "name": "Header Actions",
+                  "gap": 40,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "OLSZY",
+                      "name": "Navigation",
+                      "gap": 36,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "uxoRV",
+                          "name": "Coffees Link",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ij8Fu",
+                              "name": "Coffees Label",
+                              "fill": "$ink",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "content": "Coffees"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qVeiI",
+                          "name": "Origin Link",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "V0Wfo",
+                              "name": "Origin Label",
+                              "fill": "$ink",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "content": "Origin"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uWPTz",
+                          "name": "Quality & Export Link",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gPBlR",
+                              "name": "Quality & Export Label",
+                              "fill": "$ink",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "content": "Quality & Export"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iFzqx",
+                      "name": "Request Sample Button",
+                      "height": 48,
+                      "fill": "$ink",
+                      "padding": [
+                        0,
+                        28
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vHO2g",
+                          "name": "Request Sample Label",
+                          "fill": "$on-ink",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "700",
+                          "content": "Request a sample"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "q3auC3",
+              "name": "Headline Area",
+              "width": "fill_container",
+              "padding": [
+                24,
+                48,
+                40,
+                48
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "VQafZ",
+                  "name": "Headline",
+                  "fill": "$ink",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 105,
+                  "fontWeight": "normal",
+                  "letterSpacing": -1,
+                  "lineHeight": 1.02,
+                  "content": "Kainantu green coffee,\npacked for export."
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "i67AU",
+              "name": "Offer and Mark",
+              "width": "fill_container",
+              "height": "fill_container",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "s5KCI",
+                  "name": "Offer",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    28,
+                    40,
+                    40,
+                    48
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GBb3Q",
+                      "name": "Supporting Line",
+                      "width": "fill_container",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.45,
+                      "content": "Choose a lot, request a sample and get a quote.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "l5FfF",
+                      "name": "Request Sample Button",
+                      "width": "fill_container",
+                      "height": 64,
+                      "fill": "$ink",
+                      "padding": [
+                        0,
+                        28
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "h4Xk9",
+                          "name": "Request Sample Label",
+                          "fill": "$on-ink",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "700",
+                          "content": "Request a sample"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XgsJo",
+                      "name": "Current Lots Link",
+                      "height": 48,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NJxpS",
+                          "name": "Link Underline",
+                          "stroke": "$ink",
+                          "strokeWidth": {
+                            "bottom": 2
+                          },
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            0,
+                            0,
+                            4,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gOx1s",
+                              "name": "Current Lots Label",
+                              "fill": "$ink",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "View current lots"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UptgM",
+                  "name": "Yellow Block",
+                  "width": 912,
+                  "height": "fill_container",
+                  "fill": "$band",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": [
+                    32,
+                    48,
+                    32,
+                    40
+                  ],
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xjMig",
+                      "name": "Example Data Label",
+                      "fill": "$ink",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "content": "Example data"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "K8oZik",
+                      "name": "Shipping Mark",
+                      "width": 824,
+                      "layout": "vertical",
+                      "gap": 22,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "X2zZS3",
+                          "name": "Mark Name",
+                          "fill": "$ink",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 145.8,
+                          "fontWeight": "normal",
+                          "lineHeight": 0.74,
+                          "content": "AROKANU"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PmOcR",
+                          "name": "Mark Lot",
+                          "fill": "$ink",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 142.3,
+                          "fontWeight": "normal",
+                          "lineHeight": 0.74,
+                          "content": "LOT AK-01"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "b6nRL",
+                          "name": "Mark Grade and Weight",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "n3MiI",
+                              "name": "Mark Grade",
+                              "fill": "$ink",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 87,
+                              "fontWeight": "normal",
+                              "lineHeight": 0.74,
+                              "content": "GRADE A"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Q3j3EX",
+                              "name": "Mark Weight",
+                              "fill": "$ink",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 87,
+                              "fontWeight": "normal",
+                              "lineHeight": 0.74,
+                              "content": "60 KG"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "rmslz",
+                          "name": "Mark Origin",
+                          "fill": "$ink",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 43.5,
+                          "fontWeight": "normal",
+                          "lineHeight": 0.74,
+                          "content": "PRODUCE OF PAPUA NEW GUINEA"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "id": "Wh1Pj",
+      "name": "Mobile",
+      "children": [
+        {
+          "type": "frame",
+          "id": "CZm6F",
+          "x": 0,
+          "y": 0,
+          "name": "Mobile",
+          "width": 390,
+          "height": 809,
+          "fill": "$background",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "mgEap",
+              "name": "Demo Notice",
+              "width": "fill_container",
+              "height": 36,
+              "fill": "$ink",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "F0Ghv",
+                  "name": "Demo Notice Text",
+                  "fill": "$on-ink",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "500",
+                  "content": "Demo project. Arokanu Coffee is a fictional company."
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Gm00M",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 64,
+              "padding": [
+                0,
+                8,
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "m65ngQ",
+                  "name": "Wordmark",
+                  "fill": "$ink",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 22,
+                  "fontWeight": "normal",
+                  "content": "Arokanu Coffee"
+                },
+                {
+                  "type": "frame",
+                  "id": "qqRjk",
+                  "name": "Header Controls",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "U1fATf",
+                      "name": "Language Switcher",
+                      "width": 48,
+                      "height": 48,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "mIRht",
+                          "name": "Language Switcher Icon",
+                          "width": 28,
+                          "height": 28,
+                          "library": "Material Symbols Sharp",
+                          "icon": "language",
+                          "weight": 500,
+                          "fill": "$ink"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QRQUU",
+                      "name": "Menu Button",
+                      "width": 48,
+                      "height": 48,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "ML6TL",
+                          "name": "Menu Button Icon",
+                          "width": 28,
+                          "height": 28,
+                          "library": "Material Symbols Sharp",
+                          "icon": "menu",
+                          "weight": 500,
+                          "fill": "$ink"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "k1FBZ",
+              "name": "Offer",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                28,
+                20,
+                20,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Ehr1n",
+                  "name": "Headline",
+                  "fill": "$ink",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 48,
+                  "fontWeight": "normal",
+                  "letterSpacing": -0.5,
+                  "lineHeight": 1.02,
+                  "content": "Kainantu\ngreen coffee,\npacked for\nexport."
+                },
+                {
+                  "type": "text",
+                  "id": "r7ad6",
+                  "name": "Supporting Line",
+                  "width": "fill_container",
+                  "fill": "$text-secondary",
+                  "fontFamily": "$font-body",
+                  "fontSize": 18,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.4,
+                  "content": "Choose a lot, request a sample\nand get a quote.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "mp48Y",
+                  "name": "Request Sample Button",
+                  "width": "fill_container",
+                  "height": 56,
+                  "fill": "$ink",
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fTut9",
+                      "name": "Request Sample Label",
+                      "fill": "$on-ink",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "700",
+                      "content": "Request a sample"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xRc02",
+                  "name": "Current Lots Link",
+                  "height": 48,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "t8wVEW",
+                      "name": "Link Underline",
+                      "stroke": "$ink",
+                      "strokeWidth": {
+                        "bottom": 2
+                      },
+                      "strokeAlignment": "inner",
+                      "padding": [
+                        0,
+                        0,
+                        4,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KRwRH",
+                          "name": "Current Lots Label",
+                          "fill": "$ink",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "content": "View current lots"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "J5JHRn",
+              "name": "Yellow Block",
+              "width": "fill_container",
+              "fill": "$band",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                24,
+                20
+              ],
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "P3mZZZ",
+                  "name": "Example Data Label",
+                  "fill": "$ink",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "600",
+                  "content": "Example data"
+                },
+                {
+                  "type": "frame",
+                  "id": "Z6tcE",
+                  "name": "Shipping Mark",
+                  "width": 350,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uGNLt",
+                      "name": "Mark Name",
+                      "fill": "$ink",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 61.9,
+                      "fontWeight": "normal",
+                      "lineHeight": 0.74,
+                      "content": "AROKANU"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VcSaR",
+                      "name": "Mark Lot",
+                      "fill": "$ink",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 60.4,
+                      "fontWeight": "normal",
+                      "lineHeight": 0.74,
+                      "content": "LOT AK-01"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KFVFB",
+                      "name": "Mark Grade and Weight",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "cbkbH",
+                          "name": "Mark Grade",
+                          "fill": "$ink",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 37,
+                          "fontWeight": "normal",
+                          "lineHeight": 0.74,
+                          "content": "GRADE A"
+                        },
+                        {
+                          "type": "text",
+                          "id": "e22jq",
+                          "name": "Mark Weight",
+                          "fill": "$ink",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 37,
+                          "fontWeight": "normal",
+                          "lineHeight": 0.74,
+                          "content": "60 KG"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "ICNsw",
+                      "name": "Mark Origin",
+                      "fill": "$ink",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 18.4,
+                      "fontWeight": "normal",
+                      "lineHeight": 0.74,
+                      "content": "PRODUCE OF PAPUA NEW GUINEA"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "background": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "band": {
+      "type": "color",
+      "value": "#F3C232"
+    },
+    "ink": {
+      "type": "color",
+      "value": "#16205C"
+    },
+    "on-ink": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#4A5280"
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Archivo Black"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Archivo"
+    }
+  },
+  "fileToken": "24ef1340-238e-447a-ade5-2f89a2b4a2b2"
+}

@@ -1,0 +1,1062 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Desktop",
+      "children": [
+        {
+          "type": "frame",
+          "id": "PrQDc",
+          "x": 0,
+          "y": 0,
+          "name": "Desktop Home",
+          "width": 1440,
+          "height": 900,
+          "fill": "$background",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "w3A7hp",
+              "x": 0,
+              "y": 0,
+              "name": "Highland Landscape",
+              "width": 1440,
+              "height": 900,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/generated-3.png",
+                "mode": "cover"
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "yYHly",
+              "x": 0,
+              "y": 0,
+              "name": "Landscape Shade",
+              "width": 1440,
+              "height": 900,
+              "fill": [
+                {
+                  "type": "gradient",
+                  "gradientType": "linear",
+                  "enabled": true,
+                  "rotation": 270,
+                  "size": {
+                    "height": 1
+                  },
+                  "colors": [
+                    {
+                      "color": "#10292BD9",
+                      "position": 0
+                    },
+                    {
+                      "color": "#10292B99",
+                      "position": 0.42
+                    },
+                    {
+                      "color": "#10292B00",
+                      "position": 0.75
+                    }
+                  ]
+                },
+                {
+                  "type": "gradient",
+                  "gradientType": "linear",
+                  "enabled": true,
+                  "rotation": 180,
+                  "size": {
+                    "height": 1
+                  },
+                  "colors": [
+                    {
+                      "color": "#10292BCC",
+                      "position": 0
+                    },
+                    {
+                      "color": "#10292B00",
+                      "position": 0.24
+                    }
+                  ]
+                },
+                {
+                  "type": "gradient",
+                  "gradientType": "linear",
+                  "enabled": true,
+                  "rotation": 90,
+                  "size": {
+                    "height": 1
+                  },
+                  "colors": [
+                    {
+                      "color": "#10292B8C",
+                      "position": 0
+                    },
+                    {
+                      "color": "#10292B73",
+                      "position": 0.14
+                    },
+                    {
+                      "color": "#10292B00",
+                      "position": 0.32
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "amc76",
+              "x": 0,
+              "y": 0,
+              "name": "Altitude Line",
+              "width": 1440,
+              "height": 900,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "DXuVe",
+                  "x": 1360,
+                  "y": 104,
+                  "name": "Line",
+                  "width": 1,
+                  "height": 748,
+                  "fill": "$text"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "p2f4f",
+                  "x": 1348,
+                  "y": 236,
+                  "name": "Highlands Tick",
+                  "width": 12,
+                  "height": 1,
+                  "fill": "$text"
+                },
+                {
+                  "type": "frame",
+                  "id": "FgZJ1",
+                  "x": 1230,
+                  "y": 222,
+                  "name": "Highlands Stop",
+                  "width": 110,
+                  "height": 28,
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "A3Nza",
+                      "name": "Highlands Label",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "500",
+                      "lineHeight": 1.2,
+                      "content": "Highlands"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "Xz1xL",
+                  "x": 1348,
+                  "y": 500,
+                  "name": "Kainantu Tick",
+                  "width": 12,
+                  "height": 1,
+                  "fill": "$text"
+                },
+                {
+                  "type": "frame",
+                  "id": "nM8EO",
+                  "x": 1230,
+                  "y": 486,
+                  "name": "Kainantu Stop",
+                  "width": 110,
+                  "height": 28,
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kPt7A",
+                      "name": "Kainantu Label",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "500",
+                      "lineHeight": 1.2,
+                      "content": "Kainantu"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "HErqY",
+                  "x": 1348,
+                  "y": 764,
+                  "name": "Port Tick",
+                  "width": 12,
+                  "height": 1,
+                  "fill": "$text"
+                },
+                {
+                  "type": "frame",
+                  "id": "Y9oYZq",
+                  "x": 1230,
+                  "y": 750,
+                  "name": "Port Stop",
+                  "width": 110,
+                  "height": 28,
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qkaYi",
+                      "name": "Port Label",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "500",
+                      "lineHeight": 1.2,
+                      "content": "Port"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lxiQn",
+              "x": 0,
+              "y": 0,
+              "name": "Site Header",
+              "width": 1440,
+              "height": 104,
+              "padding": [
+                0,
+                80
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rgj8G",
+                  "name": "Wordmark",
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 30,
+                  "fontWeight": "500",
+                  "letterSpacing": -0.3,
+                  "content": "Arokanu Coffee"
+                },
+                {
+                  "type": "frame",
+                  "id": "SNBov",
+                  "name": "Header Actions",
+                  "gap": 40,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "k2CzAx",
+                      "name": "Main Navigation",
+                      "gap": 36,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "u16JAJ",
+                          "name": "Coffees Link",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "LXXMK",
+                              "name": "Coffees Label",
+                              "fill": "$text",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "lineHeight": 1.2,
+                              "content": "Coffees"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "K9Di9g",
+                          "name": "Origin Link",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "mIItj",
+                              "name": "Origin Label",
+                              "fill": "$text",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "lineHeight": 1.2,
+                              "content": "Origin"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RBiQs",
+                          "name": "Quality & Export Link",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wngOA",
+                              "name": "Quality & Export Label",
+                              "fill": "$text",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "lineHeight": 1.2,
+                              "content": "Quality & Export"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RcF8s",
+                      "name": "Request Sample Button",
+                      "height": 48,
+                      "fill": "$action",
+                      "cornerRadius": "$radius",
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "L13VPi",
+                          "name": "Button Label",
+                          "fill": "$on-action",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "lineHeight": 1.2,
+                          "content": "Request a sample"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oPZiQ",
+              "x": 80,
+              "y": 340,
+              "name": "Hero Text",
+              "width": 760,
+              "height": 456,
+              "layout": "vertical",
+              "gap": 28,
+              "justifyContent": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "HVj6s",
+                  "name": "Headline",
+                  "width": "fill_container",
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 96,
+                  "fontWeight": "normal",
+                  "letterSpacing": -2.4,
+                  "lineHeight": 1.02,
+                  "content": "From the highlands to your roastery.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "RW8K0",
+                  "name": "Supporting Line",
+                  "width": "fill_container",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": 18,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.5,
+                  "content": "Green coffee processed in Kainantu and prepared for export.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "Bbq5Y",
+                  "name": "Hero Actions",
+                  "gap": 32,
+                  "padding": [
+                    8,
+                    0,
+                    0,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "F9JrL",
+                      "name": "Request Sample Button",
+                      "height": 56,
+                      "fill": "$action",
+                      "cornerRadius": "$radius",
+                      "padding": [
+                        0,
+                        32
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wWyis",
+                          "name": "Button Label",
+                          "fill": "$on-action",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "lineHeight": 1.2,
+                          "content": "Request a sample"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MunDY",
+                      "name": "View Lots Link",
+                      "height": 56,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "i0rnB",
+                          "name": "Link Underline",
+                          "stroke": "$text",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            0,
+                            0,
+                            3,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gYOO6",
+                              "name": "Link Label",
+                              "fill": "$text",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "lineHeight": 1.2,
+                              "content": "View current lots"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GD8a3",
+              "x": 0,
+              "y": 852,
+              "name": "Demo Notice",
+              "width": 1440,
+              "height": 48,
+              "fill": "$band",
+              "padding": [
+                0,
+                80
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "M3iIj4",
+                  "name": "Notice Text",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.2,
+                  "content": "Demo project. Arokanu Coffee is a fictional company."
+                },
+                {
+                  "type": "text",
+                  "id": "vSl4s",
+                  "name": "Image Caption",
+                  "fill": "$text-secondary",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.2,
+                  "content": "Illustrative image"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "id": "sQcLX",
+      "name": "Mobile",
+      "children": [
+        {
+          "type": "frame",
+          "id": "u9BnCT",
+          "x": 0,
+          "y": 0,
+          "name": "Mobile Home",
+          "width": 390,
+          "height": 844,
+          "fill": "$background",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "NGyKa",
+              "x": 0,
+              "y": 0,
+              "name": "Highland Landscape",
+              "width": 390,
+              "height": 784,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/generated-2.png",
+                "mode": "cover"
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "KlKtt",
+              "x": 0,
+              "y": 0,
+              "name": "Landscape Shade",
+              "width": 390,
+              "height": 784,
+              "fill": [
+                {
+                  "type": "gradient",
+                  "gradientType": "linear",
+                  "enabled": true,
+                  "rotation": 180,
+                  "size": {
+                    "height": 1
+                  },
+                  "colors": [
+                    {
+                      "color": "#10292BCC",
+                      "position": 0
+                    },
+                    {
+                      "color": "#10292B33",
+                      "position": 0.18
+                    },
+                    {
+                      "color": "#10292B26",
+                      "position": 0.38
+                    },
+                    {
+                      "color": "#10292BE0",
+                      "position": 0.6
+                    },
+                    {
+                      "color": "#10292B",
+                      "position": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "gradient",
+                  "gradientType": "linear",
+                  "enabled": true,
+                  "rotation": 90,
+                  "size": {
+                    "height": 1
+                  },
+                  "colors": [
+                    {
+                      "color": "#10292BA6",
+                      "position": 0
+                    },
+                    {
+                      "color": "#10292B99",
+                      "position": 0.3
+                    },
+                    {
+                      "color": "#10292B00",
+                      "position": 0.65
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "K9O2cS",
+              "x": 0,
+              "y": 0,
+              "name": "Altitude Line",
+              "width": 390,
+              "height": 784,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "f0l2Zs",
+                  "x": 365,
+                  "y": 72,
+                  "name": "Line",
+                  "width": 1,
+                  "height": 372,
+                  "fill": "$text"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "GPvo9",
+                  "x": 353,
+                  "y": 140,
+                  "name": "Highlands Tick",
+                  "width": 12,
+                  "height": 1,
+                  "fill": "$text"
+                },
+                {
+                  "type": "frame",
+                  "id": "Pm0Rb",
+                  "x": 235,
+                  "y": 126,
+                  "name": "Highlands Stop",
+                  "width": 110,
+                  "height": 28,
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "D4AqIh",
+                      "name": "Highlands Label",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "500",
+                      "lineHeight": 1.2,
+                      "content": "Highlands"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "UGJwl",
+                  "x": 353,
+                  "y": 268,
+                  "name": "Kainantu Tick",
+                  "width": 12,
+                  "height": 1,
+                  "fill": "$text"
+                },
+                {
+                  "type": "frame",
+                  "id": "u4BQP",
+                  "x": 235,
+                  "y": 254,
+                  "name": "Kainantu Stop",
+                  "width": 110,
+                  "height": 28,
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iHvvL",
+                      "name": "Kainantu Label",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "500",
+                      "lineHeight": 1.2,
+                      "content": "Kainantu"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "RsKAO",
+                  "x": 353,
+                  "y": 396,
+                  "name": "Port Tick",
+                  "width": 12,
+                  "height": 1,
+                  "fill": "$text"
+                },
+                {
+                  "type": "frame",
+                  "id": "DHq0R",
+                  "x": 235,
+                  "y": 382,
+                  "name": "Port Stop",
+                  "width": 110,
+                  "height": 28,
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iQUiP",
+                      "name": "Port Label",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "500",
+                      "lineHeight": 1.2,
+                      "content": "Port"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oJPi8",
+              "x": 0,
+              "y": 0,
+              "name": "Site Header",
+              "width": 390,
+              "height": 72,
+              "padding": [
+                0,
+                12,
+                0,
+                24
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "mTWEW",
+                  "name": "Wordmark",
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 24,
+                  "fontWeight": "500",
+                  "letterSpacing": -0.3,
+                  "content": "Arokanu Coffee"
+                },
+                {
+                  "type": "frame",
+                  "id": "bodoC",
+                  "name": "Header Controls",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "EZKpy",
+                      "name": "Language Switcher",
+                      "height": 48,
+                      "gap": 6,
+                      "padding": [
+                        0,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "zXMov",
+                          "name": "Globe Icon",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "globe",
+                          "fill": "$text"
+                        },
+                        {
+                          "type": "text",
+                          "id": "MNeZc",
+                          "name": "Language Label",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "lineHeight": 1.2,
+                          "content": "EN"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Cy6ls",
+                      "name": "Menu Button",
+                      "width": 48,
+                      "height": 48,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "WB51v",
+                          "name": "Menu Icon",
+                          "width": 26,
+                          "height": 26,
+                          "library": "lucide",
+                          "icon": "menu",
+                          "fill": "$text"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RBm3m",
+              "x": 24,
+              "y": 444,
+              "name": "Hero Text",
+              "width": 342,
+              "height": 320,
+              "layout": "vertical",
+              "gap": 16,
+              "justifyContent": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "bXLl5",
+                  "name": "Headline",
+                  "width": "fill_container",
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 44,
+                  "fontWeight": "normal",
+                  "letterSpacing": -1.1,
+                  "lineHeight": 1.02,
+                  "content": "From the highlands to your roastery.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "RfnVx",
+                  "name": "Supporting Line",
+                  "width": "fill_container",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": 18,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.5,
+                  "content": "Green coffee processed in Kainantu and prepared for export.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "FfsYO",
+                  "name": "Hero Actions",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    4,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "HNAz6",
+                      "name": "Request Sample Button",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$action",
+                      "cornerRadius": "$radius",
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pkgBF",
+                          "name": "Button Label",
+                          "fill": "$on-action",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "lineHeight": 1.2,
+                          "content": "Request a sample"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M32P8",
+                      "name": "View Lots Link",
+                      "width": "fill_container",
+                      "height": 48,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "smfvz",
+                          "name": "Link Underline",
+                          "stroke": "$text",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            0,
+                            0,
+                            3,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lUwVS",
+                              "name": "Link Label",
+                              "fill": "$text",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "lineHeight": 1.2,
+                              "content": "View current lots"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VCTQD",
+              "x": 0,
+              "y": 784,
+              "name": "Demo Notice",
+              "width": 390,
+              "height": 60,
+              "fill": "$band",
+              "layout": "vertical",
+              "gap": 3,
+              "padding": [
+                0,
+                24
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "YG0gv",
+                  "name": "Notice Text",
+                  "width": "fill_container",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.35,
+                  "content": "Demo project. Arokanu Coffee is a fictional company.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "cQE8Z",
+                  "name": "Image Caption",
+                  "fill": "$text-secondary",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.2,
+                  "content": "Illustrative image"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "background": {
+      "type": "color",
+      "value": "#10292B"
+    },
+    "band": {
+      "type": "color",
+      "value": "#1B3A3C"
+    },
+    "text": {
+      "type": "color",
+      "value": "#EDF3F1"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#A9C0BC"
+    },
+    "action": {
+      "type": "color",
+      "value": "#F2B84B"
+    },
+    "on-action": {
+      "type": "color",
+      "value": "#10292B"
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Newsreader"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Hanken Grotesk"
+    },
+    "radius": {
+      "type": "number",
+      "value": 4
+    }
+  },
+  "fileToken": "8083c980-53ae-4c02-95d1-ebd10724fd1b"
+}

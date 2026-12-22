@@ -1,0 +1,1595 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Desktop",
+      "children": [
+        {
+          "type": "frame",
+          "id": "rrWrp",
+          "x": 0,
+          "y": 0,
+          "name": "Desktop Home",
+          "width": 1440,
+          "fill": "$bg",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "jJBg8",
+              "name": "Demo Notice",
+              "width": "fill_container",
+              "height": 40,
+              "fill": "$band",
+              "padding": [
+                0,
+                64
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "K3BG8q",
+                  "name": "Notice Text",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "content": "Demo project. Arokanu Coffee is a fictional company."
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Xgocg",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 84,
+              "padding": [
+                0,
+                64
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "z07oxR",
+                  "name": "Wordmark",
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 28,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.4,
+                  "content": "Arokanu Coffee"
+                },
+                {
+                  "type": "frame",
+                  "id": "lFN62",
+                  "name": "Header Actions",
+                  "gap": 40,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "IsAgs",
+                      "name": "Coffees Link",
+                      "height": 48,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pbpl2",
+                          "name": "Nav Label",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "content": "Coffees"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "k3Yi7T",
+                      "name": "Origin Link",
+                      "height": 48,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "p28CN",
+                          "name": "Nav Label",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "content": "Origin"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ItNdk",
+                      "name": "Quality & Export Link",
+                      "height": 48,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "oPsl6",
+                          "name": "Nav Label",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "content": "Quality & Export"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "C88nyn",
+                      "name": "Request Sample Button",
+                      "height": 48,
+                      "fill": "$action",
+                      "cornerRadius": 2,
+                      "padding": [
+                        0,
+                        22
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zmHY0",
+                          "name": "Button Label",
+                          "fill": "$on-action",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "content": "Request a sample"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GBq9t",
+              "name": "Hero",
+              "width": "fill_container",
+              "height": 520,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "O9NoYd",
+                  "x": 300,
+                  "y": -80,
+                  "name": "Green Beans Photo",
+                  "width": 1144,
+                  "height": 676,
+                  "fill": [
+                    {
+                      "type": "image",
+                      "enabled": true,
+                      "url": "images/generated.png",
+                      "mode": "cover"
+                    },
+                    {
+                      "type": "shader",
+                      "enabled": true,
+                      "url": "shaders/table-blend.glsl",
+                      "uniforms": {
+                        "u_image": "pencil:object",
+                        "u_page": "$bg",
+                        "u_surface": "#D6DFD7",
+                        "u_top": 0,
+                        "u_clear": 0.28,
+                        "u_solid": 0.56
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oEDuv",
+                  "x": 64,
+                  "y": 44,
+                  "name": "Hero Copy",
+                  "width": 600,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "folQH",
+                      "name": "Headline",
+                      "width": "fill_container",
+                      "fill": "$text",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 72,
+                      "fontWeight": "600",
+                      "letterSpacing": -2,
+                      "lineHeight": 1,
+                      "content": "Green coffee from Kainantu, ready to sample.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kUvMo",
+                      "name": "Supporting Line",
+                      "width": 430,
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 20,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "Compare lots by grade, process and price, then ask for the ones you want to cup.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "t2OyD",
+                      "name": "Hero Actions",
+                      "gap": 28,
+                      "padding": [
+                        8,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ro8HD",
+                          "name": "Request Sample Button",
+                          "height": 52,
+                          "fill": "$action",
+                          "cornerRadius": 2,
+                          "padding": [
+                            0,
+                            26
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "BNnkf",
+                              "name": "Button Label",
+                              "fill": "$on-action",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "Request a sample"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "U9guS5",
+                          "name": "View Lots Link",
+                          "height": 52,
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "R4rlU",
+                              "name": "Link Label",
+                              "fill": "$text",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "View current lots"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "B87z6j",
+                              "name": "Link Arrow",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "arrow-down",
+                              "fill": "$text"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "m0oIG",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Caption Anchor",
+                  "width": 1440,
+                  "height": 520,
+                  "justifyContent": "end",
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "a3M3R",
+                      "name": "Photo Caption",
+                      "fill": "$bg",
+                      "padding": [
+                        6,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rg49D",
+                          "name": "Caption Label",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "normal",
+                          "content": "Illustrative image"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GYd92",
+              "name": "Current Lots",
+              "width": "fill_container",
+              "fill": "$band",
+              "layout": "vertical",
+              "padding": [
+                0,
+                64,
+                40,
+                64
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "oTYkJ",
+                  "name": "Lots Header",
+                  "width": "fill_container",
+                  "height": 72,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ANbsS",
+                      "name": "Lot Cell",
+                      "width": 496,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XojLN",
+                          "name": "Lots Title",
+                          "fill": "$text",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 24,
+                          "fontWeight": "600",
+                          "content": "Current lots"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ChNP2",
+                          "name": "Example Data Tag",
+                          "stroke": "$text",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "cornerRadius": 2,
+                          "padding": [
+                            5,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RKkFH",
+                              "name": "Example Data Label",
+                              "fill": "$text",
+                              "fontFamily": "$font-body",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "content": "Example data"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "V0pzIX",
+                      "name": "Grade Cell",
+                      "width": 190,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NEp7u",
+                          "name": "Column Label",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "content": "Grade"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qoNET",
+                      "name": "Process Cell",
+                      "width": 220,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RjnEj",
+                          "name": "Column Label",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "content": "Process"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "w4kz5",
+                      "name": "Price Cell",
+                      "width": 190,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "TGenR",
+                          "name": "Column Label",
+                          "fill": "$text-secondary",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "content": "Price"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zItFm",
+                  "name": "Ridge Select Row",
+                  "width": "fill_container",
+                  "height": 76,
+                  "stroke": "$text",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "UE2yF",
+                      "name": "Lot Cell",
+                      "width": 496,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "u3FVj",
+                          "name": "Lot Name",
+                          "fill": "$text",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 30,
+                          "fontWeight": "600",
+                          "letterSpacing": -0.4,
+                          "content": "Ridge Select"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n7qLF",
+                      "name": "Grade Cell",
+                      "width": 190,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uFnhL",
+                          "name": "Grade Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600",
+                          "content": "A"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "opEbK",
+                      "name": "Process Cell",
+                      "width": 220,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "f7hKe",
+                          "name": "Process Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "normal",
+                          "content": "Washed"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SNXFR",
+                      "name": "Price Cell",
+                      "width": 190,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OCzW6",
+                          "name": "Price Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600",
+                          "content": "US$4.45/lb"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "K2TcG",
+                      "name": "Lot Action",
+                      "width": "fill_container",
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "EfTjw",
+                          "name": "Request Lot Link",
+                          "height": 52,
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "erIr6",
+                              "name": "Link Label",
+                              "fill": "$action",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "Request a sample"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "Hl1lp",
+                              "name": "Link Arrow",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "arrow-right",
+                              "fill": "$action"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EAJuh",
+                  "name": "Valley Blend Row",
+                  "width": "fill_container",
+                  "height": 76,
+                  "stroke": "$text",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "m6owV",
+                      "name": "Lot Cell",
+                      "width": 496,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Qek1x",
+                          "name": "Lot Name",
+                          "fill": "$text",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 30,
+                          "fontWeight": "600",
+                          "letterSpacing": -0.4,
+                          "content": "Valley Blend"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bzwyi",
+                      "name": "Grade Cell",
+                      "width": 190,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "I2Nr61",
+                          "name": "Grade Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600",
+                          "content": "AX"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tH8Jd",
+                      "name": "Process Cell",
+                      "width": 220,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ThAjw",
+                          "name": "Process Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "normal",
+                          "content": "Washed"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "aWZZM",
+                      "name": "Price Cell",
+                      "width": 190,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CP53p",
+                          "name": "Price Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600",
+                          "content": "US$4.25/lb"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xv8Jp",
+                      "name": "Lot Action",
+                      "width": "fill_container",
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "BzLyJ",
+                          "name": "Request Lot Link",
+                          "height": 52,
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "T4ouK",
+                              "name": "Link Label",
+                              "fill": "$action",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "Request a sample"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "w1Ds3o",
+                              "name": "Link Arrow",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "arrow-right",
+                              "fill": "$action"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sBcqD",
+                  "name": "Highland Natural Row",
+                  "width": "fill_container",
+                  "height": 76,
+                  "stroke": "$text",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sCuNm",
+                      "name": "Lot Cell",
+                      "width": 496,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Y19PCM",
+                          "name": "Lot Name",
+                          "fill": "$text",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 30,
+                          "fontWeight": "600",
+                          "letterSpacing": -0.4,
+                          "content": "Highland Natural"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Zkbc5",
+                      "name": "Grade Cell",
+                      "width": 190,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "N09N9",
+                          "name": "Grade Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600",
+                          "content": "AX"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "avInZ",
+                      "name": "Process Cell",
+                      "width": 220,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "l6sfrV",
+                          "name": "Process Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "normal",
+                          "content": "Natural"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "H3wFb",
+                      "name": "Price Cell",
+                      "width": 190,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "g9Qexh",
+                          "name": "Price Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 20,
+                          "fontWeight": "600",
+                          "content": "US$5.60/lb"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bZBD9",
+                      "name": "Lot Action",
+                      "width": "fill_container",
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xGGQ6",
+                          "name": "Request Lot Link",
+                          "height": 52,
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "z9lvp",
+                              "name": "Link Label",
+                              "fill": "$action",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "Request a sample"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "e58Z5F",
+                              "name": "Link Arrow",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "arrow-right",
+                              "fill": "$action"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "id": "rhCUj",
+      "name": "Mobile",
+      "children": [
+        {
+          "type": "frame",
+          "id": "w8x7B2",
+          "x": 0,
+          "y": 0,
+          "name": "Mobile Home",
+          "width": 390,
+          "fill": "$bg",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Qe1Ak",
+              "name": "Demo Notice",
+              "width": "fill_container",
+              "fill": "$band",
+              "padding": [
+                9,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "IqYeu",
+                  "name": "Notice Text",
+                  "width": "fill_container",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.4,
+                  "content": "Demo project. Arokanu Coffee is a fictional company.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Hm6Xz",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 64,
+              "padding": [
+                0,
+                8,
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Wbzs5",
+                  "name": "Wordmark",
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 24,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.3,
+                  "content": "Arokanu Coffee"
+                },
+                {
+                  "type": "frame",
+                  "id": "svLqB",
+                  "name": "Header Controls",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WtAVf",
+                      "name": "Language Switcher",
+                      "height": 48,
+                      "gap": 4,
+                      "padding": [
+                        0,
+                        8
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "F4pntA",
+                          "name": "Language Label",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "content": "EN"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "np57f",
+                          "name": "Language Chevron",
+                          "width": 18,
+                          "height": 18,
+                          "library": "lucide",
+                          "icon": "chevron-down",
+                          "fill": "$text"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "O5IdkS",
+                      "name": "Menu Button",
+                      "width": 48,
+                      "height": 48,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "n642L",
+                          "name": "Menu Icon",
+                          "width": 26,
+                          "height": 26,
+                          "library": "lucide",
+                          "icon": "menu",
+                          "fill": "$text"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Aj0HS",
+              "name": "Hero Copy",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                20,
+                20,
+                8,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ywC1W",
+                  "name": "Headline",
+                  "width": "fill_container",
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 46,
+                  "fontWeight": "600",
+                  "letterSpacing": -1.2,
+                  "lineHeight": 1,
+                  "content": "Green coffee from Kainantu, ready to sample.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "dwNIV",
+                  "name": "Supporting Line",
+                  "width": "fill_container",
+                  "fill": "$text-secondary",
+                  "fontFamily": "$font-body",
+                  "fontSize": 18,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.5,
+                  "content": "Compare lots by grade, process and price, then ask for the ones you want to cup.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "YWHBU",
+                  "name": "Hero Actions",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    4,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sDVZO",
+                      "name": "Request Sample Button",
+                      "width": "fill_container",
+                      "height": 52,
+                      "fill": "$action",
+                      "cornerRadius": 2,
+                      "padding": [
+                        0,
+                        26
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "O5AJ2",
+                          "name": "Button Label",
+                          "fill": "$on-action",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "content": "Request a sample"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "phNPY",
+                      "name": "View Lots Link",
+                      "width": "fill_container",
+                      "height": 52,
+                      "gap": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JDcTg",
+                          "name": "Link Label",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "content": "View current lots"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "M91nW",
+                          "name": "Link Arrow",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "arrow-down",
+                          "fill": "$text"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TRrSk",
+              "name": "Hero Photo",
+              "width": "fill_container",
+              "height": 300,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "L2Ki2",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Green Beans Photo",
+                  "width": 390,
+                  "height": 300,
+                  "fill": [
+                    {
+                      "type": "image",
+                      "enabled": true,
+                      "url": "images/generated-1.png",
+                      "mode": "cover"
+                    },
+                    {
+                      "type": "shader",
+                      "enabled": true,
+                      "url": "shaders/table-blend.glsl",
+                      "uniforms": {
+                        "u_image": "pencil:object",
+                        "u_page": "$bg",
+                        "u_surface": "#D6DFD7",
+                        "u_top": 1,
+                        "u_clear": 0.02,
+                        "u_solid": 0.5
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MNpgj",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Caption Anchor",
+                  "width": 390,
+                  "height": 300,
+                  "justifyContent": "end",
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZWaqf",
+                      "name": "Photo Caption",
+                      "fill": "$bg",
+                      "padding": [
+                        6,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Vz48s",
+                          "name": "Caption Label",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "normal",
+                          "content": "Illustrative image"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hLRLt",
+              "name": "Current Lots",
+              "width": "fill_container",
+              "fill": "$band",
+              "layout": "vertical",
+              "padding": [
+                0,
+                20,
+                24,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "MBCz0",
+                  "name": "Lots Header",
+                  "width": "fill_container",
+                  "height": 72,
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "EHSqg",
+                      "name": "Lots Title",
+                      "fill": "$text",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 24,
+                      "fontWeight": "600",
+                      "content": "Current lots"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E69iO6",
+                      "name": "Example Data Tag",
+                      "stroke": "$text",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "cornerRadius": 2,
+                      "padding": [
+                        5,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gqsTM",
+                          "name": "Example Data Label",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "content": "Example data"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "l5YPo4",
+                  "name": "Ridge Select Row",
+                  "width": "fill_container",
+                  "stroke": "$text",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": [
+                    18,
+                    0,
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RjMTQ",
+                      "name": "Lot Summary",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SnruL",
+                          "name": "Lot Name",
+                          "fill": "$text",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 26,
+                          "fontWeight": "600",
+                          "letterSpacing": -0.3,
+                          "content": "Ridge Select"
+                        },
+                        {
+                          "type": "text",
+                          "id": "MhhBw",
+                          "name": "Price Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "content": "US$4.45/lb"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "tc0V6",
+                      "name": "Grade and Process",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal",
+                      "content": "Grade A, washed"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JZvj3",
+                      "name": "Request Lot Link",
+                      "height": 48,
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Y3lYnH",
+                          "name": "Link Label",
+                          "fill": "$action",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "content": "Request a sample"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "G1sFuA",
+                          "name": "Link Arrow",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "arrow-right",
+                          "fill": "$action"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JczZd",
+                  "name": "Valley Blend Row",
+                  "width": "fill_container",
+                  "stroke": "$text",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": [
+                    18,
+                    0,
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "D5fwo6",
+                      "name": "Lot Summary",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "M4ge7",
+                          "name": "Lot Name",
+                          "fill": "$text",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 26,
+                          "fontWeight": "600",
+                          "letterSpacing": -0.3,
+                          "content": "Valley Blend"
+                        },
+                        {
+                          "type": "text",
+                          "id": "iND5v",
+                          "name": "Price Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "content": "US$4.25/lb"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "g21kI",
+                      "name": "Grade and Process",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal",
+                      "content": "Grade AX, washed"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tLgQL",
+                      "name": "Request Lot Link",
+                      "height": 48,
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OseFz",
+                          "name": "Link Label",
+                          "fill": "$action",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "content": "Request a sample"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "uyKtv",
+                          "name": "Link Arrow",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "arrow-right",
+                          "fill": "$action"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hLmXD",
+                  "name": "Highland Natural Row",
+                  "width": "fill_container",
+                  "stroke": "$text",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": [
+                    18,
+                    0,
+                    6,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JiMRv",
+                      "name": "Lot Summary",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "v51MJE",
+                          "name": "Lot Name",
+                          "fill": "$text",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 26,
+                          "fontWeight": "600",
+                          "letterSpacing": -0.3,
+                          "content": "Highland Natural"
+                        },
+                        {
+                          "type": "text",
+                          "id": "nESHv",
+                          "name": "Price Value",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "content": "US$5.60/lb"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "JrKY9",
+                      "name": "Grade and Process",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal",
+                      "content": "Grade AX, natural"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hjIR5",
+                      "name": "Request Lot Link",
+                      "height": 48,
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "tqWad",
+                          "name": "Link Label",
+                          "fill": "$action",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "content": "Request a sample"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "z3xlY2",
+                          "name": "Link Arrow",
+                          "width": 20,
+                          "height": 20,
+                          "library": "lucide",
+                          "icon": "arrow-right",
+                          "fill": "$action"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "bg": {
+      "type": "color",
+      "value": "#EEF2EC"
+    },
+    "band": {
+      "type": "color",
+      "value": "#D5DFD3"
+    },
+    "text": {
+      "type": "color",
+      "value": "#15251F"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#475A51"
+    },
+    "action": {
+      "type": "color",
+      "value": "#A61B34"
+    },
+    "on-action": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Familjen Grotesk"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Instrument Sans"
+    }
+  },
+  "fileToken": "534dffd1-473d-44f4-b36d-3c685aeb509a"
+}

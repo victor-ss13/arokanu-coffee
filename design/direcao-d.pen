@@ -1,0 +1,3501 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Desktop",
+      "children": [
+        {
+          "type": "frame",
+          "id": "PrQDc",
+          "x": 0,
+          "y": 0,
+          "name": "Desktop Home",
+          "width": 1440,
+          "fill": "$parchment",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Z8JGmQ",
+              "name": "Hero",
+              "width": 1440,
+              "height": 864,
+              "fill": "$background",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "w3A7hp",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Coffee Garden Photo",
+                  "width": 1440,
+                  "height": 864,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "generated-1.png",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "yYHly",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Landscape Shade",
+                  "width": 1440,
+                  "height": 864,
+                  "fill": [
+                    {
+                      "type": "gradient",
+                      "gradientType": "linear",
+                      "enabled": true,
+                      "rotation": 270,
+                      "size": {
+                        "height": 1
+                      },
+                      "colors": [
+                        {
+                          "color": "#10292BD9",
+                          "position": 0
+                        },
+                        {
+                          "color": "#10292BA6",
+                          "position": 0.46
+                        },
+                        {
+                          "color": "#10292B00",
+                          "position": 0.72
+                        }
+                      ]
+                    },
+                    {
+                      "type": "gradient",
+                      "gradientType": "linear",
+                      "enabled": true,
+                      "rotation": 180,
+                      "size": {
+                        "height": 1
+                      },
+                      "colors": [
+                        {
+                          "color": "#10292BE6",
+                          "position": 0
+                        },
+                        {
+                          "color": "#10292BA6",
+                          "position": 0.13
+                        },
+                        {
+                          "color": "#10292B00",
+                          "position": 0.27
+                        }
+                      ]
+                    },
+                    {
+                      "type": "gradient",
+                      "gradientType": "radial",
+                      "enabled": true,
+                      "rotation": 0,
+                      "size": {
+                        "width": 0.46,
+                        "height": 0.36
+                      },
+                      "colors": [
+                        {
+                          "color": "#10292BC2",
+                          "position": 0
+                        },
+                        {
+                          "color": "#10292BC2",
+                          "position": 0.45
+                        },
+                        {
+                          "color": "#10292B00",
+                          "position": 1
+                        }
+                      ],
+                      "center": {
+                        "x": 0.85,
+                        "y": 0.22
+                      }
+                    },
+                    {
+                      "type": "gradient",
+                      "gradientType": "radial",
+                      "enabled": true,
+                      "rotation": 0,
+                      "size": {
+                        "width": 0.34,
+                        "height": 0.4
+                      },
+                      "colors": [
+                        {
+                          "color": "#10292BD9",
+                          "position": 0
+                        },
+                        {
+                          "color": "#10292BD9",
+                          "position": 0.45
+                        },
+                        {
+                          "color": "#10292B00",
+                          "position": 1
+                        }
+                      ],
+                      "center": {
+                        "x": 0.95,
+                        "y": 0.72
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "amc76",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Altitude Line",
+                  "width": 1440,
+                  "height": 864,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "DXuVe",
+                      "x": 1359,
+                      "y": 172,
+                      "name": "Line",
+                      "width": 1,
+                      "height": 476,
+                      "fill": "$text"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "mKvO9",
+                      "x": 1347,
+                      "y": 172,
+                      "name": "Farms Tick",
+                      "width": 13,
+                      "height": 1,
+                      "fill": "$text"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "zRuw1",
+                      "x": 1347,
+                      "y": 647,
+                      "name": "Port Tick",
+                      "width": 13,
+                      "height": 1,
+                      "fill": "$text"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lW10L",
+                      "x": 1075,
+                      "y": 164,
+                      "name": "Farms End",
+                      "width": 260,
+                      "height": 59,
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bT6In",
+                          "name": "Farms End Place",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "lineHeight": 1.3,
+                          "content": "Coffee farms near Kainantu"
+                        },
+                        {
+                          "type": "text",
+                          "id": "K0V0B",
+                          "name": "Farms End Altitude",
+                          "fill": "$text",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 30,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.2,
+                          "content": "1,300–1,850 m"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cmvid",
+                      "x": 1075,
+                      "y": 597,
+                      "name": "Port End",
+                      "width": 260,
+                      "height": 59,
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kuwk2",
+                          "name": "Port End Place",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "500",
+                          "lineHeight": 1.3,
+                          "content": "Port of Lae"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Y0ZyC",
+                          "name": "Port End Altitude",
+                          "fill": "$text",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 30,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.2,
+                          "content": "Sea level"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lxiQn",
+                  "x": 0,
+                  "y": 40,
+                  "name": "Site Header",
+                  "width": 1440,
+                  "height": 96,
+                  "padding": [
+                    0,
+                    80
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rgj8G",
+                      "name": "Wordmark",
+                      "fill": "$text",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 30,
+                      "fontWeight": "500",
+                      "letterSpacing": -0.3,
+                      "content": "Arokanu Coffee"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SNBov",
+                      "name": "Header Actions",
+                      "gap": 40,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "k2CzAx",
+                          "name": "Main Navigation",
+                          "gap": 36,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "u16JAJ",
+                              "name": "Coffees Link",
+                              "height": 48,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "LXXMK",
+                                  "name": "Coffees Label",
+                                  "fill": "$text",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 18,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.2,
+                                  "content": "Coffees"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "K9Di9g",
+                              "name": "Origin Link",
+                              "height": 48,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "mIItj",
+                                  "name": "Origin Label",
+                                  "fill": "$text",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 18,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.2,
+                                  "content": "Origin"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "RBiQs",
+                              "name": "Quality & Export Link",
+                              "height": 48,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "wngOA",
+                                  "name": "Quality & Export Label",
+                                  "fill": "$text",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 18,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.2,
+                                  "content": "Quality & Export"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RcF8s",
+                          "name": "Request Sample Button",
+                          "height": 48,
+                          "fill": "$action",
+                          "cornerRadius": "$radius",
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "L13VPi",
+                              "name": "Button Label",
+                              "fill": "$on-action",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2,
+                              "content": "Request a sample"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oPZiQ",
+                  "x": 80,
+                  "y": 236,
+                  "name": "Hero Text",
+                  "width": 760,
+                  "height": 420,
+                  "layout": "vertical",
+                  "gap": 28,
+                  "justifyContent": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HVj6s",
+                      "name": "Headline",
+                      "width": "fill_container",
+                      "fill": "$text",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 96,
+                      "fontWeight": "normal",
+                      "letterSpacing": -2.4,
+                      "lineHeight": 1.02,
+                      "content": "From the highlands to your roastery.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RW8K0",
+                      "name": "Supporting Line",
+                      "width": "fill_container",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "Green coffee processed in Kainantu and prepared for export.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Bbq5Y",
+                      "name": "Hero Actions",
+                      "gap": 32,
+                      "padding": [
+                        8,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "F9JrL",
+                          "name": "Request Sample Button",
+                          "height": 56,
+                          "fill": "$action",
+                          "cornerRadius": "$radius",
+                          "padding": [
+                            0,
+                            32
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wWyis",
+                              "name": "Button Label",
+                              "fill": "$on-action",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2,
+                              "content": "Request a sample"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "MunDY",
+                          "name": "View Lots Link",
+                          "height": 56,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "i0rnB",
+                              "name": "Link Underline",
+                              "stroke": "$text",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "strokeAlignment": "inner",
+                              "padding": [
+                                0,
+                                0,
+                                3,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "gYOO6",
+                                  "name": "Link Label",
+                                  "fill": "$text",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 18,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.2,
+                                  "content": "View current lots"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GD8a3",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Demo Notice",
+                  "width": 1440,
+                  "height": 40,
+                  "fill": "$band",
+                  "padding": [
+                    0,
+                    80
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M3iIj4",
+                      "name": "Notice Text",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.2,
+                      "content": "Demo project. Arokanu Coffee is a fictional company."
+                    },
+                    {
+                      "type": "text",
+                      "id": "vSl4s",
+                      "name": "Image Caption",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.2,
+                      "content": "Illustrative image"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yGXPE",
+              "name": "Current Lots",
+              "width": 1440,
+              "height": 419,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "k5pfLk",
+                  "x": 80,
+                  "y": -160,
+                  "name": "Lot Panel",
+                  "width": 1280,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#10292B2E",
+                    "offset": {
+                      "x": 0,
+                      "y": 16
+                    },
+                    "blur": 40
+                  },
+                  "fill": "$panel",
+                  "cornerRadius": "$radius",
+                  "layout": "vertical",
+                  "padding": [
+                    32,
+                    48,
+                    16,
+                    48
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kckq1",
+                      "name": "Lots Header",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wt7Oz",
+                          "name": "Lots Title",
+                          "fill": "$text-on-light",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 44,
+                          "fontWeight": "normal",
+                          "letterSpacing": -0.6599999999999999,
+                          "lineHeight": 1.05,
+                          "content": "Current lots"
+                        },
+                        {
+                          "type": "text",
+                          "id": "o9oLBa",
+                          "name": "Example Label",
+                          "fill": "$text-secondary-on-light",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "lineHeight": 1.3,
+                          "content": "Example data"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "O49vF",
+                      "name": "Column Names",
+                      "width": "fill_container",
+                      "stroke": "$text-on-light",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "padding": [
+                        20,
+                        0,
+                        12,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "inBuA",
+                          "name": "Lot Column",
+                          "width": 372,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Yumca",
+                              "name": "Lot Column Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "500",
+                              "lineHeight": 1.3,
+                              "content": "Lot"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "u5HW2h",
+                          "name": "Altitude Column",
+                          "width": 200,
+                          "padding": [
+                            0,
+                            0,
+                            0,
+                            30
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "K8tAQ",
+                              "name": "Altitude Column Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "500",
+                              "lineHeight": 1.3,
+                              "content": "Altitude"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OAk1q",
+                          "name": "Grade Column",
+                          "width": 130,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rFIeS",
+                              "name": "Grade Column Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "500",
+                              "lineHeight": 1.3,
+                              "content": "Grade"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dH1p6",
+                          "name": "Process Column",
+                          "width": 170,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "sTcY5",
+                              "name": "Process Column Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "500",
+                              "lineHeight": 1.3,
+                              "content": "Process"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "m4u2H",
+                          "name": "Price Column",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qYkHa",
+                              "name": "Price Column Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "500",
+                              "lineHeight": 1.3,
+                              "content": "Price"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "MdxCd",
+                          "name": "Action Column",
+                          "width": 142,
+                          "height": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Z3Nn9",
+                      "name": "Highland Natural Row",
+                      "width": "fill_container",
+                      "height": 104,
+                      "stroke": "$rule",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zTkrz",
+                          "name": "Lot Cell",
+                          "width": 372,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cNUvP",
+                              "name": "Lot Name",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 36,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.4,
+                              "lineHeight": 1.05,
+                              "content": "Highland Natural"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pf7vW",
+                          "name": "Altitude Cell",
+                          "width": 200,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "IHEnp",
+                              "name": "Altitude Mark",
+                              "width": 16,
+                              "height": 64,
+                              "layout": "none",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "A03eqZ",
+                                  "x": 14,
+                                  "y": 0,
+                                  "name": "Mark Line",
+                                  "width": 1,
+                                  "height": 64,
+                                  "fill": "$bronze"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "CIrTM",
+                                  "x": 0,
+                                  "y": 3,
+                                  "name": "Mark Tick",
+                                  "width": 15,
+                                  "height": 3,
+                                  "fill": "$bronze"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "METzl",
+                              "name": "Lot Altitude",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "1,750 m"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CmDTN",
+                          "name": "Grade Cell",
+                          "width": 130,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rClQ2",
+                              "name": "Lot Grade",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "AX"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "I0SlO",
+                          "name": "Process Cell",
+                          "width": 170,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "h53D2",
+                              "name": "Lot Process",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Natural"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ASemR",
+                          "name": "Price Cell",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "p0Y8y6",
+                              "name": "Lot Price",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 22,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3,
+                              "content": "US$5.60/lb"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "C08wS6",
+                          "name": "Request Sample Link",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "mNNC3",
+                              "name": "Link Underline",
+                              "stroke": "$bronze",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "strokeAlignment": "inner",
+                              "padding": [
+                                0,
+                                0,
+                                3,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "mNkpd",
+                                  "name": "Link Label",
+                                  "fill": "$bronze",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 18,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.2,
+                                  "content": "Request a sample"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yBZkf",
+                      "name": "Ridge Select Row",
+                      "width": "fill_container",
+                      "height": 104,
+                      "stroke": "$rule",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PQ0VV",
+                          "name": "Lot Cell",
+                          "width": 372,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "CUoxf",
+                              "name": "Lot Name",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 36,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.4,
+                              "lineHeight": 1.05,
+                              "content": "Ridge Select"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "p1iXvo",
+                          "name": "Altitude Cell",
+                          "width": 200,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "D5RIf",
+                              "name": "Altitude Mark",
+                              "width": 16,
+                              "height": 64,
+                              "layout": "none",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "yY5cO",
+                                  "x": 14,
+                                  "y": 0,
+                                  "name": "Mark Line",
+                                  "width": 1,
+                                  "height": 64,
+                                  "fill": "$bronze"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "GMsSD",
+                                  "x": 0,
+                                  "y": 8,
+                                  "name": "Mark Tick",
+                                  "width": 15,
+                                  "height": 3,
+                                  "fill": "$bronze"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "TfY5a",
+                              "name": "Lot Altitude",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "1,600 m"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wKOWW",
+                          "name": "Grade Cell",
+                          "width": 130,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vUxm6",
+                              "name": "Lot Grade",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "A"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HQ3yj",
+                          "name": "Process Cell",
+                          "width": 170,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Zwu4P",
+                              "name": "Lot Process",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Washed"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZcMlb",
+                          "name": "Price Cell",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wNvVy",
+                              "name": "Lot Price",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 22,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3,
+                              "content": "US$4.45/lb"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pdygk",
+                          "name": "Request Sample Link",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Q3Yb2b",
+                              "name": "Link Underline",
+                              "stroke": "$bronze",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "strokeAlignment": "inner",
+                              "padding": [
+                                0,
+                                0,
+                                3,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "CdjSm",
+                                  "name": "Link Label",
+                                  "fill": "$bronze",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 18,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.2,
+                                  "content": "Request a sample"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "z7XMfn",
+                      "name": "Valley Blend Row",
+                      "width": "fill_container",
+                      "height": 104,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nVWrQ",
+                          "name": "Lot Cell",
+                          "width": 372,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "DPrj9",
+                              "name": "Lot Name",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 36,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.4,
+                              "lineHeight": 1.05,
+                              "content": "Valley Blend"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "V9cCt",
+                          "name": "Altitude Cell",
+                          "width": 200,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "A7EFJ",
+                              "name": "Altitude Mark",
+                              "width": 16,
+                              "height": 64,
+                              "layout": "none",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "UXlAa",
+                                  "x": 14,
+                                  "y": 0,
+                                  "name": "Mark Line",
+                                  "width": 1,
+                                  "height": 64,
+                                  "fill": "$bronze"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "wrjnb",
+                                  "x": 0,
+                                  "y": 15,
+                                  "name": "Mark Tick",
+                                  "width": 15,
+                                  "height": 3,
+                                  "fill": "$bronze"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "OYqUJ",
+                              "name": "Lot Altitude",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "1,400 m"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "mIHwA",
+                          "name": "Grade Cell",
+                          "width": 130,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dzSXL",
+                              "name": "Lot Grade",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "AX"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qRPRb",
+                          "name": "Process Cell",
+                          "width": 170,
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ANsQ1",
+                              "name": "Lot Process",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Washed"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "U6nPr4",
+                          "name": "Price Cell",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MyEyu",
+                              "name": "Lot Price",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 22,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3,
+                              "content": "US$4.25/lb"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pqZ9R",
+                          "name": "Request Sample Link",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "lAC6e",
+                              "name": "Link Underline",
+                              "stroke": "$bronze",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "strokeAlignment": "inner",
+                              "padding": [
+                                0,
+                                0,
+                                3,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "tyJ6l",
+                                  "name": "Link Label",
+                                  "fill": "$bronze",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 18,
+                                  "fontWeight": "600",
+                                  "lineHeight": 1.2,
+                                  "content": "Request a sample"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PVhKU",
+              "name": "Processing",
+              "width": 1440,
+              "height": 792,
+              "fill": "$parchment",
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "Bw6Z8",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Green Beans Photo",
+                  "width": 944,
+                  "height": 792,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "generated-2.png",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "Xei29",
+                  "x": 864,
+                  "y": 88,
+                  "name": "Steps Block",
+                  "width": 496,
+                  "fill": "$straw",
+                  "cornerRadius": "$radius",
+                  "layout": "vertical",
+                  "gap": 36,
+                  "padding": 56,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dGHxU",
+                      "name": "Processing Title",
+                      "width": 384,
+                      "fill": "$text-on-light",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 52,
+                      "fontWeight": "normal",
+                      "letterSpacing": -0.9,
+                      "lineHeight": 1.05,
+                      "content": "From cherry to green bean.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YcNAu",
+                      "name": "Processing Steps",
+                      "width": "fill_container",
+                      "height": 336,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "C2KIy",
+                          "x": 0,
+                          "y": 28,
+                          "name": "Steps Line",
+                          "width": 1,
+                          "height": 280,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "M1Dlh",
+                          "x": 0,
+                          "y": 28,
+                          "name": "Picking Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "POGHm",
+                          "x": 36,
+                          "y": 0,
+                          "name": "Picking Step",
+                          "height": 56,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fUOOl",
+                              "name": "Picking Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 34,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Picking"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "hDWvP",
+                          "x": 0,
+                          "y": 84,
+                          "name": "Pulping Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CWraf",
+                          "x": 36,
+                          "y": 56,
+                          "name": "Pulping Step",
+                          "height": 56,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dHQkG",
+                              "name": "Pulping Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 34,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Pulping"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "zI2Mi",
+                          "x": 0,
+                          "y": 140,
+                          "name": "Fermenting Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "B8Ztd",
+                          "x": 36,
+                          "y": 112,
+                          "name": "Fermenting Step",
+                          "height": 56,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MU2WI",
+                              "name": "Fermenting Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 34,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Fermenting"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "VlXGO",
+                          "x": 0,
+                          "y": 196,
+                          "name": "Washing Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "w6SZnW",
+                          "x": 36,
+                          "y": 168,
+                          "name": "Washing Step",
+                          "height": 56,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cqUHy",
+                              "name": "Washing Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 34,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Washing"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "sBaaZ",
+                          "x": 0,
+                          "y": 252,
+                          "name": "Drying Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "mkWAr",
+                          "x": 36,
+                          "y": 224,
+                          "name": "Drying Step",
+                          "height": 56,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "R10OY",
+                              "name": "Drying Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 34,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Drying"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "LWZ6e",
+                          "x": 0,
+                          "y": 307,
+                          "name": "Sorting Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JDsRU",
+                          "x": 36,
+                          "y": 280,
+                          "name": "Sorting Step",
+                          "height": 56,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fZuR5",
+                              "name": "Sorting Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 34,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Sorting"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "M8F4e",
+                  "x": 968,
+                  "y": 744,
+                  "name": "Image Caption",
+                  "fill": "$text-secondary-on-light",
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.2,
+                  "content": "Illustrative image"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZiEBS",
+              "name": "Export Call to Action",
+              "width": "fill_container",
+              "fill": "$background",
+              "padding": [
+                112,
+                80
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "SpjYD",
+                  "name": "Export Title",
+                  "width": 530,
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 80,
+                  "fontWeight": "normal",
+                  "letterSpacing": -1.8,
+                  "lineHeight": 1.02,
+                  "content": "Taste it before you buy it.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "zqoUE",
+                  "name": "Export Action",
+                  "width": 512,
+                  "layout": "vertical",
+                  "gap": 28,
+                  "padding": [
+                    0,
+                    0,
+                    8,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "r0bpbj",
+                      "name": "Export Text",
+                      "width": "fill_container",
+                      "fill": "$text-secondary",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "Tell us which lots interest you and where to send the sample.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jBGED",
+                      "name": "Request Sample Button",
+                      "height": 56,
+                      "fill": "$action",
+                      "cornerRadius": "$radius",
+                      "padding": [
+                        0,
+                        32
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bvuII",
+                          "name": "Button Label",
+                          "fill": "$on-action",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "600",
+                          "lineHeight": 1.2,
+                          "content": "Request a sample"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "id": "sQcLX",
+      "name": "Mobile",
+      "children": [
+        {
+          "type": "frame",
+          "id": "u9BnCT",
+          "x": 0,
+          "y": 0,
+          "name": "Mobile Home",
+          "width": 390,
+          "fill": "$parchment",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "DqqHU",
+              "name": "Hero",
+              "width": 390,
+              "height": 800,
+              "fill": "$background",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "NGyKa",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Coffee Garden Photo",
+                  "width": 390,
+                  "height": 800,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "generated.png",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "KlKtt",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Landscape Shade",
+                  "width": 390,
+                  "height": 800,
+                  "fill": [
+                    {
+                      "type": "gradient",
+                      "gradientType": "linear",
+                      "enabled": true,
+                      "rotation": 180,
+                      "size": {
+                        "height": 1
+                      },
+                      "colors": [
+                        {
+                          "color": "#10292BE6",
+                          "position": 0
+                        },
+                        {
+                          "color": "#10292BB3",
+                          "position": 0.12
+                        },
+                        {
+                          "color": "#10292B00",
+                          "position": 0.3
+                        },
+                        {
+                          "color": "#10292B00",
+                          "position": 0.4
+                        },
+                        {
+                          "color": "#10292BD9",
+                          "position": 0.57
+                        },
+                        {
+                          "color": "#10292BF2",
+                          "position": 0.75
+                        },
+                        {
+                          "color": "#10292BFF",
+                          "position": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "gradient",
+                      "gradientType": "radial",
+                      "enabled": true,
+                      "rotation": 0,
+                      "size": {
+                        "width": 1.1,
+                        "height": 0.26
+                      },
+                      "colors": [
+                        {
+                          "color": "#10292BA6",
+                          "position": 0
+                        },
+                        {
+                          "color": "#10292BA6",
+                          "position": 0.45
+                        },
+                        {
+                          "color": "#10292B00",
+                          "position": 1
+                        }
+                      ],
+                      "center": {
+                        "x": 0.78,
+                        "y": 0.2
+                      }
+                    },
+                    {
+                      "type": "gradient",
+                      "gradientType": "radial",
+                      "enabled": true,
+                      "rotation": 0,
+                      "size": {
+                        "width": 1.2,
+                        "height": 0.26
+                      },
+                      "colors": [
+                        {
+                          "color": "#10292BBF",
+                          "position": 0
+                        },
+                        {
+                          "color": "#10292BBF",
+                          "position": 0.45
+                        },
+                        {
+                          "color": "#10292B00",
+                          "position": 1
+                        }
+                      ],
+                      "center": {
+                        "x": 0.95,
+                        "y": 0.345
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "K9O2cS",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Altitude Line",
+                  "width": 390,
+                  "height": 800,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "f0l2Zs",
+                      "x": 365,
+                      "y": 128,
+                      "name": "Line",
+                      "width": 1,
+                      "height": 164,
+                      "fill": "$text"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "XVXbG",
+                      "x": 353,
+                      "y": 128,
+                      "name": "Farms Tick",
+                      "width": 13,
+                      "height": 1,
+                      "fill": "$text"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "KR96U",
+                      "x": 353,
+                      "y": 291,
+                      "name": "Port Tick",
+                      "width": 13,
+                      "height": 1,
+                      "fill": "$text"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yQatx",
+                      "x": 101,
+                      "y": 120,
+                      "name": "Farms End",
+                      "width": 240,
+                      "height": 47,
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Ng2CI",
+                          "name": "Farms End Place",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "lineHeight": 1.3,
+                          "content": "Coffee farms near Kainantu"
+                        },
+                        {
+                          "type": "text",
+                          "id": "s12xo",
+                          "name": "Farms End Altitude",
+                          "fill": "$text",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 22,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.2,
+                          "content": "1,300–1,850 m"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "I2CrEL",
+                      "x": 101,
+                      "y": 253,
+                      "name": "Port End",
+                      "width": 240,
+                      "height": 47,
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DbKVi",
+                          "name": "Port End Place",
+                          "fill": "$text",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "lineHeight": 1.3,
+                          "content": "Port of Lae"
+                        },
+                        {
+                          "type": "text",
+                          "id": "y4WCa",
+                          "name": "Port End Altitude",
+                          "fill": "$text",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 22,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.2,
+                          "content": "Sea level"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oJPi8",
+                  "x": 0,
+                  "y": 36,
+                  "name": "Site Header",
+                  "width": 390,
+                  "height": 64,
+                  "padding": [
+                    0,
+                    12,
+                    0,
+                    24
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mTWEW",
+                      "name": "Wordmark",
+                      "fill": "$text",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 24,
+                      "fontWeight": "500",
+                      "letterSpacing": -0.3,
+                      "content": "Arokanu Coffee"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bodoC",
+                      "name": "Header Controls",
+                      "gap": 4,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "EZKpy",
+                          "name": "Language Switcher",
+                          "height": 48,
+                          "gap": 6,
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "zXMov",
+                              "name": "Globe Icon",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "globe",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "MNeZc",
+                              "name": "Language Label",
+                              "fill": "$text",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2,
+                              "content": "EN"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Cy6ls",
+                          "name": "Menu Button",
+                          "width": 48,
+                          "height": 48,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "WB51v",
+                              "name": "Menu Icon",
+                              "width": 26,
+                              "height": 26,
+                              "library": "lucide",
+                              "icon": "menu",
+                              "fill": "$text"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RBm3m",
+                  "x": 24,
+                  "y": 432,
+                  "name": "Hero Text",
+                  "width": 342,
+                  "height": 320,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "justifyContent": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bXLl5",
+                      "name": "Headline",
+                      "width": "fill_container",
+                      "fill": "$text",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 44,
+                      "fontWeight": "normal",
+                      "letterSpacing": -1.1,
+                      "lineHeight": 1.02,
+                      "content": "From the highlands to your roastery.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RfnVx",
+                      "name": "Supporting Line",
+                      "width": "fill_container",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.5,
+                      "content": "Green coffee processed in Kainantu and prepared for export.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FfsYO",
+                      "name": "Hero Actions",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        4,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "HNAz6",
+                          "name": "Request Sample Button",
+                          "width": "fill_container",
+                          "height": 56,
+                          "fill": "$action",
+                          "cornerRadius": "$radius",
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "pkgBF",
+                              "name": "Button Label",
+                              "fill": "$on-action",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2,
+                              "content": "Request a sample"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "M32P8",
+                          "name": "View Lots Link",
+                          "width": "fill_container",
+                          "height": 48,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "smfvz",
+                              "name": "Link Underline",
+                              "stroke": "$text",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "strokeAlignment": "inner",
+                              "padding": [
+                                0,
+                                0,
+                                3,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "lUwVS",
+                                  "name": "Link Label",
+                                  "fill": "$text",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 18,
+                                  "fontWeight": "500",
+                                  "lineHeight": 1.2,
+                                  "content": "View current lots"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VCTQD",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Demo Notice",
+                  "width": 390,
+                  "height": 36,
+                  "fill": "$band",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "padding": [
+                    0,
+                    24
+                  ],
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YG0gv",
+                      "name": "Notice Text",
+                      "width": "fill_container",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.35,
+                      "content": "Demo project. Arokanu Coffee is a fictional company.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "cQE8Z",
+                  "x": 24,
+                  "y": 766,
+                  "name": "Image Caption",
+                  "fill": "$text-secondary",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.2,
+                  "content": "Illustrative image"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Hz3FE",
+              "name": "Current Lots",
+              "width": "fill_container",
+              "fill": "$panel",
+              "layout": "vertical",
+              "padding": [
+                40,
+                24,
+                24,
+                24
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "iTrh8",
+                  "name": "Lots Header",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "K08NI",
+                      "name": "Lots Title",
+                      "fill": "$text-on-light",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 36,
+                      "fontWeight": "normal",
+                      "letterSpacing": -0.54,
+                      "lineHeight": 1.05,
+                      "content": "Current lots"
+                    },
+                    {
+                      "type": "text",
+                      "id": "L0r3DP",
+                      "name": "Example Label",
+                      "fill": "$text-secondary-on-light",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "500",
+                      "lineHeight": 1.3,
+                      "content": "Example data"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "K6OQY",
+                  "name": "Header Space",
+                  "width": 1,
+                  "height": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "Z87pdU",
+                  "name": "Highland Natural Lot",
+                  "width": "fill_container",
+                  "stroke": "$text-on-light",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": [
+                    24,
+                    0,
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Turm1",
+                      "name": "Name and Price",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "v8Vn9R",
+                          "name": "Lot Name",
+                          "fill": "$text-on-light",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 30,
+                          "fontWeight": "normal",
+                          "letterSpacing": -0.3,
+                          "lineHeight": 1.05,
+                          "content": "Highland Natural"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Nqk2K",
+                          "name": "Price",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tqhbR",
+                              "name": "Price Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Price"
+                            },
+                            {
+                              "type": "text",
+                              "id": "na0Xt",
+                              "name": "Lot Price",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 20,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3,
+                              "content": "US$5.60/lb"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "u7Xlg",
+                      "name": "Lot Details",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "VhrER",
+                          "name": "Altitude",
+                          "width": 150,
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "WxW9F",
+                              "name": "Altitude Mark",
+                              "width": 16,
+                              "height": 52,
+                              "layout": "none",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "S6R4c",
+                                  "x": 14,
+                                  "y": 0,
+                                  "name": "Mark Line",
+                                  "width": 1,
+                                  "height": 52,
+                                  "fill": "$bronze"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "RTH2f",
+                                  "x": 0,
+                                  "y": 3,
+                                  "name": "Mark Tick",
+                                  "width": 15,
+                                  "height": 3,
+                                  "fill": "$bronze"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "aBVpy",
+                              "name": "Altitude Detail",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "vIQGM",
+                                  "name": "Altitude Name",
+                                  "fill": "$text-secondary-on-light",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.3,
+                                  "content": "Altitude"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "VSSmV",
+                                  "name": "Lot Altitude",
+                                  "fill": "$text-on-light",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.3,
+                                  "content": "1,750 m"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Ic38r",
+                          "name": "Grade Detail",
+                          "width": 96,
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vDn0A",
+                              "name": "Grade Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Grade"
+                            },
+                            {
+                              "type": "text",
+                              "id": "z2M3hd",
+                              "name": "Lot Grade",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "AX"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "z2OPW",
+                          "name": "Process Detail",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Xu2FQ",
+                              "name": "Process Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Process"
+                            },
+                            {
+                              "type": "text",
+                              "id": "yRduC",
+                              "name": "Lot Process",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Natural"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SxvhN",
+                      "name": "Request Sample Link",
+                      "height": 48,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "X99ov",
+                          "name": "Link Underline",
+                          "stroke": "$bronze",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            0,
+                            0,
+                            3,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "v7j8Qt",
+                              "name": "Link Label",
+                              "fill": "$bronze",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2,
+                              "content": "Request a sample"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Mt4eO",
+                  "name": "Ridge Select Lot",
+                  "width": "fill_container",
+                  "stroke": "$rule",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": [
+                    24,
+                    0,
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nwPSO",
+                      "name": "Name and Price",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "tRxal",
+                          "name": "Lot Name",
+                          "fill": "$text-on-light",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 30,
+                          "fontWeight": "normal",
+                          "letterSpacing": -0.3,
+                          "lineHeight": 1.05,
+                          "content": "Ridge Select"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KmkSV",
+                          "name": "Price",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "OBKu9",
+                              "name": "Price Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Price"
+                            },
+                            {
+                              "type": "text",
+                              "id": "LEEOR",
+                              "name": "Lot Price",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 20,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3,
+                              "content": "US$4.45/lb"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "asrVR",
+                      "name": "Lot Details",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "aWOOy",
+                          "name": "Altitude",
+                          "width": 150,
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "PTYRX",
+                              "name": "Altitude Mark",
+                              "width": 16,
+                              "height": 52,
+                              "layout": "none",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "mRsGA",
+                                  "x": 14,
+                                  "y": 0,
+                                  "name": "Mark Line",
+                                  "width": 1,
+                                  "height": 52,
+                                  "fill": "$bronze"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "o2Zur8",
+                                  "x": 0,
+                                  "y": 7,
+                                  "name": "Mark Tick",
+                                  "width": 15,
+                                  "height": 3,
+                                  "fill": "$bronze"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Mc7Jq",
+                              "name": "Altitude Detail",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "uplIa",
+                                  "name": "Altitude Name",
+                                  "fill": "$text-secondary-on-light",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.3,
+                                  "content": "Altitude"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "wZGCt",
+                                  "name": "Lot Altitude",
+                                  "fill": "$text-on-light",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.3,
+                                  "content": "1,600 m"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LVt8U",
+                          "name": "Grade Detail",
+                          "width": 96,
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "VVnFj",
+                              "name": "Grade Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Grade"
+                            },
+                            {
+                              "type": "text",
+                              "id": "c3mkS",
+                              "name": "Lot Grade",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "A"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lwD0O",
+                          "name": "Process Detail",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Dloib",
+                              "name": "Process Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Process"
+                            },
+                            {
+                              "type": "text",
+                              "id": "iiwbw",
+                              "name": "Lot Process",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Washed"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "H12LSp",
+                      "name": "Request Sample Link",
+                      "height": 48,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "usKum",
+                          "name": "Link Underline",
+                          "stroke": "$bronze",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            0,
+                            0,
+                            3,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FxXSn",
+                              "name": "Link Label",
+                              "fill": "$bronze",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2,
+                              "content": "Request a sample"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kzW2L",
+                  "name": "Valley Blend Lot",
+                  "width": "fill_container",
+                  "stroke": "$rule",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": [
+                    24,
+                    0,
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "eZreY",
+                      "name": "Name and Price",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Xpdqw",
+                          "name": "Lot Name",
+                          "fill": "$text-on-light",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 30,
+                          "fontWeight": "normal",
+                          "letterSpacing": -0.3,
+                          "lineHeight": 1.05,
+                          "content": "Valley Blend"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "G0uQkt",
+                          "name": "Price",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "d6zwm",
+                              "name": "Price Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Price"
+                            },
+                            {
+                              "type": "text",
+                              "id": "d8CLK",
+                              "name": "Lot Price",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 20,
+                              "fontWeight": "600",
+                              "lineHeight": 1.3,
+                              "content": "US$4.25/lb"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vS5LJ",
+                      "name": "Lot Details",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "As4if",
+                          "name": "Altitude",
+                          "width": 150,
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "WoUgE",
+                              "name": "Altitude Mark",
+                              "width": 16,
+                              "height": 52,
+                              "layout": "none",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "zRwNr",
+                                  "x": 14,
+                                  "y": 0,
+                                  "name": "Mark Line",
+                                  "width": 1,
+                                  "height": 52,
+                                  "fill": "$bronze"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "UImN4",
+                                  "x": 0,
+                                  "y": 12,
+                                  "name": "Mark Tick",
+                                  "width": 15,
+                                  "height": 3,
+                                  "fill": "$bronze"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "TfRkH",
+                              "name": "Altitude Detail",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "udadW",
+                                  "name": "Altitude Name",
+                                  "fill": "$text-secondary-on-light",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.3,
+                                  "content": "Altitude"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "uO66O",
+                                  "name": "Lot Altitude",
+                                  "fill": "$text-on-light",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.3,
+                                  "content": "1,400 m"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zJcD8",
+                          "name": "Grade Detail",
+                          "width": 96,
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Y8eGl",
+                              "name": "Grade Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Grade"
+                            },
+                            {
+                              "type": "text",
+                              "id": "kpFB1",
+                              "name": "Lot Grade",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "AX"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "czAhO",
+                          "name": "Process Detail",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qkBhr",
+                              "name": "Process Name",
+                              "fill": "$text-secondary-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Process"
+                            },
+                            {
+                              "type": "text",
+                              "id": "n9LKx",
+                              "name": "Lot Process",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.3,
+                              "content": "Washed"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KEz88",
+                      "name": "Request Sample Link",
+                      "height": 48,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "h6S1ev",
+                          "name": "Link Underline",
+                          "stroke": "$bronze",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            0,
+                            0,
+                            3,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "C2v5gv",
+                              "name": "Link Label",
+                              "fill": "$bronze",
+                              "fontFamily": "$font-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "lineHeight": 1.2,
+                              "content": "Request a sample"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RbPbv",
+              "name": "Processing",
+              "width": 390,
+              "height": 844,
+              "fill": "$parchment",
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "f20iJ",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Green Beans Photo",
+                  "width": 390,
+                  "height": 380,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "generated-2.png",
+                    "mode": "cover",
+                    "transform": [
+                      1.8,
+                      0,
+                      0,
+                      1.8,
+                      -0.4,
+                      -0.4
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "CoavV",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Caption Plate",
+                  "fill": "$background",
+                  "padding": [
+                    6,
+                    12,
+                    6,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WxiYd",
+                      "name": "Image Caption",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.2,
+                      "content": "Illustrative image"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wQwAp",
+                  "x": 24,
+                  "y": 324,
+                  "name": "Steps Block",
+                  "width": 366,
+                  "fill": "$straw",
+                  "cornerRadius": [
+                    4,
+                    0,
+                    0,
+                    4
+                  ],
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    36,
+                    24,
+                    32,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kToeO",
+                      "name": "Processing Title",
+                      "width": "fill_container",
+                      "fill": "$text-on-light",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 40,
+                      "fontWeight": "normal",
+                      "letterSpacing": -0.7,
+                      "lineHeight": 1.05,
+                      "content": "From cherry to green bean.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ceoh8",
+                      "name": "Processing Steps",
+                      "width": "fill_container",
+                      "height": 288,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "AHfU2",
+                          "x": 0,
+                          "y": 24,
+                          "name": "Steps Line",
+                          "width": 1,
+                          "height": 240,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "v0EPiF",
+                          "x": 0,
+                          "y": 24,
+                          "name": "Picking Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "l5OC10",
+                          "x": 36,
+                          "y": 0,
+                          "name": "Picking Step",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nuveq",
+                              "name": "Picking Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 28,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Picking"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "XGRvx",
+                          "x": 0,
+                          "y": 72,
+                          "name": "Pulping Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cGJhH",
+                          "x": 36,
+                          "y": 48,
+                          "name": "Pulping Step",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "J2flx",
+                              "name": "Pulping Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 28,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Pulping"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "OLjfH",
+                          "x": 0,
+                          "y": 120,
+                          "name": "Fermenting Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "D8loe",
+                          "x": 36,
+                          "y": 96,
+                          "name": "Fermenting Step",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ooHLm",
+                              "name": "Fermenting Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 28,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Fermenting"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "tMtPT",
+                          "x": 0,
+                          "y": 168,
+                          "name": "Washing Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hh4Tg",
+                          "x": 36,
+                          "y": 144,
+                          "name": "Washing Step",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rbG0E",
+                              "name": "Washing Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 28,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Washing"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "QhVhI",
+                          "x": 0,
+                          "y": 216,
+                          "name": "Drying Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "kSBga",
+                          "x": 36,
+                          "y": 192,
+                          "name": "Drying Step",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bhKgW",
+                              "name": "Drying Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 28,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Drying"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "Sue1p",
+                          "x": 0,
+                          "y": 263,
+                          "name": "Sorting Tick",
+                          "width": 20,
+                          "height": 1,
+                          "fill": "$bronze"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jnp8s",
+                          "x": 36,
+                          "y": 240,
+                          "name": "Sorting Step",
+                          "height": 48,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ov5ki",
+                              "name": "Sorting Label",
+                              "fill": "$text-on-light",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 28,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.1,
+                              "content": "Sorting"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CnISG",
+              "name": "Export Call to Action",
+              "width": "fill_container",
+              "fill": "$background",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": [
+                64,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "M8h61",
+                  "name": "Export Title",
+                  "width": 290,
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 44,
+                  "fontWeight": "normal",
+                  "letterSpacing": -1.1,
+                  "lineHeight": 1.02,
+                  "content": "Taste it before you buy it.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Lk6xG",
+                  "name": "Export Text",
+                  "width": "fill_container",
+                  "fill": "$text-secondary",
+                  "fontFamily": "$font-body",
+                  "fontSize": 18,
+                  "fontWeight": "normal",
+                  "lineHeight": 1.5,
+                  "content": "Tell us which lots interest you and where to send the sample.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "r4E7H",
+                  "name": "Request Sample Button",
+                  "width": "fill_container",
+                  "height": 56,
+                  "fill": "$action",
+                  "cornerRadius": "$radius",
+                  "padding": [
+                    0,
+                    32
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mVXFR",
+                      "name": "Button Label",
+                      "fill": "$on-action",
+                      "fontFamily": "$font-body",
+                      "fontSize": 18,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Request a sample"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "background": {
+      "type": "color",
+      "value": "#10292B"
+    },
+    "band": {
+      "type": "color",
+      "value": "#1B3A3C"
+    },
+    "text": {
+      "type": "color",
+      "value": "#EDF3F1"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#A9C0BC"
+    },
+    "action": {
+      "type": "color",
+      "value": "#F2B84B"
+    },
+    "on-action": {
+      "type": "color",
+      "value": "#10292B"
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Newsreader"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Hanken Grotesk"
+    },
+    "radius": {
+      "type": "number",
+      "value": 4
+    },
+    "parchment": {
+      "type": "color",
+      "value": "#F6F0E1"
+    },
+    "panel": {
+      "type": "color",
+      "value": "#FFFDF7"
+    },
+    "straw": {
+      "type": "color",
+      "value": "#E3D3AE"
+    },
+    "text-on-light": {
+      "type": "color",
+      "value": "#10292B"
+    },
+    "text-secondary-on-light": {
+      "type": "color",
+      "value": "#4B5F5E"
+    },
+    "bronze": {
+      "type": "color",
+      "value": "#7A4F12"
+    },
+    "rule": {
+      "type": "color",
+      "value": "#DDD3BC"
+    }
+  },
+  "fileToken": "8083c980-53ae-4c02-95d1-ebd10724fd1b"
+}
