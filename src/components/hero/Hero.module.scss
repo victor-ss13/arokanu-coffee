@@ -114,6 +114,23 @@
   }
 }
 
+.meter {
+  grid-area: meter;
+  position: relative;
+  justify-self: end;
+
+  // The photo is lightest behind "Port of Lae": a soft shade there
+  @include from(lg) {
+    &::before {
+      content: "";
+      position: absolute;
+      inset: auto calc(-1 * var(--gutter)) calc(-1 * var(--space-96)) 0;
+      height: 260px;
+      background: radial-gradient(closest-side, shade(70%), transparent);
+    }
+  }
+}
+
 .caption {
   grid-area: caption;
   margin: 0;

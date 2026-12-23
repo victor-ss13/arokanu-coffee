@@ -3,10 +3,11 @@ import { HeroPicture } from "@/components/hero-picture/HeroPicture";
 import { heroPhoto } from "@/data/photos";
 import { locales, pathFor, type Locale } from "@/i18n/locales";
 import styles from "./Hero.module.scss";
+import { AltitudeMeter } from "@/components/altitude-meter/AltitudeMeter";
 
 export function Hero({ locale }: { locale: Locale }) {
   const { dict } = locales[locale];
-  const { title, text, viewLots, photoAlt } = dict.home;
+  const { title, text, viewLots, photoAlt, meter } = dict.home;
 
   return (
     <section className={styles.hero} data-theme="dark">
@@ -28,6 +29,9 @@ export function Hero({ locale }: { locale: Locale }) {
               {viewLots}
             </a>
           </div>
+        </div>
+        <div className={styles.meter}>
+          <AltitudeMeter top={meter.farms} bottom={meter.port} />
         </div>
         <p className={styles.caption}>{dict.illustrativeImage}</p>
       </div>
