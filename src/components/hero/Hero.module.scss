@@ -1,0 +1,140 @@
+@use "../../styles/mixins" as *;
+
+// The dark green of the shade, from 0% (clear photo) to 100% (solid)
+@function shade($amount) {
+  @return color-mix(in srgb, var(--color-bg) $amount, transparent);
+}
+
+.hero {
+  --hero-h: 800px; // with the header, which stands over the photo
+  position: relative;
+
+  @include from(lg) {
+    --hero-h: 864px;
+    --lots-overlap: 160px; // how much of the photo the lots panel will cover
+  }
+}
+
+// Starts above the section, behind the header
+.photo {
+  position: absolute;
+  inset: calc(-1 * var(--header-h)) 0 auto;
+  height: 560px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  // The shade that keeps the text readable
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 75% 45% at 85% 30%, shade(50%), transparent),
+      linear-gradient(shade(60%), transparent 18%, transparent 38%, var(--color-bg) 68%);
+  }
+
+  @include from(lg) {
+    height: auto;
+    bottom: 0;
+
+    &::after {
+      background:
+        linear-gradient(shade(60%), shade(20%) 22%, transparent 45%),
+        linear-gradient(to right, shade(80%), shade(60%) 30%, transparent 62%);
+    }
+  }
+}
+
+.grid {
+  position: relative; // in front of the photo
+  display: grid;
+  grid-template:
+    "meter" auto
+    "content" 1fr
+    "caption" auto / minmax(0, 1fr);
+  row-gap: var(--space-24);
+  min-height: calc(var(--hero-h) - var(--header-h));
+  padding-block: var(--space-24);
+
+  @include from(lg) {
+    grid-template:
+      "content meter" 1fr
+      "caption caption" auto / minmax(0, 1fr) auto;
+    gap: var(--space-48);
+    padding-block: var(--space-32) calc(var(--lots-overlap) + var(--space-24));
+  }
+}
+
+.content {
+  grid-area: content;
+  align-self: end;
+
+  h1,
+  p {
+    margin-block: 0 var(--space-16);
+  }
+
+  h1 {
+    letter-spacing: -0.03em; // two lines, not three, on a 390 px phone
+
+    @include from(md) {
+      letter-spacing: -0.025em;
+    }
+  }
+
+  @include from(lg) {
+    h1 {
+      margin-bottom: var(--space-48);
+    }
+
+    p {
+      margin-bottom: var(--space-32);
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8) var(--space-32);
+}
+
+.link {
+  @include tap-target;
+  width: 100%;
+  font-weight: 500;
+
+  @include from(md) {
+    width: auto;
+  }
+}
+
+.meter {
+  grid-area: meter;
+  position: relative;
+  justify-self: end;
+
+  // The photo is lightest behind "Port of Lae": a soft shade there
+  @include from(lg) {
+    &::before {
+      content: "";
+      position: absolute;
+      inset: auto calc(-1 * var(--gutter)) calc(-1 * var(--space-96)) 0;
+      height: 260px;
+      background: radial-gradient(closest-side, shade(70%), transparent);
+    }
+  }
+}
+
+.caption {
+  grid-area: caption;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-label);
+  line-height: 1.3;
+}
