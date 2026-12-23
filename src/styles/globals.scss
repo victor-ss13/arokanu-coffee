@@ -64,6 +64,18 @@ h3 {
   letter-spacing: -0.01em;
 }
 
+// :where() weighs nothing, so any class of a component wins over it
+:where(a) {
+  color: var(--color-link);
+  text-underline-offset: 0.25em;
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+:where(a:hover) {
+  color: var(--color-link-hover);
+  text-decoration-thickness: 2px;
+}
+
 img {
   display: block;
   max-width: 100%;

@@ -38,6 +38,8 @@ export const en = {
   nav,
   a11y: {
     skipToContent: "Skip to content",
+    menu: "Menu",
+    mainNav: "Main",
   },
   demoNotice: "Demo project. Arokanu Coffee is a fictional company.",
   home: {

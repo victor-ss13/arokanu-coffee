@@ -14,7 +14,7 @@ export function RootDocument({ lang, skipLabel, children }: RootDocumentProps) {
     <html lang={lang} className={fontVariables}>
       <body>
         {/* First focusable element: skips the header. Every page needs <main id="main"> */}
-        <a className="skip-link" href="#main">
+        <a className="skip-link" href="#main" data-theme="dark">
           {skipLabel}
         </a>
         {children}

@@ -13,6 +13,10 @@
   --color-line: #ddd3bc; // decorative dividers only
   --color-line-strong: #66736f; // borders of controls: 3:1 or more
 
+  // Links: bronze on paper, plain text color on dark
+  --color-link: var(--color-accent);
+  --color-link-hover: var(--color-accent-hover);
+
   // Focus
   --color-focus: #10292b;
   --focus-width: 2px;
@@ -30,6 +34,7 @@
   --text-h3: clamp(min(1.875rem, 9vw), 2.5vw, 2.25rem);
   --text-figure: clamp(min(1.375rem, 7vw), 2.0834vw, 1.875rem); // altitudes of the hero meter
   --text-price: min(1.375rem, 7vw);
+  --text-wordmark: min(1.5rem, 8vw); // the site name
   --text-body: 1.125rem; // no cap: body text grows all the way
   --text-label: 1rem;
   --text-small: 0.875rem; // the demo notice on phones, nothing else
@@ -71,6 +76,7 @@
     --gutter: var(--space-64);
     --section-pad: var(--space-96);
     --header-h: 96px;
+    --text-wordmark: 1.875rem;
   }
 }
 
@@ -84,5 +90,7 @@
   --color-accent-hover: #ffcf78;
   --color-line: #2f4d4e;
   --color-line-strong: #7f9a96;
+  --color-link: var(--color-text);
+  --color-link-hover: var(--color-text);
   --color-focus: #edf3f1;
 }

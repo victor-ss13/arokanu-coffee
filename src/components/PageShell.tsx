@@ -1,19 +1,19 @@
 import type { ReactNode } from "react";
+import { SiteHeader } from "@/components/SiteHeader";
 import type { PageKey } from "@/config/pages";
-import { locales, type Locale } from "@/i18n/locales";
+import type { Locale } from "@/i18n/locales";
 
 type PageShellProps = {
   locale: Locale;
-  page?: PageKey;
+  page?: PageKey; // the 404 has none
   children: ReactNode;
 };
 
-export function PageShell({ locale, children }: PageShellProps) {
-  const { dict } = locales[locale];
-
+// What every page has around its content
+export function PageShell({ locale, page, children }: PageShellProps) {
   return (
     <>
-      <p>{dict.demoNotice}</p>
+      <SiteHeader locale={locale} page={page} />
       <main id="main">{children}</main>
     </>
   );
