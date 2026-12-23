@@ -36,6 +36,7 @@ const nav: Record<PageKey, string> = {
 export const en = {
   meta,
   nav,
+  shareImageAlt: "Rows of coffee plants on a green hillside",
   a11y: {
     skipToContent: "Skip to content",
     menu: "Menu",
