@@ -45,6 +45,8 @@ export const en = {
   },
   demoNotice: "Demo project. Arokanu Coffee is a fictional company.",
   illustrativeImage: "Illustrative image",
+  illustrativeVideo: "Illustrative video",
+  illustrativeModel: "Illustrative 3D model",
   home: {
     title: "From the highlands to your roastery.",
     text: "Green coffee processed in Kainantu and prepared for export.",
@@ -67,6 +69,20 @@ export const en = {
     },
     scale: "scale", // "Altitude (scale 1,300–1,850 m)"
     processes: { natural: "Natural", washed: "Washed" },
+  },
+  processing: {
+    title: "From cherry to green bean.",
+    process: "Washed process", // the natural lot has other steps
+    steps: ["Picking", "Pulping", "Fermenting", "Washing", "Drying", "Sorting"],
+    photoAlt: "Green coffee beans, seen from above",
+    turnBean: "Turn the green coffee bean",
+  },
+  closing: {
+    title: "Taste it before you buy it.",
+    text: "Tell us which lots interest you and where to send the sample.",
+    videoAlt: "Coffee poured from a glass jug into a white cup",
+    playVideo: "Play video",
+    pauseVideo: "Pause video",
   },
   footer: {
     contactText: "Samples, quotes and other questions:",
