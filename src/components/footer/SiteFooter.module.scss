@@ -1,0 +1,52 @@
+@use "../../styles/mixins" as *;
+
+.footer {
+  padding-block: var(--space-64);
+  border-top: var(--hairline) solid var(--color-line); // the closing section above is dark too
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-48);
+
+  @include from(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  p {
+    max-width: var(--measure);
+    margin-block: 0 var(--space-8);
+  }
+}
+
+.name {
+  font-family: var(--font-heading);
+  font-size: var(--text-wordmark);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include from(md) {
+    columns: 2;
+  }
+}
+
+.link {
+  @include tap-target;
+  justify-content: flex-start;
+  font-weight: 500;
+}
+
+.legal {
+  color: var(--color-muted);
+  font-size: var(--text-label);
+
+  @include from(md) {
+    grid-column: 1 / -1; // the full width
+  }
+}

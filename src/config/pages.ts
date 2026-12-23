@@ -2,8 +2,15 @@
 // Adding a page here makes TypeScript ask for its title and description in the dictionary.
 export const pages = {
   home: "/",
+  coffees: "/coffees",
+  origin: "/origin",
+  quality: "/quality-export",
+  request: "/request",
 } as const;
 
 export type PageKey = keyof typeof pages;
 
 export const allPages = Object.keys(pages) as PageKey[];
+
+// The links of the header, in order. "request" is the button beside them
+export const menuPages: PageKey[] = ["coffees", "origin", "quality"];

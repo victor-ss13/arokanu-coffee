@@ -1,0 +1,86 @@
+@use "../../styles/mixins" as *;
+
+.toggle {
+  @include tap-target;
+  margin-right: calc(-1 * var(--space-12)); // lines up the icon, not its box, with the gutter
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+
+  @include from(lg) {
+    display: none;
+  }
+}
+
+// Phone: a panel below the header
+.nav {
+  position: absolute;
+  inset: 100% 0 auto;
+  z-index: 10;
+  padding: var(--space-16) var(--gutter) var(--space-24);
+  background: var(--color-surface);
+  // Closed: out of sight, of the tab order and of the screen reader
+  visibility: hidden;
+
+  &[data-open="true"] {
+    visibility: visible;
+  }
+
+  @include from(lg) {
+    position: static;
+    padding: 0;
+    background: none;
+    visibility: visible;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include from(lg) {
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: flex-end;
+    column-gap: var(--space-32);
+  }
+}
+
+.link {
+  @include tap-target;
+  justify-content: flex-start;
+  font-weight: 500;
+  text-decoration: none;
+
+  &:hover,
+  &[aria-current="page"] {
+    text-decoration: underline;
+  }
+}
+
+.action {
+  margin-top: var(--space-16);
+
+  @include from(lg) {
+    margin-top: 0;
+  }
+}
+
+// Without JavaScript the button does nothing: show the links instead
+@media (scripting: none) {
+  .toggle {
+    display: none;
+  }
+
+  .nav {
+    position: static;
+    padding-inline: 0;
+    background: none;
+    visibility: visible;
+  }
+}

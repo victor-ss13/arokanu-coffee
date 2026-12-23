@@ -6,19 +6,56 @@ const meta: Record<PageKey, { title: string; description: string }> = {
     title: "Arokanu Coffee: green coffee from Kainantu, Papua New Guinea",
     description: "Green coffee processed in Kainantu and prepared for export. A fictional company.",
   },
+  coffees: {
+    title: "Coffees: Arokanu Coffee",
+    description: "Example lots of green coffee from a fictional exporter in Kainantu.",
+  },
+  origin: {
+    title: "Origin: Arokanu Coffee",
+    description: "Where coffee grows near Kainantu, Papua New Guinea, and how it is processed.",
+  },
+  quality: {
+    title: "Quality & Export: Arokanu Coffee",
+    description: "How green coffee is graded and prepared for export from Papua New Guinea.",
+  },
+  request: {
+    title: "Request a sample: Arokanu Coffee",
+    description: "Sample and quote requests for a fictional green coffee exporter.",
+  },
+};
+
+const nav: Record<PageKey, string> = {
+  home: "Home",
+  coffees: "Coffees",
+  origin: "Origin",
+  quality: "Quality & Export",
+  request: "Request a sample",
 };
 
 // Every visible or spoken text lives here, never inside a component.
 export const en = {
   meta,
+  nav,
+  shareImageAlt: "Rows of coffee plants on a green hillside",
   a11y: {
     skipToContent: "Skip to content",
+    menu: "Menu",
+    mainNav: "Main",
+    footerNav: "Footer",
   },
   demoNotice: "Demo project. Arokanu Coffee is a fictional company.",
   home: {
     title: "From the highlands to your roastery.",
     text: "Green coffee processed in Kainantu and prepared for export.",
   },
+  footer: {
+    contactText: "Samples, quotes and other questions:",
+    contactLink: "Contact us",
+    statement:
+      "Arokanu Coffee does not exist. The company, its lots and its prices were invented for a study project.",
+    photos: "Photos from Unsplash:",
+  },
+  placeholder: "This page is still being built.",
   notFound: {
     metaTitle: "Page not found: Arokanu Coffee",
     title: "This page isn't here.",

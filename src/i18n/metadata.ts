@@ -3,6 +3,9 @@ import type { PageKey } from "@/config/pages";
 import { site } from "@/config/site";
 import { allLocales, locales, pathFor, rootLocale, type Locale } from "@/i18n/locales";
 
+// Built by scripts/make-share-image.mjs. No text in it, so every language shares it
+const shareImage = { url: "/images/share.jpg", width: 1200, height: 630 };
+
 // For the layouts: a page that forgets its own metadata still gets the noindex
 export const baseMetadata: Metadata = {
   metadataBase: new URL(site.url), // makes the URLs of each page absolute
@@ -18,7 +21,7 @@ function languageAlternates(page: PageKey): Metadata["alternates"] {
   return { languages: { ...languages, "x-default": pathFor(rootLocale, page) } };
 }
 
-// For each page.tsx. The link preview image is added when the final hero photo is chosen
+// For each page.tsx.
 export function pageMetadata(locale: Locale, page: PageKey): Metadata {
   const { dict, ogLocale } = locales[locale];
   const { title, description } = dict.meta[page];
@@ -34,6 +37,9 @@ export function pageMetadata(locale: Locale, page: PageKey): Metadata {
       description,
       url: pathFor(locale, page),
       locale: ogLocale,
+      images: [{ ...shareImage, alt: dict.shareImageAlt }],
     },
+    // Next fills the Twitter title, description and image from openGraph
+    twitter: { card: "summary_large_image" },
   };
 }

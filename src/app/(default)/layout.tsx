@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { OrganizationJsonLd } from "@/components/OrganizationJsonLd";
-import { RootDocument } from "@/components/RootDocument";
+import { OrganizationJsonLd } from "@/components/organization-json-ld/OrganizationJsonLd";
+import { RootDocument } from "@/components/root-document/RootDocument";
 import { locales, rootLocale } from "@/i18n/locales";
 import { baseMetadata } from "@/i18n/metadata";
 
