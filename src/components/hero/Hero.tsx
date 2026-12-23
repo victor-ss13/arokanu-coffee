@@ -25,7 +25,7 @@ export function Hero({ locale }: { locale: Locale }) {
           <p>{text}</p>
           <div className={styles.actions}>
             <ButtonLink href={pathFor(locale, "request")}>{dict.nav.request}</ButtonLink>
-            <a href={pathFor(locale, "coffees")} className={styles.link}>
+            <a href="#lots" className={styles.link}>
               {viewLots}
             </a>
           </div>

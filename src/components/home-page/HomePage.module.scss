@@ -1,0 +1,8 @@
+@use "../../styles/mixins" as *;
+
+// The hero leaves this space at its bottom and the lots panel rises over it
+.opening {
+  @include from(lg) {
+    --lots-overlap: 160px;
+  }
+}

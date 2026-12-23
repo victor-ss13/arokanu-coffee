@@ -55,6 +55,19 @@ export const en = {
       port: { place: "Port of Lae", altitude: "Sea level" },
     },
   },
+  lots: {
+    title: "Current lots",
+    exampleData: "Example data",
+    columns: {
+      lot: "Lot",
+      altitude: "Altitude",
+      grade: "Grade",
+      process: "Process",
+      price: "Price",
+    },
+    scale: "scale", // "Altitude (scale 1,300–1,850 m)"
+    processes: { natural: "Natural", washed: "Washed" },
+  },
   footer: {
     contactText: "Samples, quotes and other questions:",
     contactLink: "Contact us",

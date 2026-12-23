@@ -1,0 +1,25 @@
+@use "../../styles/mixins" as *;
+
+.mark {
+  position: relative; // the tick is placed from here
+  display: block;
+  width: var(--space-12);
+  height: 52px;
+  border-right: var(--hairline) solid var(--color-accent);
+
+  @include from(lg) {
+    height: var(--space-64);
+  }
+
+  // The tick: --position comes from the component, 0% at the bottom and 100% at the top
+  &::before {
+    content: "";
+    position: absolute;
+    bottom: var(--position);
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--color-accent);
+    transform: translateY(50%); // the middle of the tick is on the altitude
+  }
+}
