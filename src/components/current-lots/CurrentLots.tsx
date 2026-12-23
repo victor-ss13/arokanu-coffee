@@ -2,6 +2,7 @@ import { altitudeScale, lots } from "@/data/lots";
 import { locales, pathFor, type Locale } from "@/i18n/locales";
 import { formatAltitude, formatNumber, formatPrice } from "@/lib/format";
 import styles from "./CurrentLots.module.scss";
+import { AltitudeMark } from "@/components/altitude-mark/AltitudeMark";
 
 export function CurrentLots({ locale }: { locale: Locale }) {
   const { dict } = locales[locale];
@@ -39,7 +40,10 @@ export function CurrentLots({ locale }: { locale: Locale }) {
                   <dl className={styles.data}>
                     <div className={styles.altitude}>
                       <dt>{columns.altitude}</dt>
-                      <dd>{formatAltitude(locale, lot.altitude)}</dd>
+                      <dd>
+                        <AltitudeMark altitude={lot.altitude} />
+                        {formatAltitude(locale, lot.altitude)}
+                      </dd>
                     </div>
                     <div>
                       <dt>{columns.grade}</dt>

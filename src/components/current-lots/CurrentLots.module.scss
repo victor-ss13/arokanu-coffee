@@ -183,6 +183,12 @@
     justify-content: center;
     min-height: var(--space-64);
   }
+
+  span {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
 }
 
 .price {
