@@ -44,9 +44,16 @@ export const en = {
     footerNav: "Footer",
   },
   demoNotice: "Demo project. Arokanu Coffee is a fictional company.",
+  illustrativeImage: "Illustrative image",
   home: {
     title: "From the highlands to your roastery.",
     text: "Green coffee processed in Kainantu and prepared for export.",
+    viewLots: "View current lots",
+    photoAlt: "Rows of coffee plants on a green hillside",
+    meter: {
+      farms: { place: "Coffee farms near Kainantu", altitude: "1,300–1,850 m" },
+      port: { place: "Port of Lae", altitude: "Sea level" },
+    },
   },
   footer: {
     contactText: "Samples, quotes and other questions:",
