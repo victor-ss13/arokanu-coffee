@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { RootDocument } from "@/components/RootDocument";
+import { RootDocument } from "@/components/root-document/RootDocument";
 import { locales, rootLocale } from "@/i18n/locales";
-import { PageShell } from "@/components/PageShell";
+import { PageShell } from "@/components/page-shell/PageShell";
 
 const { dict, htmlLang } = locales[rootLocale];
 

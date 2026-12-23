@@ -1,4 +1,4 @@
-import { PageShell } from "@/components/PageShell";
+import { PageShell } from "@/components/page-shell/PageShell";
 import type { PageKey } from "@/config/pages";
 import { locales, type Locale } from "@/i18n/locales";
 

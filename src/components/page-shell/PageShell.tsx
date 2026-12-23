@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { SiteHeader } from "@/components/SiteHeader";
+import { SiteHeader } from "@/components/header/SiteHeader";
 import type { PageKey } from "@/config/pages";
 import type { Locale } from "@/i18n/locales";
 

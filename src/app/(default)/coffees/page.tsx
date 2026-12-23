@@ -1,4 +1,4 @@
-import { PlaceholderPage } from "@/components/PlaceholderPage";
+import { PlaceholderPage } from "@/components/placeholder-page/PlaceholderPage";
 import { rootLocale } from "@/i18n/locales";
 import { pageMetadata } from "@/i18n/metadata";
 

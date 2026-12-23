@@ -1,4 +1,4 @@
-import { NavMenu } from "@/components/NavMenu";
+import { NavMenu } from "@/components/nav-menu/NavMenu";
 import { menuPages, type PageKey } from "@/config/pages";
 import { site } from "@/config/site";
 import { locales, pathFor, type Locale } from "@/i18n/locales";

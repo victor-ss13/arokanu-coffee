@@ -1,5 +1,5 @@
 import { locales, type Locale } from "@/i18n/locales";
-import { PageShell } from "@/components/PageShell";
+import { PageShell } from "@/components/page-shell/PageShell";
 
 // Placeholder: the hero and the other sections come next
 export function HomePage({ locale }: { locale: Locale }) {
