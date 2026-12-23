@@ -40,11 +40,19 @@ export const en = {
     skipToContent: "Skip to content",
     menu: "Menu",
     mainNav: "Main",
+    footerNav: "Footer",
   },
   demoNotice: "Demo project. Arokanu Coffee is a fictional company.",
   home: {
     title: "From the highlands to your roastery.",
     text: "Green coffee processed in Kainantu and prepared for export.",
+  },
+  footer: {
+    contactText: "Samples, quotes and other questions:",
+    contactLink: "Contact us",
+    statement:
+      "Arokanu Coffee does not exist. The company, its lots and its prices were invented for a study project.",
+    photos: "Photos from Unsplash:",
   },
   placeholder: "This page is still being built.",
   notFound: {
