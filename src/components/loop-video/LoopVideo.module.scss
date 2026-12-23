@@ -1,0 +1,44 @@
+@use "../../styles/mixins" as *;
+
+.frame {
+  position: relative;
+  height: 100%;
+
+  video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.toggle {
+  @include tap-target;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 0;
+  border: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  cursor: pointer;
+
+  &:focus-visible {
+    outline-offset: calc(-1 * var(--focus-offset) - var(--focus-width)); // inside the photo edge
+  }
+
+  // The icon: a triangle to play, two bars to pause
+  &::before {
+    content: "";
+    width: 14px;
+    height: 16px;
+    background: currentcolor;
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+  }
+
+  &[data-playing="true"]::before {
+    border-inline: 5px solid currentcolor;
+    background: none;
+    clip-path: none;
+  }
+}
