@@ -5,4 +5,8 @@ export const photoCredits = [
     author: "Projeto Café Gato-Mourisco",
     url: "https://unsplash.com/photos/a-lush-green-hillside-covered-in-lots-of-trees-zOVRgigQMQA",
   },
+  {
+    author: "stephan de MARANTHI",
+    url: "https://unsplash.com/photos/raw-green-coffee-beans-in-basket-m4RoI2SxA-o",
+  },
 ];
