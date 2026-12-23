@@ -17,6 +17,7 @@
 
 .bar {
   position: relative; // the phone panel hangs from here
+  z-index: 2; // in front of the hero photo, which reaches up behind it
 }
 
 .row {
