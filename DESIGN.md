@@ -228,7 +228,7 @@ Wordmark: Newsreader 500, 24 px on phones and 30 px from `lg`. Links and navigat
 - **Processing:** from `lg`, the photo takes about two thirds of the width and the steps block covers its right edge. On phones the block overlaps the bottom of the photo by 56 px and reaches the right edge of the screen.
 - **Closing section:** heading, text and button on the left, the video on the right 42% of the width, up to the edge of the screen. On phones the video comes first.
 
-**Coffees:** a dark opening in one block with the header, with the h1 and one sentence, then the price panel. From `lg`, the panel rises 96 px over the opening. On phones it is a full-width band directly below.
+**Coffees:** a dark opening in one block with the header, with the h1, one sentence, the order sizes and the stack of bags, then the price panel. From `lg`, the stack stands on the right half and the panel rises 96 px over the opening. On phones it is a full-width band directly below.
 
 **Lot sheet (`/coffees/[slug]`):** the data on the left, the photo on the right 38% of the width, up to the edge of the screen. On phones the data comes first and the photo after the actions. The h1 uses the display size, so a lot name fits on one line.
 
@@ -254,7 +254,9 @@ Depth is paper over a photo. One shadow exists, on the lots panel and the price 
 - **Altitude meter (hero):** a vertical line with two ends, "Coffee farms near Kainantu, 1,300–1,850 m" and "Port of Lae, Sea level". The range joins two published sources about real farms in the region. The Origin page cites both, and the site never says that it is the altitude of an Arokanu farm.
 - **Lots panel:** columns Lot, Altitude, Grade, Process, Price and the action, with "Example data" beside the heading. Below `lg`, each lot is a block with its name and price first and every value labeled.
 - **Altitude mark (lot):** a 64 px line, 52 px on phones, with a 3 px tick. **The scale runs from 1,300 m at the bottom to 1,850 m at the top**, not from sea level. Position from the bottom is `(altitude - 1300) / 550`: 82% for 1,750 m, 55% for 1,600 m and 18% for 1,400 m. The column name states the scale: "Altitude (scale 1,300–1,850 m)"; on phones it is written once above the lots. The mark is `aria-hidden`, because the altitude is always written beside it.
-- **Price panel (Coffees):** one row per lot, one column per order size (1–9, 10–49 and 50+ bags), with "Example data" beside the heading. The first size has the price of the home page. Lot names link to the sheets. Below `lg`, each size is a line with its price on the right.
+- **Order sizes (Coffees):** three buttons, 1–9, 10–49 and 50+ bags, showing 1, 10 and 50 bags. The chosen one has a `surface` background, a `text` border and a 3 px line. From `lg`, a slider picks any number from 1 to 50. The page opens with 10 bags.
+- **Stack of bags (Coffees):** a 3D stack on wooden platforms, 25 bags on each, with the number of bags, their weight and a height mark beside it. Dragging sideways or the arrow keys turn it. An image takes its place until the 3D loads, and stays if there is no WebGL. Caption: "Illustrative 3D model". It is not printed.
+- **Price panel (Coffees):** one row per lot, one column per order size (1–9, 10–49 and 50+ bags), with "Example data" beside the heading. The first size has the price of the home page. Lot names link to the sheets. The chosen order size is in `text` and bold, with a 3 px `accent` line under its column name; the other prices are `muted`. Below `lg`, each size is a line with its price on the right.
 - **Lot sheet:** altitude with its mark and scale, grade, region, process and the prices by order size, under "Example data". Actions: "Request a sample" as the button and "Print or save as PDF" as a text link. The photo shows the drying of the lot's own process.
 - **Print:** the sheet fits one page, A4 or Letter. Navigation, actions and photos stay on the screen; the demo notice, "Example data" and the demo statement are always printed. Dark sections print with the light values.
 - **Processing steps:** an ordered list with a line and ticks in `accent`: Picking, Pulping, Fermenting, Washing, Drying, Sorting. **The label "Washed process" stands directly above the list**, because this sequence is not true for the natural lot. The natural process is explained on the Origin page.
@@ -279,17 +281,18 @@ Depth is paper over a photo. One shadow exists, on the lots panel and the price 
 | Hero meter line              | Draws once from the port up to the farms      | 500ms    | cubic-bezier(0.22, 1, 0.36, 1) |
 | Processing line              | Draws with the scroll (`animation-timeline`)  | Scroll   | linear                        |
 | Green bean                   | One full turn when it appears, then on demand | 4.5s     | linear                        |
+| Bags                         | Fall into place, one after another, on demand | Under 2.5s | Accelerates, as in a fall     |
 | Closing video                | Repeats while on screen, with a pause button  | 6s       | None                          |
 | Buttons and links            | Color change on hover                         | 200ms    | ease-out                      |
 | Phone menu                   | Opens with opacity and a short vertical move  | 200ms    | ease-out                      |
 
-The meter shows height, the steps line shows order, the bean shows the product from every side and the video shows the cup it becomes; that is their reason to move. Sections do not fade in.
+The meter shows height, the steps line shows order, the bean shows the product from every side, the bags show how much an order is and the video shows the cup it becomes; that is their reason to move. Sections do not fade in.
 
-**Never animated:** the demo notice, "Example data", captions, the hero photo, headings and prices.
+**Never animated:** the demo notice, "Example data", captions, the hero photo, headings and prices. The mark of the chosen size changes at once.
 
-**Reduced motion:** both lines are complete and still, the bean turns only by hand, and the video starts only with its button. Color changes remain.
+**Reduced motion:** both lines are complete and still, the bean turns only by hand, the bags appear in place, and the video starts only with its button. Color changes remain.
 
-**Library:** Three.js, only for the 3D models. It loads when the model is near the screen, never with the page.
+**Library:** Three.js, only for the 3D models. It loads when the model is near the screen, never with the page. The bags are on the first screen, so they load right after it.
 
 ## Named rules
 
@@ -312,13 +315,14 @@ Approved:
 3. The processing steps carry the label "Washed process".
 4. More shade behind the meter on phones.
 5. The closing section has a video, and a 3D green bean stands beside the processing steps (2026-12-23).
+6. The Coffees page has a 3D stack of bags that follows the order size (2026-12-24).
 
 Made while writing this file, to fit the standards:
 
-6. "Current lots" (44 px) and "From cherry to green bean." (52 px) share one h2 size, 48 px. Lot names and steps share one h3 size.
-7. Spacing moves to the scale, as listed under Layout.
-8. The language switcher is hidden while English is the only language.
-9. Data labels on phones go from 14 to 16 px.
+7. "Current lots" (44 px) and "From cherry to green bean." (52 px) share one h2 size, 48 px. Lot names and steps share one h3 size.
+8. Spacing moves to the scale, as listed under Layout.
+9. The language switcher is hidden while English is the only language.
+10. Data labels on phones go from 14 to 16 px.
 
 ## Do's and don'ts
 
