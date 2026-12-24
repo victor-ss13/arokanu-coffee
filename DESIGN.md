@@ -228,11 +228,15 @@ Wordmark: Newsreader 500, 24 px on phones and 30 px from `lg`. Links and navigat
 - **Processing:** from `lg`, the photo takes about two thirds of the width and the steps block covers its right edge. On phones the block overlaps the bottom of the photo by 56 px and reaches the right edge of the screen.
 - **Closing section:** heading, text and button on the left, the video on the right 42% of the width, up to the edge of the screen. On phones the video comes first.
 
+**Coffees:** a dark opening in one block with the header, with the h1 and one sentence, then the price panel. From `lg`, the panel rises 96 px over the opening. On phones it is a full-width band directly below.
+
+**Lot sheet (`/coffees/[slug]`):** the data on the left, the photo on the right 38% of the width, up to the edge of the screen. On phones the data comes first and the photo after the actions. The h1 uses the display size, so a lot name fits on one line.
+
 Overlap distances are layout sizes, not spacing, and live in the section's own file.
 
 ## Elevation and depth
 
-Depth is paper over a photo. One shadow exists, on the lots panel from `lg`: `0 16px 40px rgb(16 41 43 / 18%)`, as `--shadow-panel`. Nothing else has a shadow.
+Depth is paper over a photo. One shadow exists, on the lots panel and the price panel from `lg`: `0 16px 40px rgb(16 41 43 / 18%)`, as `--shadow-panel`. Nothing else has a shadow.
 
 ## Shapes
 
@@ -250,6 +254,9 @@ Depth is paper over a photo. One shadow exists, on the lots panel from `lg`: `0 
 - **Altitude meter (hero):** a vertical line with two ends, "Coffee farms near Kainantu, 1,300–1,850 m" and "Port of Lae, Sea level". The range joins two published sources about real farms in the region. The Origin page cites both, and the site never says that it is the altitude of an Arokanu farm.
 - **Lots panel:** columns Lot, Altitude, Grade, Process, Price and the action, with "Example data" beside the heading. Below `lg`, each lot is a block with its name and price first and every value labeled.
 - **Altitude mark (lot):** a 64 px line, 52 px on phones, with a 3 px tick. **The scale runs from 1,300 m at the bottom to 1,850 m at the top**, not from sea level. Position from the bottom is `(altitude - 1300) / 550`: 82% for 1,750 m, 55% for 1,600 m and 18% for 1,400 m. The column name states the scale: "Altitude (scale 1,300–1,850 m)"; on phones it is written once above the lots. The mark is `aria-hidden`, because the altitude is always written beside it.
+- **Price panel (Coffees):** one row per lot, one column per order size (1–9, 10–49 and 50+ bags), with "Example data" beside the heading. The first size has the price of the home page. Lot names link to the sheets. Below `lg`, each size is a line with its price on the right.
+- **Lot sheet:** altitude with its mark and scale, grade, region, process and the prices by order size, under "Example data". Actions: "Request a sample" as the button and "Print or save as PDF" as a text link. The photo shows the drying of the lot's own process.
+- **Print:** the sheet fits one page, A4 or Letter. Navigation, actions and photos stay on the screen; the demo notice, "Example data" and the demo statement are always printed. Dark sections print with the light values.
 - **Processing steps:** an ordered list with a line and ticks in `accent`: Picking, Pulping, Fermenting, Washing, Drying, Sorting. **The label "Washed process" stands directly above the list**, because this sequence is not true for the natural lot. The natural process is explained on the Origin page.
 - **Green bean (processing):** a 3D bean beside the steps, or below them where there is no room. It is a button: a click or Enter turns it once, and dragging turns it freely. An image takes its place until the 3D loads, and stays if there is no WebGL. Caption: "Illustrative 3D model".
 - **Loop video (closing section):** silent, with a 48 px play and pause button always visible. Caption: "Illustrative video".

@@ -132,3 +132,19 @@ img {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+// Paper: A4 or Letter, without what only works on a screen
+@media print {
+  @page {
+    margin: 16mm;
+  }
+
+  body {
+    background: none;
+    font-size: 11pt;
+  }
+
+  .screen-only {
+    display: none !important; // wins over the display of any component
+  }
+}

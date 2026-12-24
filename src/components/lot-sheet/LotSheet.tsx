@@ -1,6 +1,7 @@
 import { AltitudeMark } from "@/components/altitude-mark/AltitudeMark";
 import { ButtonLink } from "@/components/button-link/ButtonLink";
 import { PageShell } from "@/components/page-shell/PageShell";
+import { PrintButton } from "@/components/print-button/PrintButton";
 import { altitudeScale, orderSizes, priceFor, type Lot } from "@/data/lots";
 import { dryingPhotos } from "@/data/photos";
 import { locales, pathFor, samplePath, type Locale } from "@/i18n/locales";
@@ -11,7 +12,7 @@ import styles from "./LotSheet.module.scss";
 export function LotSheet({ locale, lot }: { locale: Locale; lot: Lot }) {
   const { dict } = locales[locale];
   const { exampleData, columns, scale, processes, pricesTitle, orderSize, bagNote } = dict.lots;
-  const { back, region } = dict.lotSheet;
+  const { back, region, print } = dict.lotSheet;
   const process = dict.lotSheet.processes[lot.process];
   const photo = dryingPhotos[lot.process];
   // The photo fills a tall box, so its height decides the width it is drawn at
@@ -23,7 +24,7 @@ export function LotSheet({ locale, lot }: { locale: Locale; lot: Lot }) {
       <article className={styles.sheet}>
         <div className="container">
           <div className={styles.content}>
-            <a className={styles.back} href={pathFor(locale, "coffees")}>
+            <a className={`${styles.back} screen-only`} href={pathFor(locale, "coffees")}>
               {back}
             </a>
             <h1>{lot.name}</h1>
@@ -76,13 +77,14 @@ export function LotSheet({ locale, lot }: { locale: Locale; lot: Lot }) {
             </table>
             <p className={styles.note}>{bagNote}</p>
 
-            <div className={styles.actions}>
+            <div className={`${styles.actions} screen-only`}>
               <ButtonLink href={samplePath(locale, lot.slug)}>{dict.nav.request}</ButtonLink>
+              <PrintButton label={print} />
             </div>
           </div>
         </div>
 
-        <figure className={styles.photo}>
+        <figure className={`${styles.photo} screen-only`}>
           <img
             src={imageSrc(photo.file, 1200)}
             srcSet={imageSrcSet(photo.file, photo.widths)}

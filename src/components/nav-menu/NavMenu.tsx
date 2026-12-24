@@ -44,7 +44,7 @@ export function NavMenu({ links, action, labels }: NavMenuProps) {
   }, [open]);
 
   return (
-    <div ref={rootRef}>
+    <div ref={rootRef} className="screen-only">
       <button
         ref={buttonRef}
         type="button"
