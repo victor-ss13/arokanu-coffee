@@ -20,6 +20,26 @@ export const sources = {
     name: "FAO",
     url: "https://www.fao.org/4/ae939e/ae939e08.htm",
   },
+  cic: {
+    name: "Coffee Industry Corporation",
+    url: "https://www.cic.org.pg/wp-content/uploads/2021/08/APPENDIX-4.pdf",
+  },
+  ico: {
+    name: "International Coffee Organization",
+    url: "https://ico.org/documents/cy2019-20/icc-102-9-r2e-rules-certificates-origin.pdf",
+  },
+  customs: {
+    name: "PNG Customs Service",
+    url: "https://customs.gov.pg/trade/export_procedures",
+  },
+  quarantine: {
+    name: "NAQIA",
+    url: "https://unctad.org/system/files/non-official-document/TAB_31.05.22_National_Agriculture_Quarantine_and_Inspection_Authority.pdf",
+  },
+  lae: {
+    name: "Logistics Cluster",
+    url: "https://d10.dlca.logcluster.org/node/5183",
+  },
 };
 
 export type SourceKey = keyof typeof sources;
