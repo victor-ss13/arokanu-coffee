@@ -69,6 +69,30 @@ export const en = {
     },
     scale: "scale", // "Altitude (scale 1,300–1,850 m)"
     processes: { natural: "Natural", washed: "Washed" },
+    pricesTitle: "Price by order size",
+    orderSize: "Order size",
+    bags: "bags",
+    bagNote: "Each bag holds 60 kg of green coffee, about 132 lb.",
+  },
+  coffees: {
+    title: "Green coffee by the lot.",
+    text: "The larger the order, the lower the price per pound. Open a lot for its full sheet, ready to print or save as a PDF.",
+  },
+  lotSheet: {
+    metaDescription: "Example lot of green coffee from a fictional exporter in Kainantu.",
+    back: "All coffees",
+    region: { label: "Region", value: "Kainantu, Papua New Guinea" },
+    print: "Print or save as PDF",
+    processes: {
+      natural: {
+        text: "Dried as whole cherries, with the fruit still around the beans.",
+        photoAlt: "Coffee cherries drying, some dark and some still red",
+      },
+      washed: {
+        text: "The fruit is removed and the beans are washed before drying.",
+        photoAlt: "Coffee beans drying in wooden beds",
+      },
+    },
   },
   processing: {
     title: "From cherry to green bean.",

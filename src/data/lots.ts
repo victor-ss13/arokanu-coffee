@@ -35,5 +35,27 @@ export const lots: Lot[] = [
   },
 ];
 
+// Example data too. A larger order takes a few cents off each pound
+export type OrderSize = {
+  from: number; // bags
+  to?: number; // the last size has no end
+  discountPerLb: number; // US dollars
+};
+
+export const orderSizes: OrderSize[] = [
+  { from: 1, to: 9, discountPerLb: 0 }, // the price shown on the home page
+  { from: 10, to: 49, discountPerLb: 0.15 },
+  { from: 50, discountPerLb: 0.3 },
+];
+
+export const priceFor = (lot: Lot, size: OrderSize) => lot.pricePerLb - size.discountPerLb;
+
+// Stops the build when a page asks for a lot that is not in the list
+export function findLot(slug: string) {
+  const lot = lots.find((item) => item.slug === slug);
+  if (!lot) throw new Error(`There is no lot "${slug}" in data/lots.ts`);
+  return lot;
+}
+
 // The two ends of the altitude mark, in meters. A lot outside them changes the scale for all.
 export const altitudeScale = { min: 1300, max: 1850 };

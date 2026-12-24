@@ -1,4 +1,5 @@
 import type { Photo } from "@/lib/images";
+import type { Lot } from "@/data/lots";
 
 // Photos in use on the site. Alt texts are in the dictionary, authors in photoCredits.ts
 export const heroPhoto: Photo = {
@@ -14,4 +15,20 @@ export const beansPhoto: Photo = {
   widths: [480, 828, 1200, 1600, 2048],
   width: 2048,
   height: 1722,
+};
+
+// The sheet of a lot shows the drying of its own process
+export const dryingPhotos: Record<Lot["process"], Photo> = {
+  natural: {
+    file: "drying-natural",
+    widths: [480, 828, 1200, 1600, 2048],
+    width: 2048,
+    height: 1535,
+  },
+  washed: {
+    file: "drying-washed",
+    widths: [480, 828, 1200, 1600, 2048],
+    width: 2048,
+    height: 2554,
+  },
 };
