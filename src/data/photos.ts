@@ -17,6 +17,13 @@ export const beansPhoto: Photo = {
   height: 1722,
 };
 
+export const branchPhoto: Photo = {
+  file: "coffee-branch",
+  widths: [480, 828, 1200, 1600, 2048],
+  width: 2048,
+  height: 1365,
+};
+
 // The sheet of a lot shows the drying of its own process
 export const dryingPhotos: Record<Lot["process"], Photo> = {
   natural: {
