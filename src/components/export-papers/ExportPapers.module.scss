@@ -1,0 +1,64 @@
+@use "../../styles/mixins" as *;
+
+.section {
+  padding-bottom: var(--section-pad);
+
+  h2 {
+    margin-block: 0 var(--space-24);
+  }
+
+  p {
+    max-width: 50ch;
+    margin: 0;
+  }
+}
+
+// Phones: the papers, then the port. From lg: side by side
+.content {
+  display: grid;
+  gap: var(--space-64) var(--space-96);
+
+  @include from(lg) {
+    grid-template-columns: 1.6fr 1fr;
+    align-items: start;
+  }
+}
+
+.papers {
+  margin-block: 0 var(--space-24);
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding-block: var(--space-16);
+    border-top: var(--hairline) solid var(--color-line);
+  }
+
+  h3 {
+    margin-block: 0 var(--space-4);
+    font-size: var(--text-figure);
+  }
+}
+
+.port {
+  strong {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: var(--text-display);
+    font-weight: 400;
+    line-height: 1.02;
+    letter-spacing: -0.0225em;
+  }
+
+  // Beside the list, it stays on the screen while the papers scroll
+  @include from(lg) {
+    position: sticky;
+    top: var(--space-32);
+  }
+}
+
+.section .note {
+  margin-top: var(--space-4);
+  color: var(--color-muted);
+  font-size: var(--text-label);
+}

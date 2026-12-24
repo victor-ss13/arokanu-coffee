@@ -5,6 +5,8 @@ import { locales, type Locale } from "@/i18n/locales";
 import { imageSrc, imageSrcSet } from "@/lib/images";
 import styles from "./QualityPage.module.scss";
 import { BagMark } from "@/components/bag-mark/BagMark";
+import { ClosingSection } from "@/components/closing-section/ClosingSection";
+import { ExportPapers } from "@/components/export-papers/ExportPapers";
 
 export function QualityPage({ locale }: { locale: Locale }) {
   const { dict } = locales[locale];
@@ -35,6 +37,8 @@ export function QualityPage({ locale }: { locale: Locale }) {
       </div>
       <GradeGuide locale={locale} />
       <BagMark locale={locale} />
+      <ExportPapers locale={locale} />
+      <ClosingSection locale={locale} />
     </PageShell>
   );
 }
