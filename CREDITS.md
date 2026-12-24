@@ -15,6 +15,19 @@ All from Unsplash, under the [Unsplash License](https://unsplash.com/license), c
 | `drying-natural-*` | [RqvgyrWPccE](https://unsplash.com/photos/dried-and-fresh-coffee-beans-side-by-side-RqvgyrWPccE) | Hi zhee | Origin, natural process | None |
 | `coffee-sacks-*` | [1JRQNpbakjM](https://unsplash.com/photos/brown-sack-lot-close-up-photography-1JRQNpbakjM) | Diego Catto | Quality & Export | Cropped to the sack marked "Papua New Guinea" |
 
+## Video
+
+| File in `public/videos/` | Video | Used for | Edits |
+| --- | --- | --- | --- |
+| `coffee-pour.mp4`, `coffee-pour.webp` | [Mixkit 100253](https://mixkit.co/free-stock-video/pouring-coffee-into-cup-with-cinnamon-sticks-and-beans-100253/) under the "Mixkit Stock Video Free License", read on the page of the video on 2026-12-23 | Home, closing section | Cropped to the left, without sound, 6 s joined into a loop; one frame as the still image |
+
+It is illustrative and needs the caption "Illustrative video".
+
+## 3D models and libraries
+
+- Green bean: modeled in code for this site, in `src/components/green-bean/createBean.ts`. No outside files. `public/images/green-bean.webp` is a picture of it.
+- [Three.js](https://github.com/mrdoob/three.js), copyright 2010-2026 three.js authors, [MIT License](https://github.com/mrdoob/three.js/blob/dev/LICENSE). Draws the bean.
+
 ## AI-generated material
 
 - `design/generated*.png` and `design/images/generated*.png`: images generated with pen.dev for the mockups, 2026-12-22. They are not used on the site.

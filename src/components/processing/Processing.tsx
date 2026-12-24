@@ -2,10 +2,11 @@ import { beansPhoto } from "@/data/photos";
 import { locales, type Locale } from "@/i18n/locales";
 import { imageSrc, imageSrcSet } from "@/lib/images";
 import styles from "./Processing.module.scss";
+import { GreenBean } from "@/components/green-bean/GreenBean";
 
 export function Processing({ locale }: { locale: Locale }) {
   const { dict } = locales[locale];
-  const { title, process, steps, photoAlt } = dict.processing;
+  const { title, process, steps, photoAlt, turnBean } = dict.processing;
 
   return (
     <section className={styles.processing} aria-labelledby="processing-title">
@@ -27,11 +28,14 @@ export function Processing({ locale }: { locale: Locale }) {
         <div className={styles.block}>
           <h2 id="processing-title">{title}</h2>
           <p id="processing-name">{process}</p>
-          <ol className={styles.steps} aria-labelledby="processing-name">
-            {steps.map((step) => (
-              <li key={step}>{step}</li>
-            ))}
-          </ol>
+          <div className={styles.row}>
+            <ol className={styles.steps} aria-labelledby="processing-name">
+              {steps.map((step) => (
+                <li key={step}>{step}</li>
+              ))}
+            </ol>
+            <GreenBean label={turnBean} caption={dict.illustrativeModel} />
+          </div>
         </div>
       </div>
     </section>

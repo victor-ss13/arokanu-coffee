@@ -97,7 +97,7 @@ Status: source of truth. Direction D, approved on 2026-12-22 with four adjustmen
 
 **Creative North Star: "From the highlands to the cupping table"**
 
-The page opens inside a coffee garden, dark and green, and then moves to warm paper where a buyer can read altitude, grade, process and price. Photos say where coffee grows; the lots panel says what can be ordered. Depth comes from paper overlapping photos. Motion only explains height and order.
+The page opens inside a coffee garden, dark and green, and then moves to warm paper where a buyer can read altitude, grade, process and price. Photos say where coffee grows; the lots panel says what can be ordered. Depth comes from paper overlapping photos. Motion explains height, order and the product itself.
 
 **Key characteristics:**
 
@@ -226,7 +226,7 @@ Wordmark: Newsreader 500, 24 px on phones and 30 px from `lg`. Links and navigat
 - **Hero:** 864 px high at 1440 px and 800 px at 390 px, as minimum heights so that larger text can grow. Text on the left on desktop, at the bottom on phones; the meter on the right in both.
 - **Current lots:** from `lg`, the panel rises 160 px over the hero photo. On phones it is a full-width band directly below the hero.
 - **Processing:** from `lg`, the photo takes about two thirds of the width and the steps block covers its right edge. On phones the block overlaps the bottom of the photo by 56 px and reaches the right edge of the screen.
-- **Closing section:** heading on the left, text and button on the right; stacked on phones.
+- **Closing section:** heading, text and button on the left, the video on the right 42% of the width, up to the edge of the screen. On phones the video comes first.
 
 Overlap distances are layout sizes, not spacing, and live in the section's own file.
 
@@ -251,6 +251,8 @@ Depth is paper over a photo. One shadow exists, on the lots panel from `lg`: `0 
 - **Lots panel:** columns Lot, Altitude, Grade, Process, Price and the action, with "Example data" beside the heading. Below `lg`, each lot is a block with its name and price first and every value labeled.
 - **Altitude mark (lot):** a 64 px line, 52 px on phones, with a 3 px tick. **The scale runs from 1,300 m at the bottom to 1,850 m at the top**, not from sea level. Position from the bottom is `(altitude - 1300) / 550`: 82% for 1,750 m, 55% for 1,600 m and 18% for 1,400 m. The column name states the scale: "Altitude (scale 1,300–1,850 m)"; on phones it is written once above the lots. The mark is `aria-hidden`, because the altitude is always written beside it.
 - **Processing steps:** an ordered list with a line and ticks in `accent`: Picking, Pulping, Fermenting, Washing, Drying, Sorting. **The label "Washed process" stands directly above the list**, because this sequence is not true for the natural lot. The natural process is explained on the Origin page.
+- **Green bean (processing):** a 3D bean beside the steps, or below them where there is no room. It is a button: a click or Enter turns it once, and dragging turns it freely. An image takes its place until the 3D loads, and stays if there is no WebGL. Caption: "Illustrative 3D model".
+- **Loop video (closing section):** silent, with a 48 px play and pause button always visible. Caption: "Illustrative video".
 - **Forms:** label above the field, 48 px minimum height, `line-strong` border, `surface` background. An error is text beside the field, never color alone. In the demo, the form says before and after submitting that nothing is sent.
 - **Footer:** dark. Navigation, contact, image credits and the demo statement.
 
@@ -269,16 +271,18 @@ Depth is paper over a photo. One shadow exists, on the lots panel from `lg`: `0 
 | ---------------------------- | --------------------------------------------- | -------- | ----------------------------- |
 | Hero meter line              | Draws once from the port up to the farms      | 500ms    | cubic-bezier(0.22, 1, 0.36, 1) |
 | Processing line              | Draws with the scroll (`animation-timeline`)  | Scroll   | linear                        |
+| Green bean                   | One full turn when it appears, then on demand | 4.5s     | linear                        |
+| Closing video                | Repeats while on screen, with a pause button  | 6s       | None                          |
 | Buttons and links            | Color change on hover                         | 200ms    | ease-out                      |
 | Phone menu                   | Opens with opacity and a short vertical move  | 200ms    | ease-out                      |
 
-The meter shows height and the steps line shows order; that is their reason to move. Sections do not fade in.
+The meter shows height, the steps line shows order, the bean shows the product from every side and the video shows the cup it becomes; that is their reason to move. Sections do not fade in.
 
 **Never animated:** the demo notice, "Example data", captions, the hero photo, headings and prices.
 
-**Reduced motion:** both lines are complete and still. Color changes remain.
+**Reduced motion:** both lines are complete and still, the bean turns only by hand, and the video starts only with its button. Color changes remain.
 
-**Library:** None
+**Library:** Three.js, only for the 3D models. It loads when the model is near the screen, never with the page.
 
 ## Named rules
 
@@ -300,13 +304,14 @@ Approved:
 2. The hero caption on desktop moves from the demo notice into the photo.
 3. The processing steps carry the label "Washed process".
 4. More shade behind the meter on phones.
+5. The closing section has a video, and a 3D green bean stands beside the processing steps (2026-12-23).
 
 Made while writing this file, to fit the standards:
 
-5. "Current lots" (44 px) and "From cherry to green bean." (52 px) share one h2 size, 48 px. Lot names and steps share one h3 size.
-6. Spacing moves to the scale, as listed under Layout.
-7. The language switcher is hidden while English is the only language.
-8. Data labels on phones go from 14 to 16 px.
+6. "Current lots" (44 px) and "From cherry to green bean." (52 px) share one h2 size, 48 px. Lot names and steps share one h3 size.
+7. Spacing moves to the scale, as listed under Layout.
+8. The language switcher is hidden while English is the only language.
+9. Data labels on phones go from 14 to 16 px.
 
 ## Do's and don'ts
 
