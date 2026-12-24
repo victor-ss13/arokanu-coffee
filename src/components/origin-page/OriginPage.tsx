@@ -4,6 +4,7 @@ import { branchPhoto } from "@/data/photos";
 import { locales, type Locale } from "@/i18n/locales";
 import { imageSrc, imageSrcSet } from "@/lib/images";
 import styles from "./OriginPage.module.scss";
+import { ReliefSection } from "@/components/relief-section/ReliefSection";
 
 export function OriginPage({ locale }: { locale: Locale }) {
   const { dict } = locales[locale];
@@ -33,6 +34,7 @@ export function OriginPage({ locale }: { locale: Locale }) {
         </figure>
       </div>
       <RegionFacts locale={locale} />
+      <ReliefSection locale={locale} />
     </PageShell>
   );
 }
