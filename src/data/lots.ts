@@ -2,7 +2,7 @@ export type Lot = {
   slug: string; // the id of the lot in URLs, never translated
   name: string;
   altitude: number; // meters
-  grade: "AX" | "A";
+  grade: "A" | "A-17"; // the number is the screen size; without it, mixed sizes
   process: "natural" | "washed"; // the names on screen are in the dictionary
   pricePerLb: number; // US dollars
 };
@@ -13,7 +13,7 @@ export const lots: Lot[] = [
     slug: "highland-natural",
     name: "Highland Natural",
     altitude: 1750,
-    grade: "AX",
+    grade: "A",
     process: "natural",
     pricePerLb: 5.6,
   },
@@ -21,7 +21,7 @@ export const lots: Lot[] = [
     slug: "ridge-select",
     name: "Ridge Select",
     altitude: 1600,
-    grade: "A",
+    grade: "A-17",
     process: "washed",
     pricePerLb: 4.45,
   },
@@ -29,7 +29,7 @@ export const lots: Lot[] = [
     slug: "valley-blend",
     name: "Valley Blend",
     altitude: 1400,
-    grade: "AX",
+    grade: "A",
     process: "washed",
     pricePerLb: 4.25,
   },

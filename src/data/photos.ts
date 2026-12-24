@@ -39,3 +39,10 @@ export const dryingPhotos: Record<Lot["process"], Photo> = {
     height: 2554,
   },
 };
+
+export const sacksPhoto: Photo = {
+  file: "coffee-sacks",
+  widths: [480, 828, 1200, 1600, 2048],
+  width: 2048,
+  height: 3180,
+};

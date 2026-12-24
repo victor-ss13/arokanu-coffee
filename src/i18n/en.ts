@@ -164,6 +164,123 @@ export const en = {
       },
     },
   },
+  quality: {
+    title: "From the grade to the port.",
+    text: "How green coffee leaves Papua New Guinea, by its published rules. Arokanu is fictional and exports nothing.",
+    photoAlt:
+      "Jute sack printed with Papua New Guinea, raw arabica coffee beans and the number 166",
+    grades: {
+      title: "The letter counts the defects.",
+      text: "Black beans, sour beans, sticks and stones are defects. The fewer in a kilogram, the higher the grade.",
+      list: [
+        {
+          grade: "A",
+          limit: "Up to 10 per kg",
+          cup: "Full and balanced, with pronounced body and acidity.",
+        },
+        {
+          grade: "B",
+          limit: "Up to 30 per kg",
+          cup: "Clean and regular, with medium to high acidity.",
+        },
+        {
+          grade: "Y",
+          limit: "Up to 70 per kg",
+          cup: "Good body and acidity, some fruit, less uniform.",
+        },
+        { grade: "Y2", limit: "Up to 150 per kg", cup: "Irregular, with fair body and acidity." },
+        { grade: "Y3", limit: "Up to 30% defects", cup: "No foul or foreign flavor." },
+      ],
+      tray: {
+        alt: "Tray of green coffee beans, seen from above",
+        start: "Take out the defects.",
+        perKilo: "defects per kg",
+        remove: "Take out:",
+        once: "counts once.",
+        twice: "counts twice.",
+        good: "A good bean. It stays.",
+        almost: "Enough for grade A.",
+        clean: "Nothing left to take out.",
+        reset: "Put the defects back",
+        note: "An illustration. The tray stands for 100 grams, so one defect counts as ten in a kilogram, and only some of the good beans are shown. A real grade also depends on the color, the smell and the cup.",
+        defects: {
+          black: "Black bean",
+          sour: "Sour bean",
+          largeStone: "Large stone",
+          mediumStone: "Medium stone",
+          largeStick: "Large stick",
+          mediumStick: "Medium stick",
+        },
+      },
+    },
+    screens: {
+      title: "The number is the size.",
+      text: "Beans are sifted through screens with round holes. A-18 is grade A with beans above screen 18. A grade without a number mixes sizes.",
+      screen: "Screen",
+      note: "The holes are drawn larger than life, all to the same scale.",
+    },
+    mark: {
+      title: "Three numbers lead back to one lot.",
+      text: "Every export bag carries them in a box, like the one in the photo above.",
+      parts: [
+        {
+          digits: "166",
+          name: "The country",
+          text: "Papua New Guinea, in the list of the International Coffee Organization.",
+        },
+        {
+          digits: "0000",
+          name: "The exporter",
+          text: "Up to four digits, given by the Coffee Industry Corporation.",
+        },
+        {
+          digits: "00000",
+          name: "The lot",
+          text: "Up to five digits, counted by the exporter.",
+        },
+      ],
+      note: "The zeros only hold the place: Arokanu does not exist, so it has no numbers.",
+    },
+    facts: {
+      moisture: { value: "8–12.5%", text: "Water that green coffee may hold when it is exported." },
+      bag: { value: "60 kg", text: "Net weight of an export bag, in new and clean jute." },
+      container: {
+        value: "21,600 kg",
+        text: "The most a 20-foot container may carry in bulk. It equals 360 bags.",
+      },
+    },
+    documents: {
+      title: "The papers that go with it.",
+      list: {
+        inspection: {
+          name: "Quality inspection",
+          text: "Inspectors of the Coffee Industry Corporation take samples and certify the coffee before it leaves.",
+        },
+        license: {
+          name: "Export license",
+          text: "The same corporation issues the license or registers the contract.",
+        },
+        originCertificate: {
+          name: "Certificate of origin",
+          text: "Covers each export of coffee and repeats the mark of the bags.",
+        },
+        phytosanitary: {
+          name: "Phytosanitary certificate",
+          text: "Issued by the quarantine authority after it inspects the goods.",
+        },
+        customs: {
+          name: "Invoice, packing list and declaration",
+          text: "A licensed customs broker lodges the declaration, with the quantity and the value.",
+        },
+      },
+      note: "A summary for a study project. Rules change: check them with each authority.",
+    },
+    port: {
+      title: "Then the ship, in Lae.",
+      value: "About 90%",
+      text: "of the country's coffee exports leave from Lae, its largest port. The Highlands Highway links it to the coffee regions.",
+    },
+  },
   closing: {
     title: "Taste it before you buy it.",
     text: "Tell us which lots interest you and where to send the sample.",

@@ -21,4 +21,8 @@ export const photoCredits = [
     author: "David Restrepo",
     url: "https://unsplash.com/photos/a-bunch-of-coffee-beans-hanging-from-a-tree-p7xchIkJrJA",
   },
+  {
+    author: "Diego Catto",
+    url: "https://unsplash.com/photos/brown-sack-lot-close-up-photography-1JRQNpbakjM",
+  },
 ];

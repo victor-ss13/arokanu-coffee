@@ -26,6 +26,7 @@ It is illustrative and needs the caption "Illustrative video".
 ## 3D models and libraries
 
 - Green bean: modeled in code for this site, in `src/components/green-bean/createBean.ts`. No outside files. `public/images/green-bean.webp` is a picture of it.
+- Tray of beans: `public/images/tray.webp` and `public/images/tray-defects.webp` are pictures made with the model of the green bean, plus stones and sticks modeled in code. No outside files. The colors of the black and sour beans are illustrative.
 - Coffee bags: modeled in code for this site, in `src/components/bag-stack/createStack.ts`. No outside files. `public/images/bags-*.webp` are pictures of them. The print on the bags is invented. Their size when full is an estimate, from the size of the empty bag under "Copy sources".
 - Relief of Kainantu: `public/models/kainantu.bin`, 256 x 256 heights averaged from the [Copernicus DEM GLO-30](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM), longitude 145.64 to 146.10, latitude -6.52 to -6.06. The heights include vegetation and buildings. The license asks for the notice in `src/data/sources.ts`, shown beside the relief. `public/images/relief-kainantu.webp` is a picture of it.
 - [Three.js](https://github.com/mrdoob/three.js), copyright 2010-2026 three.js authors, [MIT License](https://github.com/mrdoob/three.js/blob/dev/LICENSE). Draws the bean, the bags and the relief.
@@ -48,6 +49,12 @@ The company, its lots and its prices are invented. The facts about the region ar
 | Cherries picked by hand near Kainantu | [InterAmerican Coffee, Arokara](https://interamericancoffee.com/papua-new-guinea-arokara/) | 2026-12-24 | Published by the importer, about farms unrelated to this site |
 | Washed: pulping by machine, 16 to 36 hours of fermentation. Natural: up to four weeks of drying as cherries, raked by day and covered at night | [Institute of Food Technologists](https://www.ift.org/food-technology-magazine/how-coffee-is-processed) | 2026-12-24 | About coffee in general, not about the region |
 | Washed coffee dries in about 9 to 10 days; hulling takes off the dry skin | [FAO](https://www.fao.org/4/ae939e/ae939e08.htm) | 2026-12-24 | About coffee in general, not about the region |
+| Export grades A, B, Y, Y2 and Y3 with their limits of defects and cup; how much each defect counts; screens 15 to 20 in millimeters; moisture from 8 to 12.5%; 60 kg of coffee in a new, clean jute bag; at most 21,600 kg, or 360 bags, in a bulk 20-foot container; the three numbers of the mark; samples taken by inspectors | [Coffee Industry Corporation, Appendix 4](https://www.cic.org.pg/wp-content/uploads/2021/08/APPENDIX-4.pdf) | 2026-12-24 | Published by the coffee authority of the country, dated 2016 |
+| Grade names such as A-18; the grades of 2021 replaced the older ones | [Coffee Strategies](https://www.coffeestrategies.com/2021/08/26/new-papua-new-guinea-coffee-grades-implemented/?amp=1) | 2026-12-24 | Trade press |
+| Certificate of origin for every export, with the mark of the bags | [International Coffee Organization, ICC 102-9](https://ico.org/documents/cy2019-20/icc-102-9-r2e-rules-certificates-origin.pdf) | 2026-12-24 | Rules of the organization, with exceptions such as samples up to 60 kg |
+| Export license or contract registration; invoice, packing list and customs declaration | [PNG Customs Service](https://customs.gov.pg/trade/export_procedures) | 2026-12-24 | Published by the customs service |
+| Phytosanitary certificates issued after inspection | [NAQIA, at UNCTAD](https://unctad.org/system/files/non-official-document/TAB_31.05.22_National_Agriculture_Quarantine_and_Inspection_Authority.pdf) | 2026-12-24 | About exports in general, not only coffee. Presentation of 2022 |
+| About 90% of coffee exports leave from Lae, the largest port; the Highlands Highway links it to the highlands | [Logistics Cluster](https://d10.dlca.logcluster.org/node/5183) | 2026-12-24 | The page has no date |
 
 ## Fonts
 

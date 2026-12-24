@@ -234,6 +234,8 @@ Wordmark: Newsreader 500, 24 px on phones and 30 px from `lg`. Links and navigat
 
 **Origin, in order:** a dark opening in one block with the header, with the h1 in the display size, one sentence and a photo of coffee cherries on the right 42% of the width; three facts about the region on paper, each with its source; the relief on a dark band; the two processes side by side on paper; the closing section. On phones the photo comes after the text, the relief before its text, and the natural process after the washed one.
 
+**Quality & Export, in order:** a dark opening like the one of the Origin page, with the photo of an export sack; how to read a grade, first the letter, with the tray of beans on the right of its table, then the screen size; the mark of the bag on a `surface-strong` panel; three figures about the bag, each with its source; the documents on the left and the port of Lae on the right; the closing section. On phones everything follows in this order, and the tray comes before its table.
+
 Overlap distances are layout sizes, not spacing, and live in the section's own file.
 
 ## Elevation and depth
@@ -244,7 +246,7 @@ Depth is paper over a photo. One shadow exists, on the lots panel and the price 
 
 - Buttons, fields, panel and steps block: `md` (4 px).
 - `sm` (2 px): skip link and small marks.
-- Photos are square and run to the edge of the screen. No pills, no circles.
+- Photos are square and run to the edge of the screen. No pills, no circles, except the screen holes of the Quality & Export page, which are round in reality.
 
 ## Components
 
@@ -266,6 +268,11 @@ Depth is paper over a photo. One shadow exists, on the lots panel and the price 
 - **Relief (Origin):** a 3D block of the land around Kainantu, about 51 x 51 km, from public elevation data. Below 1,300 m it is `#2B5254`, from 1,300 to 1,850 m `surface-strong`, above that `line-strong` (dark). A legend repeats the three colors with their altitudes, and the text says that the band is not a map of plantations. Dragging, two 48 px buttons or the arrow keys turn it. On phones a finger turns it sideways and the page still scrolls. An image takes its place until the 3D loads, and stays if there is no WebGL. It is not printed.
 - **Region facts (Origin):** three figures in the h3 size, one sentence and the link to the source under each.
 - **Process comparison (Origin):** a photo, the name and the steps of each process, with the line and ticks of the processing steps. From `lg` the rows are shared, so sorting stands beside sorting and the long drying of the natural process fills the space of four washed steps.
+- **Grades (Quality & Export):** the five export grades of the Coffee Industry Corporation, with the letter in the h3 size, the limit of defects in bold and the cup in one sentence. The lots use the same names: A, or A-17 when the size is given.
+- **Tray of beans (Quality & Export):** green beans seen from above with ten defects among them: black beans, sour beans, stones and sticks. A click takes a defect out and the grade goes from Y2 to A. The tray stands for 100 grams, so each defect counts ten times in a kilogram; the weights are those of the Coffee Industry Corporation. The table marks the grade of the tray like the chosen size of the price panel: `text` and bold, with a 3 px `accent` line; the others are `muted`. Each defect is a button of at least 48 px. A note says that it is an illustration and that a real grade also depends on the color, the smell and the cup. It is not printed.
+- **Screen holes (Quality & Export):** screens 20 to 15 as circles in `text`, 8 px for each millimeter, on one line, with the number and the millimeters below. A note says that they are larger than life and share one scale.
+- **Bag mark (Quality & Export):** the slanted box of an export sack, with a 3 px `text` border: 166, 0000 and 00000. Each number is explained below. The note says that the zeros only hold the place, because Arokanu has no numbers.
+- **Documents (Quality & Export):** a list with the name in the figure size, one sentence and the source of each. From `lg`, the port stays beside it while it scrolls.
 - **Loop video (closing section):** silent, with a 48 px play and pause button always visible. Caption: "Illustrative video".
 - **Forms:** label above the field, 48 px minimum height, `line-strong` border, `surface` background. An error is text beside the field, never color alone. In the demo, the form says before and after submitting that nothing is sent.
 - **Footer:** dark. Navigation, contact, image credits and the demo statement.
@@ -288,15 +295,16 @@ Depth is paper over a photo. One shadow exists, on the lots panel and the price 
 | Green bean                   | One full turn when it appears, then on demand | 4.5s     | linear                        |
 | Bags                         | Fall into place, one after another, on demand | Under 2.5s | Accelerates, as in a fall     |
 | Relief                       | Turns with the scroll until the visitor turns it | Scroll | linear                   |
+| Defects of the tray          | Rise 24 px and fade out when taken out        | 300ms    | ease-out                      |
 | Closing video                | Repeats while on screen, with a pause button  | 6s       | None                          |
 | Buttons and links            | Color change on hover                         | 200ms    | ease-out                      |
 | Phone menu                   | Opens with opacity and a short vertical move  | 200ms    | ease-out                      |
 
-The meter shows height, the steps line shows order, the bean shows the product from every side, the bags show how much an order is, the relief shows the land from more than one side and the video shows the cup it becomes; that is their reason to move. Sections do not fade in.
+The meter shows height, the steps line shows order, the bean shows the product from every side, the bags show how much an order is, the relief shows the land from more than one side, a defect leaves the tray so that the grade can rise, and the video shows the cup it becomes; that is their reason to move. Sections do not fade in.
 
 **Never animated:** the demo notice, "Example data", captions, the hero photo, headings and prices. The mark of the chosen size changes at once.
 
-**Reduced motion:** both lines are complete and still, the bean and the relief turn only by hand, the bags appear in place, and the video starts only with its button. Color changes remain.
+**Reduced motion:** both lines are complete and still, the bean and the relief turn only by hand, the bags appear in place, the defects disappear at once, and the video starts only with its button. Color changes remain.
 
 **Library:** Three.js, only for the 3D models. It loads when the model is near the screen, never with the page. The bags are on the first screen, so they load right after it.
 
@@ -323,13 +331,15 @@ Approved:
 5. The closing section has a video, and a 3D green bean stands beside the processing steps (2026-12-23).
 6. The Coffees page has a 3D stack of bags that follows the order size (2026-12-24).
 7. The Origin page has a 3D relief on a dark band in the middle of the page (2026-12-24).
+8. The lots use the current grade names of Papua New Guinea, A and A-17. The mockup had AX, from the older system (2026-12-24).
+9. The Quality & Export page has a tray of beans that the visitor sorts (2026-12-24).
 
 Made while writing this file, to fit the standards:
 
-8. "Current lots" (44 px) and "From cherry to green bean." (52 px) share one h2 size, 48 px. Lot names and steps share one h3 size.
-9. Spacing moves to the scale, as listed under Layout.
-10. The language switcher is hidden while English is the only language.
-11. Data labels on phones go from 14 to 16 px.
+10. "Current lots" (44 px) and "From cherry to green bean." (52 px) share one h2 size, 48 px. Lot names and steps share one h3 size.
+11. Spacing moves to the scale, as listed under Layout.
+12. The language switcher is hidden while English is the only language.
+13. Data labels on phones go from 14 to 16 px.
 
 ## Do's and don'ts
 
