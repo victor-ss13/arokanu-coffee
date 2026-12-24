@@ -4,6 +4,7 @@ import { sacksPhoto } from "@/data/photos";
 import { locales, type Locale } from "@/i18n/locales";
 import { imageSrc, imageSrcSet } from "@/lib/images";
 import styles from "./QualityPage.module.scss";
+import { BagMark } from "@/components/bag-mark/BagMark";
 
 export function QualityPage({ locale }: { locale: Locale }) {
   const { dict } = locales[locale];
@@ -33,6 +34,7 @@ export function QualityPage({ locale }: { locale: Locale }) {
         </figure>
       </div>
       <GradeGuide locale={locale} />
+      <BagMark locale={locale} />
     </PageShell>
   );
 }
