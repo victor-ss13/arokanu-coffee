@@ -26,6 +26,13 @@ export function pathFor(locale: Locale, page: PageKey = "home") {
   return `${prefix}${pages[page]}`.replace(/(.)\/$/, "$1");
 }
 
+// The sheet of a lot: "/coffees/ridge-select"
+export const lotPath = (locale: Locale, slug: string) => `${pathFor(locale, "coffees")}/${slug}`;
+
+// The request form with the lot already chosen
+export const samplePath = (locale: Locale, slug: string) =>
+  `${pathFor(locale, "request")}?lot=${slug}`;
+
 // Languages that get a URL prefix: every one but the root
 export const prefixedLocales = allLocales.filter((locale) => locale !== rootLocale);
 

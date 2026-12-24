@@ -81,16 +81,19 @@
 }
 
 // A dark section gives the same names other values, so components need no dark version
-[data-theme="dark"] {
-  --color-bg: #10292b;
-  --color-surface: #1b3a3c;
-  --color-text: #edf3f1;
-  --color-muted: #a9c0bc;
-  --color-accent: #f2b84b; // button background only, never text
-  --color-accent-hover: #ffcf78;
-  --color-line: #2f4d4e;
-  --color-line-strong: #7f9a96;
-  --color-link: var(--color-text);
-  --color-link-hover: var(--color-text);
-  --color-focus: #edf3f1;
+// Only on screen: browsers print no backgrounds, and light text would vanish on white paper
+@media screen {
+  [data-theme="dark"] {
+    --color-bg: #10292b;
+    --color-surface: #1b3a3c;
+    --color-text: #edf3f1;
+    --color-muted: #a9c0bc;
+    --color-accent: #f2b84b; // button background only, never text
+    --color-accent-hover: #ffcf78;
+    --color-line: #2f4d4e;
+    --color-line-strong: #7f9a96;
+    --color-link: var(--color-text);
+    --color-link-hover: var(--color-text);
+    --color-focus: #edf3f1;
+  }
 }

@@ -1,5 +1,5 @@
 import { altitudeScale, lots } from "@/data/lots";
-import { locales, pathFor, type Locale } from "@/i18n/locales";
+import { locales, lotPath, samplePath, type Locale } from "@/i18n/locales";
 import { formatAltitude, formatNumber, formatPrice } from "@/lib/format";
 import styles from "./CurrentLots.module.scss";
 import { AltitudeMark } from "@/components/altitude-mark/AltitudeMark";
@@ -36,7 +36,11 @@ export function CurrentLots({ locale }: { locale: Locale }) {
             <ul className={styles.list}>
               {lots.map((lot) => (
                 <li key={lot.slug} className={styles.lot}>
-                  <h3>{lot.name}</h3>
+                  <h3>
+                    <a className={styles.name} href={lotPath(locale, lot.slug)}>
+                      {lot.name}
+                    </a>
+                  </h3>
                   <dl className={styles.data}>
                     <div className={styles.altitude}>
                       <dt>{columns.altitude}</dt>
@@ -58,7 +62,7 @@ export function CurrentLots({ locale }: { locale: Locale }) {
                       <dd>{formatPrice(locale, lot.pricePerLb)}</dd>
                     </div>
                   </dl>
-                  <a className={styles.link} href={`${pathFor(locale, "request")}?lot=${lot.slug}`}>
+                  <a className={styles.link} href={samplePath(locale, lot.slug)}>
                     {dict.nav.request}
                     <span className="sr-only">: {lot.name}</span>
                   </a>

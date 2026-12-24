@@ -148,6 +148,12 @@
   }
 }
 
+.name {
+  @include tap-target;
+  justify-content: flex-start;
+  text-decoration-thickness: 1px;
+}
+
 // The box of the <dl> disappears, so its values are placed in the grid of the lot
 .data {
   display: contents;

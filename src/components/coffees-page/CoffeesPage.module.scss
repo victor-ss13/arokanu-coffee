@@ -1,0 +1,31 @@
+@use "../../styles/mixins" as *;
+
+// The opening leaves this space at its bottom and the price panel rises over it
+.page {
+  @include from(lg) {
+    --panel-overlap: 96px;
+  }
+}
+
+// Same dark green as the header, so the two read as one block
+.opening {
+  padding-block: var(--space-32) var(--space-48);
+
+  h1 {
+    margin-block: 0 var(--space-16);
+  }
+
+  p {
+    max-width: 50ch;
+    margin: 0;
+    color: var(--color-muted);
+  }
+
+  @include from(lg) {
+    padding-block: var(--space-48) calc(var(--panel-overlap) + var(--space-48));
+
+    h1 {
+      margin-bottom: var(--space-24);
+    }
+  }
+}

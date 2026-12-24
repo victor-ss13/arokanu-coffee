@@ -1,0 +1,33 @@
+@use "../../styles/mixins" as *;
+
+// Looks like a text link: the filled button of the page is "Request a sample"
+.button {
+  @include tap-target;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-link);
+  font: inherit;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease-out);
+
+  &:hover {
+    color: var(--color-link-hover);
+    text-decoration-thickness: 2px;
+  }
+
+  @include from(md) {
+    width: auto;
+  }
+}
+
+// Without JavaScript the button does nothing
+@media (scripting: none) {
+  .button {
+    display: none;
+  }
+}

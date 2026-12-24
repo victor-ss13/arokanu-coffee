@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import type { PageKey } from "@/config/pages";
 import { site } from "@/config/site";
-import { allLocales, locales, pathFor, rootLocale, type Locale } from "@/i18n/locales";
+import type { Lot } from "@/data/lots";
+import { allLocales, locales, lotPath, pathFor, rootLocale, type Locale } from "@/i18n/locales";
 
 // Built by scripts/make-share-image.mjs. No text in it, so every language shares it
 const shareImage = { url: "/images/share.jpg", width: 1200, height: 630 };
@@ -12,30 +13,33 @@ export const baseMetadata: Metadata = {
   robots: site.preview ? { index: false, follow: false } : undefined,
 };
 
+// The address of one page in each language
+type PathIn = (locale: Locale) => string;
+
 // hreflang, only when there is more than one language
-function languageAlternates(page: PageKey): Metadata["alternates"] {
+function languageAlternates(pathIn: PathIn): Metadata["alternates"] {
   if (allLocales.length < 2) return undefined;
   const languages = Object.fromEntries(
-    allLocales.map((locale) => [locales[locale].htmlLang, pathFor(locale, page)]),
+    allLocales.map((locale) => [locales[locale].htmlLang, pathIn(locale)]),
   );
-  return { languages: { ...languages, "x-default": pathFor(rootLocale, page) } };
+  return { languages: { ...languages, "x-default": pathIn(rootLocale) } };
 }
 
-// For each page.tsx.
-export function pageMetadata(locale: Locale, page: PageKey): Metadata {
+type PageText = { title: string; description: string };
+
+function buildMetadata(locale: Locale, pathIn: PathIn, { title, description }: PageText): Metadata {
   const { dict, ogLocale } = locales[locale];
-  const { title, description } = dict.meta[page];
 
   return {
     title,
     description,
-    alternates: languageAlternates(page),
+    alternates: languageAlternates(pathIn),
     openGraph: {
       type: "website",
       siteName: site.name,
       title,
       description,
-      url: pathFor(locale, page),
+      url: pathIn(locale),
       locale: ogLocale,
       images: [{ ...shareImage, alt: dict.shareImageAlt }],
     },
@@ -43,3 +47,14 @@ export function pageMetadata(locale: Locale, page: PageKey): Metadata {
     twitter: { card: "summary_large_image" },
   };
 }
+
+// For each page.tsx.
+export const pageMetadata = (locale: Locale, page: PageKey) =>
+  buildMetadata(locale, (each) => pathFor(each, page), locales[locale].dict.meta[page]);
+
+// For the sheet of a lot. The browser suggests the title as the name of the PDF
+export const lotMetadata = (locale: Locale, lot: Lot) =>
+  buildMetadata(locale, (each) => lotPath(each, lot.slug), {
+    title: `${lot.name}: ${site.name}`,
+    description: locales[locale].dict.lotSheet.metaDescription,
+  });

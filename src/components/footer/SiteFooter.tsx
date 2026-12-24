@@ -10,7 +10,7 @@ export function SiteFooter({ locale, page }: { locale: Locale; page?: PageKey })
   return (
     <footer className={styles.footer} data-theme="dark">
       <div className={`container ${styles.grid}`}>
-        <div>
+        <div className="screen-only">
           <p className={styles.name}>{site.name}</p>
           <p>{dict.footer.contactText}</p>
           <a href={pathFor(locale, "request")} className={styles.link}>
@@ -18,7 +18,7 @@ export function SiteFooter({ locale, page }: { locale: Locale; page?: PageKey })
           </a>
         </div>
 
-        <nav aria-label={dict.a11y.footerNav}>
+        <nav className="screen-only" aria-label={dict.a11y.footerNav}>
           <ul className={styles.list}>
             {allPages.map((key) => (
               <li key={key}>
@@ -36,7 +36,7 @@ export function SiteFooter({ locale, page }: { locale: Locale; page?: PageKey })
 
         <div className={styles.legal}>
           <p>{dict.footer.statement}</p>
-          <p>
+          <p className="screen-only">
             {dict.footer.photos}{" "}
             {photoCredits.map((photo, index) => (
               <span key={photo.url}>

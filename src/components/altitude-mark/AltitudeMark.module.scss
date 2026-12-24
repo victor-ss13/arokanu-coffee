@@ -20,6 +20,7 @@
     width: 100%;
     height: 3px;
     background: var(--color-accent);
+    print-color-adjust: exact; // printed too, although it is a background
     transform: translateY(50%); // the middle of the tick is on the altitude
   }
 }

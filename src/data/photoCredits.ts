@@ -9,4 +9,12 @@ export const photoCredits = [
     author: "stephan de MARANTHI",
     url: "https://unsplash.com/photos/raw-green-coffee-beans-in-basket-m4RoI2SxA-o",
   },
+  {
+    author: "Hi zhee",
+    url: "https://unsplash.com/photos/dried-and-fresh-coffee-beans-side-by-side-RqvgyrWPccE",
+  },
+  {
+    author: "Jonathan Sanchez",
+    url: "https://unsplash.com/photos/a-row-of-wooden-boats-sitting-on-top-of-a-pile-of-gravel-119ijF4bWzo",
+  },
 ];

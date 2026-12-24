@@ -11,8 +11,8 @@ All from Unsplash, under the [Unsplash License](https://unsplash.com/license), c
 | `coffee-hillside-*` | [zOVRgigQMQA](https://unsplash.com/photos/a-lush-green-hillside-covered-in-lots-of-trees-zOVRgigQMQA) | Projeto Café Gato-Mourisco | Home, hero; also `public/images/share.jpg` | Cropped to the coffee rows, which leaves out a tractor spraying; separate crop for phones |
 | `green-beans-*` | [m4RoI2SxA-o](https://unsplash.com/photos/raw-green-coffee-beans-in-basket-m4RoI2SxA-o) | stephan de MARANTHI | Home, processing | Cropped to the beans |
 | `coffee-branch-*` | [p7xchIkJrJA](https://unsplash.com/photos/a-bunch-of-coffee-beans-hanging-from-a-tree-p7xchIkJrJA) | David Restrepo | Origin | None |
-| `drying-washed-*` | [119ijF4bWzo](https://unsplash.com/photos/a-row-of-wooden-boats-sitting-on-top-of-a-pile-of-gravel-119ijF4bWzo) | Jonathan Sanchez | Origin, washed process | None |
-| `drying-natural-*` | [RqvgyrWPccE](https://unsplash.com/photos/dried-and-fresh-coffee-beans-side-by-side-RqvgyrWPccE) | Hi zhee | Origin, natural process | None |
+| `drying-washed-*` | [119ijF4bWzo](https://unsplash.com/photos/a-row-of-wooden-boats-sitting-on-top-of-a-pile-of-gravel-119ijF4bWzo) | Jonathan Sanchez | Origin, washed process; sheets of the washed lots | None |
+| `drying-natural-*` | [RqvgyrWPccE](https://unsplash.com/photos/dried-and-fresh-coffee-beans-side-by-side-RqvgyrWPccE) | Hi zhee | Origin, natural process; sheets of the natural lots | None |
 | `coffee-sacks-*` | [1JRQNpbakjM](https://unsplash.com/photos/brown-sack-lot-close-up-photography-1JRQNpbakjM) | Diego Catto | Quality & Export | Cropped to the sack marked "Papua New Guinea" |
 
 ## Video
@@ -26,7 +26,8 @@ It is illustrative and needs the caption "Illustrative video".
 ## 3D models and libraries
 
 - Green bean: modeled in code for this site, in `src/components/green-bean/createBean.ts`. No outside files. `public/images/green-bean.webp` is a picture of it.
-- [Three.js](https://github.com/mrdoob/three.js), copyright 2010-2026 three.js authors, [MIT License](https://github.com/mrdoob/three.js/blob/dev/LICENSE). Draws the bean.
+- Coffee bags: modeled in code for this site, in `src/components/bag-stack/createStack.ts`. No outside files. `public/images/bags-*.webp` are pictures of them. The print on the bags is invented. Their size when full is an estimate, from the size of the empty bag under "Copy sources".
+- [Three.js](https://github.com/mrdoob/three.js), copyright 2010-2026 three.js authors, [MIT License](https://github.com/mrdoob/three.js/blob/dev/LICENSE). Draws the bean and the bags.
 
 ## AI-generated material
 
@@ -41,6 +42,7 @@ The company, its lots and its prices are invented. The facts about the region ar
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | -------------- | ------------------------------------------------------------ |
 | Coffee farms near Kainantu, from 1,300 m (lower end of a 1,300–1,600 m range) | [InterAmerican Coffee, Arokara](https://interamericancoffee.com/papua-new-guinea-arokara/)   | 2026-12-22     | Published by the importer, about farms unrelated to this site |
 | Coffee farms near Kainantu, up to 1,850 m (upper end of a 1,700–1,850 m range) | [Sucafina, Baroida Estate](https://sucafina.com/na/offerings/baroida-estate-washed)          | 2026-12-22     | Published by the importer, about farms unrelated to this site |
+| Export bags of Papua New Guinea: 60 kg of coffee, jute, 1,020–1,070 mm long and 535–610 mm wide when empty | [Coffee Industry Corporation, Appendix 4](https://www.cic.org.pg/wp-content/uploads/2021/08/APPENDIX-4.pdf) | 2026-12-24 | Published by the coffee authority of the country. The site states only the 60 kg |
 
 ## Fonts
 
