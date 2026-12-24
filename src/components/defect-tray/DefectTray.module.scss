@@ -1,0 +1,181 @@
+@use "../../styles/mixins" as *;
+
+// Phones: heading, tray, table. From lg: the tray on the right of the other two
+.layout {
+  display: grid;
+  gap: var(--space-32) var(--space-64);
+
+  @include from(lg) {
+    grid-template-columns: 5fr 7fr;
+    grid-template-rows: auto 1fr;
+
+    .sorting {
+      grid-row: 1 / span 2;
+      grid-column: 2;
+    }
+  }
+}
+
+.tray {
+  position: relative; // the defects are placed from here
+  border: var(--space-8) solid var(--color-text);
+  border-radius: var(--radius-md);
+  background: var(--color-text);
+
+  img {
+    width: 100%;
+  }
+}
+
+// A window over tray-defects.webp: only the defect of this button shows in it
+.defect {
+  position: absolute;
+  top: calc(var(--y) * 100%);
+  left: calc(var(--x) * 100%);
+  width: calc(var(--w) * 100%);
+  height: calc(var(--h) * 100%);
+  padding: 0;
+  border: 0;
+  background: url("/images/tray-defects.webp") calc(var(--x) / (1 - var(--w)) * 100%)
+    calc(var(--y) / (1 - var(--h)) * 100%) / calc(100% / var(--w)) calc(100% / var(--h)) no-repeat;
+  cursor: pointer;
+
+  // A small stone still gets 48 pixels for the finger
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max(100%, var(--space-48));
+    height: max(100%, var(--space-48));
+    transform: translate(-50%, -50%);
+  }
+
+  &:disabled {
+    visibility: hidden;
+    opacity: 0;
+  }
+
+  // Over the beans, one color is not enough for the outline
+  &:focus-visible {
+    outline-color: var(--color-surface);
+    outline-offset: 0;
+    box-shadow: 0 0 0 5px var(--color-focus);
+  }
+
+  @include motion-ok {
+    transition:
+      transform var(--duration-base) var(--ease-out),
+      opacity var(--duration-base) var(--ease-out),
+      visibility var(--duration-base);
+
+    &:disabled {
+      transform: translateY(calc(-1 * var(--space-24)));
+    }
+  }
+}
+
+.result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8) var(--space-24);
+  margin-block: var(--space-16);
+
+  p {
+    display: grid;
+    flex: 1 1 300px;
+    grid-template-columns: calc(var(--text-display) * 1.6) 1fr;
+    align-items: center;
+    margin: 0;
+  }
+
+  strong {
+    font-family: var(--font-heading);
+    font-size: var(--text-display);
+    font-weight: 400;
+    line-height: 1;
+  }
+
+  b,
+  p span span {
+    display: block;
+  }
+
+  b {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  button {
+    @include tap-target;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-link);
+    font: 500 1em / 1.3 var(--font-body);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+    cursor: pointer;
+
+    &:hover {
+      color: var(--color-link-hover);
+    }
+
+    // Nothing to put back yet. It keeps its place, so the page does not jump
+    &[data-idle="true"] {
+      visibility: hidden;
+    }
+  }
+}
+
+.sorting .note {
+  max-width: 65ch;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-label);
+}
+
+// The letter on the left, the limit and the cup beside it
+.grades {
+  margin: 0;
+
+  div {
+    display: grid;
+    grid-template-columns: 2.5em 1fr;
+    column-gap: var(--space-16);
+    padding-block: var(--space-16);
+    border-top: var(--hairline) solid var(--color-line);
+  }
+
+  dt {
+    grid-row: span 2;
+    font-family: var(--font-heading);
+    font-size: var(--text-h3);
+    line-height: 1.1;
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  .limit {
+    font-weight: 600;
+  }
+
+  // The grade of the tray, marked like the chosen size in the price panel. Not on paper
+  @media screen {
+    div[data-current="false"] {
+      color: var(--color-muted);
+
+      .limit {
+        font-weight: 400;
+      }
+    }
+
+    div[data-current="true"] {
+      box-shadow: inset 0 -3px var(--color-accent);
+    }
+  }
+}
