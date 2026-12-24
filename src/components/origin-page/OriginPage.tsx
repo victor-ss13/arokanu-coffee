@@ -5,6 +5,8 @@ import { locales, type Locale } from "@/i18n/locales";
 import { imageSrc, imageSrcSet } from "@/lib/images";
 import styles from "./OriginPage.module.scss";
 import { ReliefSection } from "@/components/relief-section/ReliefSection";
+import { ClosingSection } from "@/components/closing-section/ClosingSection";
+import { ProcessComparison } from "@/components/process-comparison/ProcessComparison";
 
 export function OriginPage({ locale }: { locale: Locale }) {
   const { dict } = locales[locale];
@@ -35,6 +37,8 @@ export function OriginPage({ locale }: { locale: Locale }) {
       </div>
       <RegionFacts locale={locale} />
       <ReliefSection locale={locale} />
+      <ProcessComparison locale={locale} />
+      <ClosingSection locale={locale} />
     </PageShell>
   );
 }
