@@ -33,6 +33,9 @@ export const lotPath = (locale: Locale, slug: string) => `${pathFor(locale, "cof
 export const samplePath = (locale: Locale, slug: string) =>
   `${pathFor(locale, "request")}?lot=${slug}`;
 
+// The same form, open on "Something else"
+export const contactPath = (locale: Locale) => `${pathFor(locale, "request")}?topic=question`;
+
 // Languages that get a URL prefix: every one but the root
 export const prefixedLocales = allLocales.filter((locale) => locale !== rootLocale);
 
