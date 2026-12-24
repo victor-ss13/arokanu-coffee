@@ -35,6 +35,8 @@ export const lots: Lot[] = [
   },
 ];
 
+export const bagKilos = 60; // the usual export bag
+
 // Example data too. A larger order takes a few cents off each pound
 export type OrderSize = {
   from: number; // bags
@@ -47,6 +49,9 @@ export const orderSizes: OrderSize[] = [
   { from: 10, to: 49, discountPerLb: 0.15 },
   { from: 50, discountPerLb: 0.3 },
 ];
+
+// The last size that starts at this number of bags or below it
+export const sizeIndexFor = (bags: number) => orderSizes.findLastIndex(({ from }) => bags >= from);
 
 export const priceFor = (lot: Lot, size: OrderSize) => lot.pricePerLb - size.discountPerLb;
 

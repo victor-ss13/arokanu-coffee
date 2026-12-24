@@ -71,12 +71,15 @@ export const en = {
     processes: { natural: "Natural", washed: "Washed" },
     pricesTitle: "Price by order size",
     orderSize: "Order size",
+    bag: "bag",
     bags: "bags",
     bagNote: "Each bag holds 60 kg of green coffee, about 132 lb.",
   },
   coffees: {
     title: "Green coffee by the lot.",
     text: "The larger the order, the lower the price per pound. Open a lot for its full sheet, ready to print or save as a PDF.",
+    stack: "Stack of coffee bags in 3D. The left and right arrow keys turn it.",
+    bagCount: "Number of bags",
   },
   lotSheet: {
     metaDescription: "Example lot of green coffee from a fictional exporter in Kainantu.",
