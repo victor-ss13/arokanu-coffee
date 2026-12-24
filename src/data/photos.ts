@@ -8,3 +8,10 @@ export const heroPhoto: Photo = {
   height: 1229,
   portrait: { file: "coffee-hillside-portrait", width: 1100 },
 };
+
+export const beansPhoto: Photo = {
+  file: "green-beans",
+  widths: [480, 828, 1200, 1600, 2048],
+  width: 2048,
+  height: 1722,
+};

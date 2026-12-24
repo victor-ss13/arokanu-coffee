@@ -1,0 +1,64 @@
+@use "../../styles/mixins" as *;
+
+// Phones: the video, then the text. From lg: the text, and the video on the right edge
+.closing {
+  --video-w: 42%;
+  position: relative; // the video is placed from here
+  padding-bottom: var(--section-pad);
+
+  @include from(lg) {
+    padding-block: var(--space-128);
+  }
+}
+
+.video {
+  position: relative; // the caption is placed from here
+  height: 380px;
+  margin: 0;
+
+  figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: var(--space-4) var(--gutter);
+    background: var(--color-bg);
+    font-size: var(--text-label);
+    line-height: 1.3;
+  }
+
+  @include from(lg) {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: var(--video-w);
+    height: auto;
+
+    figcaption {
+      padding-inline: var(--space-16);
+    }
+  }
+}
+
+.content {
+  padding-top: var(--space-48);
+
+  h2 {
+    margin-block: 0 var(--space-24);
+    font-size: var(--text-display);
+    line-height: 1.02;
+    letter-spacing: -0.0225em;
+  }
+
+  p {
+    margin-block: 0 var(--space-24);
+    color: var(--color-muted);
+  }
+
+  @include from(lg) {
+    max-width: 50%; // never below the video
+    padding-top: 0;
+
+    h2 {
+      margin-bottom: var(--space-32);
+    }
+  }
+}

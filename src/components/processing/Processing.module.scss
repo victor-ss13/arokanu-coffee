@@ -1,0 +1,125 @@
+@use "../../styles/mixins" as *;
+
+// Phones: the photo, then the block over its bottom. From lg: the block over its right side
+.processing {
+  --photo-w: 100%;
+  position: relative; // the photo is placed from here
+  padding-bottom: var(--section-pad);
+
+  @include from(lg) {
+    --photo-w: 65.5%;
+    padding-block: var(--section-pad);
+  }
+}
+
+.photo {
+  margin: 0;
+
+  img {
+    width: var(--photo-w);
+    height: 380px;
+    object-fit: cover;
+  }
+
+  // Phones: a small label on the corner of the photo
+  figcaption {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: var(--space-4) var(--gutter);
+    background: var(--color-text);
+    color: var(--color-bg);
+    font-size: var(--text-label);
+    line-height: 1.3;
+  }
+
+  @include from(lg) {
+    img {
+      position: absolute;
+      inset: 0 auto 0 0;
+      height: 100%;
+    }
+
+    // Beside the photo, on the paper
+    figcaption {
+      inset: auto auto var(--space-24) var(--photo-w);
+      padding-block: 0;
+      padding-inline: var(--space-24) 0;
+      background: none;
+      color: var(--color-muted);
+    }
+  }
+}
+
+.block {
+  position: relative; // in front of the photo
+  margin: -56px calc(-1 * var(--gutter)) 0 0; // reaches the right edge of the screen
+  padding: var(--space-32) var(--space-24);
+  border-radius: var(--radius-md) 0 0 var(--radius-md);
+  background: var(--color-surface-strong);
+
+  h2 {
+    margin-block: 0 var(--space-24);
+  }
+
+  p {
+    margin-block: 0 var(--space-8);
+    color: var(--color-muted);
+    font-size: var(--text-label);
+    line-height: 1.3;
+  }
+
+  @include from(lg) {
+    width: 38.75%;
+    min-width: min-content; // very large text: never narrower than its longest word
+    margin: 0 0 0 auto;
+    padding: var(--space-32);
+    border-radius: var(--radius-md);
+  }
+
+  @include from(xl) {
+    padding: var(--space-48);
+  }
+}
+
+// The bean stands beside the steps, or below them where there is no room
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-24) var(--space-8);
+}
+
+.steps {
+  position: relative; // the line is placed from here
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-h3);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  list-style: none;
+
+  li {
+    position: relative; // the tick is placed from here
+    padding: var(--space-8) 0 var(--space-8) var(--space-32);
+  }
+
+  // The tick of each step
+  li::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: var(--space-16);
+    border-top: var(--hairline) solid var(--color-accent);
+  }
+
+  // The line, from the first tick to the last: half a step short at each end (1lh is one line)
+  &::before {
+    content: "";
+    position: absolute;
+    inset: calc(0.5lh + var(--space-8)) auto calc(0.5lh + var(--space-8)) 0;
+    border-left: var(--hairline) solid var(--color-accent);
+  }
+}
