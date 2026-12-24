@@ -71,4 +71,4 @@ None yet.
 
 ## Logo
 
-None. The name is set in type.
+The symbol was drawn in code for this project with Claude, 2026-12-24, with no outside files: `design/logo/`, `src/components/brand-mark/BrandMark.tsx`, the icons in `src/app/` and `public/images/logo.png`. The name in the logo files is Newsreader turned into outlines; its license is under "Fonts".
