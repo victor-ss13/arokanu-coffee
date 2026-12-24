@@ -1,0 +1,58 @@
+@use "../../styles/mixins" as *;
+
+// Phones: the coffee, then the details. From lg: side by side
+.form {
+  display: grid;
+  gap: var(--space-48) var(--space-64);
+
+  @include from(lg) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.column {
+  display: grid;
+  align-content: start; // the shorter column does not stretch
+  gap: var(--space-32);
+  min-width: 0;
+
+  // The lots stay on the screen while the longer column scrolls
+  @include from(lg) {
+    &:first-child {
+      position: sticky;
+      top: var(--space-32);
+      align-self: start;
+    }
+  }
+}
+
+.details {
+  display: grid;
+  gap: var(--space-24);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+
+  legend {
+    margin-bottom: var(--space-12);
+    padding: 0;
+    font-family: var(--font-heading);
+    font-size: var(--text-figure);
+    line-height: 1.2;
+  }
+}
+
+.send {
+  p {
+    margin-block: 0 var(--space-16);
+  }
+
+  button {
+    @include filled-button;
+  }
+
+  .result > * {
+    margin-top: var(--space-32);
+  }
+}
