@@ -236,11 +236,13 @@ Wordmark: Newsreader 500, 24 px on phones and 30 px from `lg`. Links and navigat
 
 **Quality & Export, in order:** a dark opening like the one of the Origin page, with the photo of an export sack; how to read a grade, first the letter, with the tray of beans on the right of its table, then the screen size; the mark of the bag on a `surface-strong` panel; three figures about the bag, each with its source; the documents on the left and the port of Lae on the right; the closing section. On phones everything follows in this order, and the tray comes before its table.
 
+**Request:** a dark opening in one block with the header, with the h1 in the display size and one sentence, then the form on a panel. From `lg`, the panel rises 96 px over the opening and has two columns: the request on the left, which stays on the screen while the visitor scrolls, and the details on the right. On phones it is a full-width band directly below, in the same order. There is no closing section, because the form is its destination.
+
 Overlap distances are layout sizes, not spacing, and live in the section's own file.
 
 ## Elevation and depth
 
-Depth is paper over a photo. One shadow exists, on the lots panel and the price panel from `lg`: `0 16px 40px rgb(16 41 43 / 18%)`, as `--shadow-panel`. Nothing else has a shadow.
+Depth is paper over a photo. One shadow exists, on the lots panel, the price panel and the form panel from `lg`: `0 16px 40px rgb(16 41 43 / 18%)`, as `--shadow-panel`. Nothing else has a shadow.
 
 ## Shapes
 
@@ -275,6 +277,10 @@ Depth is paper over a photo. One shadow exists, on the lots panel and the price 
 - **Documents (Quality & Export):** a list with the name in the figure size, one sentence and the source of each. From `lg`, the port stays beside it while it scrolls.
 - **Loop video (closing section):** silent, with a 48 px play and pause button always visible. Caption: "Illustrative video".
 - **Forms:** label above the field, 48 px minimum height, `line-strong` border, `surface` background. An error is text beside the field, never color alone. In the demo, the form says before and after submitting that nothing is sent.
+- **Request form:** the visitor asks for a sample, a quote or something else, and only the fields of that choice appear. A lot link opens it with the lot chosen, and "Contact us" in the footer opens it on "Something else". Each lot shows altitude, grade, process and price, under "Example data"; in a quote, the price follows the order size.
+- **Choices (request form):** real radio buttons and checkboxes in boxes at least 48 px high, and the whole box is the target. The chosen one has a `bg` background, a `text` border and a 3 px `accent` line. Each question is in the figure size.
+- **Errors (request form):** all appear when the form is submitted, and the focus goes to the first one. A field with an error has a 2 px `text` border and the message in bold below it, which goes away when the field changes.
+- **Request summary:** after submitting, a `surface-strong` block below the button says "Nothing was sent." and lists what a real exporter would receive. It goes away when a field changes.
 - **Footer:** dark. Navigation, contact, image credits and the demo statement.
 
 ## Imagery

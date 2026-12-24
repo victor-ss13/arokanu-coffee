@@ -1,0 +1,49 @@
+@use "../../styles/mixins" as *;
+
+// The opening leaves this space at its bottom and the form rises over it
+.page {
+  @include from(lg) {
+    --panel-overlap: 96px;
+  }
+}
+
+.opening {
+  padding-block: var(--space-32) var(--space-48);
+
+  h1 {
+    margin-block: 0 var(--space-16);
+    font-size: var(--text-display);
+  }
+
+  p {
+    max-width: 50ch;
+    margin: 0;
+    color: var(--color-muted);
+  }
+
+  @include from(lg) {
+    padding-block: var(--space-48) calc(var(--panel-overlap) + var(--space-48));
+  }
+}
+
+// Phones: a full-width band. From lg: a panel of paper over the dark opening
+.paper {
+  padding-block: var(--space-48) var(--space-64);
+  background: var(--color-surface);
+
+  @include from(lg) {
+    position: relative; // in front of the opening
+    margin-top: calc(-1 * var(--panel-overlap));
+    padding-block: 0 var(--section-pad);
+    background: none;
+  }
+}
+
+.panel {
+  @include from(lg) {
+    padding: var(--space-48);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-panel);
+  }
+}

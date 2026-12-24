@@ -327,7 +327,6 @@ export const en = {
       "Arokanu Coffee does not exist. The company, its lots and its prices were invented for a study project.",
     photos: "Photos from Unsplash:",
   },
-  placeholder: "This page is still being built.",
   notFound: {
     metaTitle: "Page not found: Arokanu Coffee",
     title: "This page isn't here.",

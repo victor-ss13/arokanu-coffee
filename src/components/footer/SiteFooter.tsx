@@ -1,7 +1,7 @@
 import { allPages, type PageKey } from "@/config/pages";
 import { site } from "@/config/site";
 import { photoCredits } from "@/data/photoCredits";
-import { locales, pathFor, type Locale } from "@/i18n/locales";
+import { contactPath, locales, pathFor, type Locale } from "@/i18n/locales";
 import styles from "./SiteFooter.module.scss";
 
 export function SiteFooter({ locale, page }: { locale: Locale; page?: PageKey }) {
@@ -13,7 +13,7 @@ export function SiteFooter({ locale, page }: { locale: Locale; page?: PageKey })
         <div className="screen-only">
           <p className={styles.name}>{site.name}</p>
           <p>{dict.footer.contactText}</p>
-          <a href={pathFor(locale, "request")} className={styles.link}>
+          <a href={contactPath(locale)} className={styles.link}>
             {dict.footer.contactLink}
           </a>
         </div>
