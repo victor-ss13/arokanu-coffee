@@ -101,7 +101,7 @@ The page opens inside a coffee garden, dark and green, and then moves to warm pa
 
 **Key characteristics:**
 
-- Dark opening and dark closing, light paper between them.
+- Dark opening and dark closing, light paper between them. A page may have one more dark band in the middle, when a 3D model or a photo fills it.
 - A large, quiet serif for names and headings; a plain sans for data.
 - The altitude meter in the opening, repeated in small in every lot.
 - Gold marks the action on dark green. Bronze does the same job on paper.
@@ -133,7 +133,7 @@ Two sets with the same role names. The light set is the default (`:root`). A dar
 | line-strong    | #66736F | Borders of controls                                     |
 | focus          | #10292B | Focus outline                                           |
 
-### Dark (`data-theme="dark"`: hero, closing section, footer)
+### Dark (`data-theme="dark"`: openings, the relief band of the Origin page, closing section, footer)
 
 | Token        | Value   | Use                                     |
 | ------------ | ------- | --------------------------------------- |
@@ -232,6 +232,8 @@ Wordmark: Newsreader 500, 24 px on phones and 30 px from `lg`. Links and navigat
 
 **Lot sheet (`/coffees/[slug]`):** the data on the left, the photo on the right 38% of the width, up to the edge of the screen. On phones the data comes first and the photo after the actions. The h1 uses the display size, so a lot name fits on one line.
 
+**Origin, in order:** a dark opening in one block with the header, with the h1 in the display size, one sentence and a photo of coffee cherries on the right 42% of the width; three facts about the region on paper, each with its source; the relief on a dark band; the two processes side by side on paper; the closing section. On phones the photo comes after the text, the relief before its text, and the natural process after the washed one.
+
 Overlap distances are layout sizes, not spacing, and live in the section's own file.
 
 ## Elevation and depth
@@ -261,6 +263,9 @@ Depth is paper over a photo. One shadow exists, on the lots panel and the price 
 - **Print:** the sheet fits one page, A4 or Letter. Navigation, actions and photos stay on the screen; the demo notice, "Example data" and the demo statement are always printed. Dark sections print with the light values.
 - **Processing steps:** an ordered list with a line and ticks in `accent`: Picking, Pulping, Fermenting, Washing, Drying, Sorting. **The label "Washed process" stands directly above the list**, because this sequence is not true for the natural lot. The natural process is explained on the Origin page.
 - **Green bean (processing):** a 3D bean beside the steps, or below them where there is no room. It is a button: a click or Enter turns it once, and dragging turns it freely. An image takes its place until the 3D loads, and stays if there is no WebGL. Caption: "Illustrative 3D model".
+- **Relief (Origin):** a 3D block of the land around Kainantu, about 51 x 51 km, from public elevation data. Below 1,300 m it is `#2B5254`, from 1,300 to 1,850 m `surface-strong`, above that `line-strong` (dark). A legend repeats the three colors with their altitudes, and the text says that the band is not a map of plantations. Dragging, two 48 px buttons or the arrow keys turn it. On phones a finger turns it sideways and the page still scrolls. An image takes its place until the 3D loads, and stays if there is no WebGL. It is not printed.
+- **Region facts (Origin):** three figures in the h3 size, one sentence and the link to the source under each.
+- **Process comparison (Origin):** a photo, the name and the steps of each process, with the line and ticks of the processing steps. From `lg` the rows are shared, so sorting stands beside sorting and the long drying of the natural process fills the space of four washed steps.
 - **Loop video (closing section):** silent, with a 48 px play and pause button always visible. Caption: "Illustrative video".
 - **Forms:** label above the field, 48 px minimum height, `line-strong` border, `surface` background. An error is text beside the field, never color alone. In the demo, the form says before and after submitting that nothing is sent.
 - **Footer:** dark. Navigation, contact, image credits and the demo statement.
@@ -282,15 +287,16 @@ Depth is paper over a photo. One shadow exists, on the lots panel and the price 
 | Processing line              | Draws with the scroll (`animation-timeline`)  | Scroll   | linear                        |
 | Green bean                   | One full turn when it appears, then on demand | 4.5s     | linear                        |
 | Bags                         | Fall into place, one after another, on demand | Under 2.5s | Accelerates, as in a fall     |
+| Relief                       | Turns with the scroll until the visitor turns it | Scroll | linear                   |
 | Closing video                | Repeats while on screen, with a pause button  | 6s       | None                          |
 | Buttons and links            | Color change on hover                         | 200ms    | ease-out                      |
 | Phone menu                   | Opens with opacity and a short vertical move  | 200ms    | ease-out                      |
 
-The meter shows height, the steps line shows order, the bean shows the product from every side, the bags show how much an order is and the video shows the cup it becomes; that is their reason to move. Sections do not fade in.
+The meter shows height, the steps line shows order, the bean shows the product from every side, the bags show how much an order is, the relief shows the land from more than one side and the video shows the cup it becomes; that is their reason to move. Sections do not fade in.
 
 **Never animated:** the demo notice, "Example data", captions, the hero photo, headings and prices. The mark of the chosen size changes at once.
 
-**Reduced motion:** both lines are complete and still, the bean turns only by hand, the bags appear in place, and the video starts only with its button. Color changes remain.
+**Reduced motion:** both lines are complete and still, the bean and the relief turn only by hand, the bags appear in place, and the video starts only with its button. Color changes remain.
 
 **Library:** Three.js, only for the 3D models. It loads when the model is near the screen, never with the page. The bags are on the first screen, so they load right after it.
 
@@ -316,13 +322,14 @@ Approved:
 4. More shade behind the meter on phones.
 5. The closing section has a video, and a 3D green bean stands beside the processing steps (2026-12-23).
 6. The Coffees page has a 3D stack of bags that follows the order size (2026-12-24).
+7. The Origin page has a 3D relief on a dark band in the middle of the page (2026-12-24).
 
 Made while writing this file, to fit the standards:
 
-7. "Current lots" (44 px) and "From cherry to green bean." (52 px) share one h2 size, 48 px. Lot names and steps share one h3 size.
-8. Spacing moves to the scale, as listed under Layout.
-9. The language switcher is hidden while English is the only language.
-10. Data labels on phones go from 14 to 16 px.
+8. "Current lots" (44 px) and "From cherry to green bean." (52 px) share one h2 size, 48 px. Lot names and steps share one h3 size.
+9. Spacing moves to the scale, as listed under Layout.
+10. The language switcher is hidden while English is the only language.
+11. Data labels on phones go from 14 to 16 px.
 
 ## Do's and don'ts
 

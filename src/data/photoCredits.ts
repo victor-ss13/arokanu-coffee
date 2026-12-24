@@ -17,4 +17,8 @@ export const photoCredits = [
     author: "Jonathan Sanchez",
     url: "https://unsplash.com/photos/a-row-of-wooden-boats-sitting-on-top-of-a-pile-of-gravel-119ijF4bWzo",
   },
+  {
+    author: "David Restrepo",
+    url: "https://unsplash.com/photos/a-bunch-of-coffee-beans-hanging-from-a-tree-p7xchIkJrJA",
+  },
 ];

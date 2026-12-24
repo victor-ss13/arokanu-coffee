@@ -27,7 +27,8 @@ It is illustrative and needs the caption "Illustrative video".
 
 - Green bean: modeled in code for this site, in `src/components/green-bean/createBean.ts`. No outside files. `public/images/green-bean.webp` is a picture of it.
 - Coffee bags: modeled in code for this site, in `src/components/bag-stack/createStack.ts`. No outside files. `public/images/bags-*.webp` are pictures of them. The print on the bags is invented. Their size when full is an estimate, from the size of the empty bag under "Copy sources".
-- [Three.js](https://github.com/mrdoob/three.js), copyright 2010-2026 three.js authors, [MIT License](https://github.com/mrdoob/three.js/blob/dev/LICENSE). Draws the bean and the bags.
+- Relief of Kainantu: `public/models/kainantu.bin`, 256 x 256 heights averaged from the [Copernicus DEM GLO-30](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM), longitude 145.64 to 146.10, latitude -6.52 to -6.06. The heights include vegetation and buildings. The license asks for the notice in `src/data/sources.ts`, shown beside the relief. `public/images/relief-kainantu.webp` is a picture of it.
+- [Three.js](https://github.com/mrdoob/three.js), copyright 2010-2026 three.js authors, [MIT License](https://github.com/mrdoob/three.js/blob/dev/LICENSE). Draws the bean, the bags and the relief.
 
 ## AI-generated material
 
@@ -43,6 +44,10 @@ The company, its lots and its prices are invented. The facts about the region ar
 | Coffee farms near Kainantu, from 1,300 m (lower end of a 1,300–1,600 m range) | [InterAmerican Coffee, Arokara](https://interamericancoffee.com/papua-new-guinea-arokara/)   | 2026-12-22     | Published by the importer, about farms unrelated to this site |
 | Coffee farms near Kainantu, up to 1,850 m (upper end of a 1,700–1,850 m range) | [Sucafina, Baroida Estate](https://sucafina.com/na/offerings/baroida-estate-washed)          | 2026-12-22     | Published by the importer, about farms unrelated to this site |
 | Export bags of Papua New Guinea: 60 kg of coffee, jute, 1,020–1,070 mm long and 535–610 mm wide when empty | [Coffee Industry Corporation, Appendix 4](https://www.cic.org.pg/wp-content/uploads/2021/08/APPENDIX-4.pdf) | 2026-12-24 | Published by the coffee authority of the country. The site states only the 60 kg |
+| Smallholders grow at least 85% of the coffee of Papua New Guinea; main harvest from May to September, a smaller one in January and February | [Sucafina, Papua New Guinea](https://www.sucafina.com/na/origins/papua-new-guinea) | 2026-12-24 | Published by the importer |
+| Cherries picked by hand near Kainantu | [InterAmerican Coffee, Arokara](https://interamericancoffee.com/papua-new-guinea-arokara/) | 2026-12-24 | Published by the importer, about farms unrelated to this site |
+| Washed: pulping by machine, 16 to 36 hours of fermentation. Natural: up to four weeks of drying as cherries, raked by day and covered at night | [Institute of Food Technologists](https://www.ift.org/food-technology-magazine/how-coffee-is-processed) | 2026-12-24 | About coffee in general, not about the region |
+| Washed coffee dries in about 9 to 10 days; hulling takes off the dry skin | [FAO](https://www.fao.org/4/ae939e/ae939e08.htm) | 2026-12-24 | About coffee in general, not about the region |
 
 ## Fonts
 
