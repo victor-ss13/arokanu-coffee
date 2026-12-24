@@ -8,6 +8,7 @@ export function OrganizationJsonLd() {
     "@type": "Organization",
     name: site.name,
     url: site.url,
+    logo: `${site.url}/images/logo.png`,
   };
 
   return (

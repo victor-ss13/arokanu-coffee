@@ -3,6 +3,7 @@ import { site } from "@/config/site";
 import { photoCredits } from "@/data/photoCredits";
 import { contactPath, locales, pathFor, type Locale } from "@/i18n/locales";
 import styles from "./SiteFooter.module.scss";
+import { BrandMark } from "@/components/brand-mark/BrandMark";
 
 export function SiteFooter({ locale, page }: { locale: Locale; page?: PageKey }) {
   const { dict } = locales[locale];
@@ -11,7 +12,10 @@ export function SiteFooter({ locale, page }: { locale: Locale; page?: PageKey })
     <footer className={styles.footer} data-theme="dark">
       <div className={`container ${styles.grid}`}>
         <div className="screen-only">
-          <p className={styles.name}>{site.name}</p>
+          <p className={styles.name}>
+            <BrandMark />
+            {site.name}
+          </p>
           <p>{dict.footer.contactText}</p>
           <a href={contactPath(locale)} className={styles.link}>
             {dict.footer.contactLink}
