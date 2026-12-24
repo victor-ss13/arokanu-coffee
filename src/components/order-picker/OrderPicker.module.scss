@@ -42,19 +42,14 @@
     display: none;
   }
 
-  // Phones have the buttons only, so the prices stay near
   input {
-    display: none;
-
-    @include from(lg) {
-      display: block;
-      width: 100%;
-      height: var(--space-48);
-      margin: var(--space-8) 0 0;
-      accent-color: var(--color-text);
-      color-scheme: dark; // the browser draws the slider for a dark background
-      cursor: pointer;
-    }
+    display: block;
+    width: 100%;
+    height: var(--space-48);
+    margin: var(--space-8) 0 0;
+    accent-color: var(--color-text);
+    color-scheme: dark; // the browser draws the slider for a dark background
+    cursor: pointer;
   }
 }
 
