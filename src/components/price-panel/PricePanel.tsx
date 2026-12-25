@@ -4,7 +4,7 @@ import { formatAltitude, formatOrderSize, formatPrice } from "@/lib/format";
 import styles from "./PricePanel.module.scss";
 
 export function PricePanel({ locale }: { locale: Locale }) {
-  const { dict } = locales[locale];
+  const { dict, colon } = locales[locale];
   const { pricesTitle, exampleData, columns, processes, bagNote } = dict.lots;
 
   return (
@@ -21,7 +21,7 @@ export function PricePanel({ locale }: { locale: Locale }) {
             <div className={styles.columns} aria-hidden="true">
               <span>{columns.lot}</span>
               {orderSizes.map((size) => (
-                <span key={size.from}>{formatOrderSize(locale, size)}</span>
+                <span key={size.from}>{formatOrderSize(dict.lots, size)}</span>
               ))}
             </div>
 
@@ -42,14 +42,17 @@ export function PricePanel({ locale }: { locale: Locale }) {
                   <dl className={styles.sizes}>
                     {orderSizes.map((size) => (
                       <div key={size.from}>
-                        <dt>{formatOrderSize(locale, size)}</dt>
+                        <dt>{formatOrderSize(dict.lots, size)}</dt>
                         <dd>{formatPrice(locale, priceFor(lot, size))}</dd>
                       </div>
                     ))}
                   </dl>
                   <a className={styles.link} href={samplePath(locale, lot.slug)}>
                     {dict.nav.request}
-                    <span className="sr-only">: {lot.name}</span>
+                    <span className="sr-only">
+                      {colon}
+                      {lot.name}
+                    </span>
                   </a>
                 </li>
               ))}

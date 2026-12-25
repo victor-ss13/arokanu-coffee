@@ -99,7 +99,7 @@
 
 .scale {
   @include as-table {
-    max-width: 11.5rem; // two lines, so the column stays narrow
+    max-width: 13.5rem; // two lines, so the column stays narrow
     padding-left: var(--space-24); // above the number, not above the mark
   }
 

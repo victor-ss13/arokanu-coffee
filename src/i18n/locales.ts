@@ -1,26 +1,34 @@
 import { pages, type PageKey } from "@/config/pages";
+import { de } from "@/i18n/de";
 import { en, type Dictionary } from "@/i18n/en";
+import { fr } from "@/i18n/fr";
+import { it } from "@/i18n/it";
+import { ja } from "@/i18n/ja";
+import { languages, rootLocale, type Locale } from "@/i18n/languages";
+import { pt } from "@/i18n/pt";
 
-// To add a language: add it here, write its dictionary and add app/[lang]/
-export type Locale = "en";
+export { rootLocale, type Locale };
 
-type LocaleInfo = {
-  dict: Dictionary;
-  htmlLang: string; // <html lang> and hreflang
-  ogLocale: string; // og:locale
-  name: string; // the language's name, written in that language
-};
+type LocaleInfo = (typeof languages)[Locale] & { dict: Dictionary };
 
-// The language served at "/". A Brazilian site sets "pt" here
-export const rootLocale: Locale = "en";
-
+// Every text of the site, in every language. Only for components that run in the build: one with
+// "use client" receives its texts as props, or the visitor would download all the languages.
+// To add a language: add it to languages.ts, write its dictionary and add it here
 export const locales: Record<Locale, LocaleInfo> = {
-  en: { dict: en, htmlLang: "en", ogLocale: "en_US", name: "English" },
+  en: { ...languages.en, dict: en },
+  de: { ...languages.de, dict: de },
+  it: { ...languages.it, dict: it },
+  fr: { ...languages.fr, dict: fr },
+  pt: { ...languages.pt, dict: pt },
+  ja: { ...languages.ja, dict: ja },
 };
 
-export const allLocales = Object.keys(locales) as Locale[];
+export const allLocales = Object.keys(languages) as Locale[];
 
-// The URL of a page in a language: "/", "/coffees", and later "/pt" or "/pt/coffees"
+// The address of one page in each language
+export type PathIn = (locale: Locale) => string;
+
+// The URL of a page in a language: "/", "/coffees", and "/pt" or "/pt/coffees"
 export function pathFor(locale: Locale, page: PageKey = "home") {
   const prefix = locale === rootLocale ? "" : `/${locale}`;
   return `${prefix}${pages[page]}`.replace(/(.)\/$/, "$1");

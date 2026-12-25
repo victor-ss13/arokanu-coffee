@@ -59,7 +59,8 @@
     flex-flow: row wrap;
     align-items: center;
     justify-content: flex-end;
-    column-gap: var(--space-32);
+    // 16 px at 1024, where the longest language needs the room, and 32 px from 1280
+    column-gap: clamp(var(--space-16), 6.25vw - var(--space-48), var(--space-32));
   }
 }
 

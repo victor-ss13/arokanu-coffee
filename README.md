@@ -1,6 +1,6 @@
 # Arokanu Coffee
 
-Website for a fictional green coffee exporter in Kainantu, Papua New Guinea, in English. Study project: the company, its lots and its prices are not real.
+Website for a fictional green coffee exporter in Kainantu, Papua New Guinea, in English, German, Italian, French, Portuguese and Japanese. Study project: the company, its lots and its prices are not real.
 
 Next.js (App Router), TypeScript and SCSS Modules, exported as static files. No backend.
 
@@ -30,8 +30,9 @@ Then open `http://<IP of the computer>:8787` on the phone.
 
 | What                              | Where                 |
 | --------------------------------- | --------------------- |
-| Text                              | `src/i18n/`           |
-| Languages and their paths         | `src/i18n/locales.ts` |
+| Text, one file for each language  | `src/i18n/`           |
+| Languages, numbers and prices     | `src/i18n/languages.ts` |
+| Paths of each language            | `src/i18n/locales.ts` |
 | List of pages                     | `src/config/pages.ts` |
 | Site address and preview mode     | `src/config/site.ts`  |
 | Lots, prices, photos and sources  | `src/data/`           |

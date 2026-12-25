@@ -6,7 +6,8 @@ import { ChoiceGroup } from "@/components/choice-group/ChoiceGroup";
 import { FormField } from "@/components/form-field/FormField";
 import { RequestSummary } from "@/components/request-summary/RequestSummary";
 import { lots, orderSizes, priceFor } from "@/data/lots";
-import { locales, type Locale } from "@/i18n/locales";
+import type { Dictionary } from "@/i18n/en";
+import type { Locale } from "@/i18n/languages";
 import { formatAltitude, formatOrderSize, formatPrice } from "@/lib/format";
 import {
   findErrors,
@@ -18,14 +19,17 @@ import {
 } from "@/lib/request";
 import styles from "./RequestForm.module.scss";
 
+export type RequestTexts = Pick<Dictionary, "request" | "lots">;
+
 type RequestFormProps = {
   locale: Locale;
+  dict: RequestTexts;
   startTopic?: Topic;
   startLot?: string; // slug
 };
 
-export function RequestForm({ locale, startTopic = "sample", startLot }: RequestFormProps) {
-  const { dict } = locales[locale];
+export function RequestForm(props: RequestFormProps) {
+  const { locale, dict, startTopic = "sample", startLot } = props;
   const texts = dict.request;
   const [topic, setTopic] = useState(startTopic);
   const [size, setSize] = useState(0); // position in orderSizes
@@ -81,7 +85,7 @@ export function RequestForm({ locale, startTopic = "sample", startLot }: Request
             name="size"
             choices={orderSizes.map((item, index) => ({
               value: String(index),
-              label: formatOrderSize(locale, item),
+              label: formatOrderSize(dict.lots, item),
             }))}
             selected={[String(size)]}
             onSelect={([value]) => setSize(Number(value))}
@@ -162,7 +166,7 @@ export function RequestForm({ locale, startTopic = "sample", startLot }: Request
           <button type="submit">{texts.submit}</button>
           {/* Always in the page: screen readers announce what appears inside */}
           <div ref={result} className={styles.result} role="status">
-            {request && <RequestSummary locale={locale} request={request} />}
+            {request && <RequestSummary dict={dict} request={request} />}
           </div>
         </div>
       </div>
@@ -171,10 +175,10 @@ export function RequestForm({ locale, startTopic = "sample", startLot }: Request
 }
 
 // Reads "/request?lot=ridge-select" and "/request?topic=question"
-export function RequestFormFromUrl({ locale }: { locale: Locale }) {
+export function RequestFormFromUrl(props: { locale: Locale; dict: RequestTexts }) {
   const params = useSearchParams();
   const startTopic = topics.find((topic) => topic === params.get("topic"));
   const startLot = lots.find(({ slug }) => slug === params.get("lot"))?.slug;
 
-  return <RequestForm locale={locale} startTopic={startTopic} startLot={startLot} />;
+  return <RequestForm {...props} startTopic={startTopic} startLot={startLot} />;
 }

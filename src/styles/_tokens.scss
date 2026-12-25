@@ -84,6 +84,16 @@
   }
 }
 
+// Japanese: Latin letters and numbers keep the fonts above, and the rest falls to these.
+// The text uses the font of the visitor's system, because a Japanese font has thousands of characters
+:root:lang(ja) {
+  --font-heading:
+    var(--font-newsreader), var(--font-noto-serif-jp), "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body:
+    var(--font-hanken), "Hiragino Sans", "Yu Gothic Medium", "Yu Gothic", meiryo, "Noto Sans JP",
+    sans-serif;
+}
+
 // A dark section gives the same names other values, so components need no dark version
 // Only on screen: browsers print no backgrounds, and light text would vanish on white paper
 @media screen {

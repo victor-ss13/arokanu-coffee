@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { orderSizes, sizeIndexFor } from "@/data/lots";
-import type { Locale } from "@/i18n/locales";
+import type { Locale } from "@/i18n/languages";
 import { formatBags, formatNumber, formatWeight } from "@/lib/format";
 import type { Stack } from "./createStack";
 import styles from "./BagStack.module.scss";
@@ -11,11 +11,17 @@ const PER_PIXEL = 0.008; // radians per pixel of drag
 const MAX_LOSSES = 3; // after that the image stays
 const KEYS: Record<string, number> = { ArrowLeft: -0.2, ArrowRight: 0.2 }; // radians
 
-type BagStackProps = { locale: Locale; bags: number; label: string; caption: string };
+type BagStackProps = {
+  locale: Locale;
+  bags: number;
+  words: { bag: string; bags: string };
+  label: string;
+  caption: string;
+};
 
 // Starts as an image. The 3D code loads after the page and replaces it.
 // Without WebGL the image stays, one for each order size
-export function BagStack({ locale, bags, label, caption }: BagStackProps) {
+export function BagStack({ locale, bags, words, label, caption }: BagStackProps) {
   const stageRef = useRef<HTMLDivElement>(null);
   const markRef = useRef<HTMLDivElement>(null);
   const showRef = useRef<(bags: number) => void>(null); // exists once the 3D is ready
@@ -173,7 +179,7 @@ export function BagStack({ locale, bags, label, caption }: BagStackProps) {
       </div>
       <figcaption>
         <span className={styles.count} role="status">
-          {formatBags(locale, bags)}, {formatWeight(locale, bags)}
+          {formatBags(locale, words, bags)}, {formatWeight(locale, bags)}
         </span>
         <span>{caption}</span>
       </figcaption>

@@ -4,7 +4,7 @@ import { PageShell } from "@/components/page-shell/PageShell";
 import { PrintButton } from "@/components/print-button/PrintButton";
 import { altitudeScale, orderSizes, priceFor, type Lot } from "@/data/lots";
 import { dryingPhotos } from "@/data/photos";
-import { locales, pathFor, samplePath, type Locale } from "@/i18n/locales";
+import { locales, lotPath, pathFor, samplePath, type Locale } from "@/i18n/locales";
 import { formatAltitude, formatNumber, formatOrderSize, formatPrice } from "@/lib/format";
 import { imageSrc, imageSrcSet } from "@/lib/images";
 import styles from "./LotSheet.module.scss";
@@ -20,7 +20,7 @@ export function LotSheet({ locale, lot }: { locale: Locale; lot: Lot }) {
   const range = `${formatNumber(locale, altitudeScale.min)}–${formatAltitude(locale, altitudeScale.max)}`;
 
   return (
-    <PageShell locale={locale}>
+    <PageShell locale={locale} pathIn={(each) => lotPath(each, lot.slug)}>
       <article className={styles.sheet}>
         <div className="container">
           <div className={styles.content}>
@@ -69,7 +69,7 @@ export function LotSheet({ locale, lot }: { locale: Locale; lot: Lot }) {
               <tbody>
                 {orderSizes.map((size) => (
                   <tr key={size.from}>
-                    <th scope="row">{formatOrderSize(locale, size)}</th>
+                    <th scope="row">{formatOrderSize(dict.lots, size)}</th>
                     <td>{formatPrice(locale, priceFor(lot, size))}</td>
                   </tr>
                 ))}

@@ -14,7 +14,7 @@ export function GradeGuide({ locale }: { locale: Locale }) {
     <div className="section">
       <div className={`container ${styles.guide}`}>
         <section aria-labelledby="grades-title">
-          <DefectTray locale={locale}>
+          <DefectTray locale={locale} texts={grades}>
             <h2 id="grades-title">{grades.title}</h2>
             <p>{grades.text}</p>
           </DefectTray>

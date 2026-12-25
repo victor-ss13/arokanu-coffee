@@ -3,17 +3,23 @@
 import { useState, type ReactNode } from "react";
 import { BagStack } from "@/components/bag-stack/BagStack";
 import { orderSizes, sizeIndexFor } from "@/data/lots";
-import { locales, type Locale } from "@/i18n/locales";
+import type { Dictionary } from "@/i18n/en";
+import type { Locale } from "@/i18n/languages";
 import { formatBags, formatOrderSize } from "@/lib/format";
 import styles from "./OrderPicker.module.scss";
 
 const START = 10; // bags, the same as in the image shown before the 3D
 const MAX = orderSizes[orderSizes.length - 1].from; // where the last size starts
 
+type OrderPickerProps = {
+  locale: Locale;
+  texts: Pick<Dictionary, "lots" | "coffees" | "illustrativeModel">;
+  children: ReactNode;
+};
+
 // `children` is the heading of the page. PricePanel reads data-size to mark the prices
-export function OrderPicker({ locale, children }: { locale: Locale; children: ReactNode }) {
+export function OrderPicker({ locale, texts, children }: OrderPickerProps) {
   const [bags, setBags] = useState(START);
-  const { dict } = locales[locale];
   const chosen = sizeIndexFor(bags);
 
   return (
@@ -24,13 +30,14 @@ export function OrderPicker({ locale, children }: { locale: Locale; children: Re
         <BagStack
           locale={locale}
           bags={bags}
-          label={dict.coffees.stack}
-          caption={dict.illustrativeModel}
+          words={texts.lots}
+          label={texts.coffees.stack}
+          caption={texts.illustrativeModel}
         />
       </div>
 
       <fieldset className={`${styles.sizes} screen-only`}>
-        <legend>{dict.lots.orderSize}</legend>
+        <legend>{texts.lots.orderSize}</legend>
         <div className={styles.buttons}>
           {orderSizes.map((size, index) => (
             <button
@@ -39,7 +46,7 @@ export function OrderPicker({ locale, children }: { locale: Locale; children: Re
               aria-pressed={index === chosen}
               onClick={() => setBags(size.from)}
             >
-              {formatOrderSize(locale, size)}
+              {formatOrderSize(texts.lots, size)}
             </button>
           ))}
         </div>
@@ -49,8 +56,8 @@ export function OrderPicker({ locale, children }: { locale: Locale; children: Re
           max={MAX}
           value={bags}
           onChange={(event) => setBags(event.target.valueAsNumber)}
-          aria-label={dict.coffees.bagCount}
-          aria-valuetext={formatBags(locale, bags)}
+          aria-label={texts.coffees.bagCount}
+          aria-valuetext={formatBags(locale, texts.lots, bags)}
         />
       </fieldset>
     </div>

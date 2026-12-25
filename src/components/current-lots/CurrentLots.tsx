@@ -5,7 +5,7 @@ import styles from "./CurrentLots.module.scss";
 import { AltitudeMark } from "@/components/altitude-mark/AltitudeMark";
 
 export function CurrentLots({ locale }: { locale: Locale }) {
-  const { dict } = locales[locale];
+  const { dict, colon } = locales[locale];
   const { title, exampleData, columns, scale, processes } = dict.lots;
   const range = `${formatNumber(locale, altitudeScale.min)}–${formatAltitude(locale, altitudeScale.max)}`;
 
@@ -64,7 +64,10 @@ export function CurrentLots({ locale }: { locale: Locale }) {
                   </dl>
                   <a className={styles.link} href={samplePath(locale, lot.slug)}>
                     {dict.nav.request}
-                    <span className="sr-only">: {lot.name}</span>
+                    <span className="sr-only">
+                      {colon}
+                      {lot.name}
+                    </span>
                   </a>
                 </li>
               ))}

@@ -2,13 +2,20 @@
 
 import { useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from "react";
 import { defectWeights, gradeLimits, trayDefects, traysPerKilo, traySize } from "@/data/tray";
-import { locales, type Locale } from "@/i18n/locales";
+import type { Dictionary } from "@/i18n/en";
+import { languages, type Locale } from "@/i18n/languages";
 import styles from "./DefectTray.module.scss";
+
+type DefectTrayProps = {
+  locale: Locale;
+  texts: Dictionary["quality"]["grades"];
+  children: ReactNode;
+};
 
 // The visitor takes the defects out of the tray, and the table marks the grade.
 // `children` is the heading of the section
-export function DefectTray({ locale, children }: { locale: Locale; children: ReactNode }) {
-  const { list, tray } = locales[locale].dict.quality.grades;
+export function DefectTray({ locale, texts, children }: DefectTrayProps) {
+  const { list, tray } = texts;
   const [removed, setRemoved] = useState<number[]>([]); // positions in trayDefects
   const [message, setMessage] = useState(tray.start);
   const resetButton = useRef<HTMLButtonElement>(null);
@@ -25,7 +32,8 @@ export function DefectTray({ locale, children }: { locale: Locale; children: Rea
     const { kind } = trayDefects[index];
     const next = [...removed, index];
     const left = countWithout(next);
-    let text = `${tray.defects[kind]}: ${defectWeights[kind] === 2 ? tray.twice : tray.once}`;
+    let text = tray.defects[kind] + languages[locale].colon;
+    text += defectWeights[kind] === 2 ? tray.twice : tray.once;
     if (left === 0) text = tray.clean;
     else if (left <= gradeLimits[0].limit) text = tray.almost;
     setRemoved(next);
