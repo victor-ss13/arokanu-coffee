@@ -143,7 +143,7 @@
 
   div {
     display: grid;
-    grid-template-columns: 2.5em 1fr;
+    grid-template-columns: min(2.5em, 16vw) 1fr; // very large text on a phone leaves room for the words
     column-gap: var(--space-16);
     padding-block: var(--space-16);
     border-top: var(--hairline) solid var(--color-line);

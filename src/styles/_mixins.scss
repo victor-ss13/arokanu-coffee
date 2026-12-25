@@ -95,4 +95,8 @@ $breakpoints: (
   @include from(md) {
     width: auto;
   }
+
+  @media print {
+    color: var(--color-text); // the background is not printed
+  }
 }
