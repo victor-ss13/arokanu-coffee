@@ -3,6 +3,7 @@ import { menuPages, type PageKey } from "@/config/pages";
 import { site } from "@/config/site";
 import { locales, pathFor, type Locale } from "@/i18n/locales";
 import styles from "./SiteHeader.module.scss";
+import { BrandMark } from "@/components/brand-mark/BrandMark";
 
 export function SiteHeader({ locale, page }: { locale: Locale; page?: PageKey }) {
   const { dict } = locales[locale];
@@ -24,6 +25,7 @@ export function SiteHeader({ locale, page }: { locale: Locale; page?: PageKey })
             href={pathFor(locale)}
             aria-current={page === "home" ? "page" : undefined}
           >
+            <BrandMark />
             {site.name}
           </a>
           <NavMenu

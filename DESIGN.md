@@ -141,11 +141,13 @@ Two sets with the same role names. The light set is the default (`:root`). A dar
 | surface      | #1B3A3C | Demo notice, open phone menu            |
 | text         | #EDF3F1 | Primary text, links and the hero meter  |
 | muted        | #A9C0BC | Secondary text on solid backgrounds     |
-| accent       | #F2B84B | Button background only                  |
+| accent       | #F2B84B | Button background, cherry of the logo   |
 | accent-hover | #FFCF78 | Hover of the button background          |
 | line         | #2F4D4E | Decorative dividers only                |
 | line-strong  | #7F9A96 | Borders of controls                     |
 | focus        | #EDF3F1 | Focus outline                           |
+
+The cherry of the logo is the one place where `accent` (dark) is not a button.
 
 Button text is `--color-bg` in both sets: paper on bronze, dark green on gold.
 
@@ -250,13 +252,25 @@ Depth is paper over a photo. One shadow exists, on the lots panel, the price pan
 - `sm` (2 px): skip link and small marks.
 - Photos are square and run to the edge of the screen. No pills, no circles, except the screen holes of the Quality & Export page, which are round in reality.
 
+## Logo
+
+An A made of a coffee leaf, a stem and a cherry, to the left of the name in the wordmark type. Approved on 2026-12-24.
+
+- **Files:** `design/logo/`, symbol and full logo, each for dark backgrounds, for light backgrounds and in one color. On the site, the `BrandMark` component draws the symbol.
+- **Colors:** leaf and stem in `text`, cherry in `accent`: gold on dark, bronze on paper. The one-color version is for places that print a single ink. No other colors, shadow or outline.
+- **Size:** the symbol is 1.15 times the font size of the name, with 12 px between them. From 48 px down, the symbol alone uses the simple drawing of `src/app/icon.svg`, without the vein of the leaf.
+- **Clear space:** at least the diameter of the cherry on every side.
+- **Icons:** on a `bg` (dark) tile. `icon.svg` and `favicon.ico` for the browser tab, `apple-icon.png` for the phone, `public/images/logo.png` for the structured data.
+- **Link preview:** the full logo over the hero photo, under 55% of `bg` (dark). `node scripts/make-share-image.mjs` builds it.
+- The symbol is decoration beside the name, so it is hidden from screen readers. It has no meaning in any language, and the site does not explain it.
+
 ## Components
 
 - **Primary button:** `accent` background, `bg` text, 56 px high in sections and 48 px in the header, 32 px of side padding. Hover changes to `accent-hover`. Full width on phones.
 - **Text link:** underlined, at least 48 px high as a target. `text` on dark, `accent` on paper.
 - **Focus:** 2 px `focus` outline with a 3 px offset on every control.
 - **Demo notice:** first line of every page: "Demo project. Arokanu Coffee is a fictional company." It contains nothing else.
-- **Header:** over the photo on the home page, not sticky. Wordmark, Coffees, Origin, Quality & Export, and "Request a sample". On phones, the wordmark and a 48 px menu button. The language switcher has its place reserved beside the menu and renders only when a second language exists.
+- **Header:** over the photo on the home page, not sticky. Logo, Coffees, Origin, Quality & Export, and "Request a sample". On phones, the logo and a 48 px menu button. The language switcher has its place reserved beside the menu and renders only when a second language exists.
 - **Altitude meter (hero):** a vertical line with two ends, "Coffee farms near Kainantu, 1,300–1,850 m" and "Port of Lae, Sea level". The range joins two published sources about real farms in the region. The Origin page cites both, and the site never says that it is the altitude of an Arokanu farm.
 - **Lots panel:** columns Lot, Altitude, Grade, Process, Price and the action, with "Example data" beside the heading. Below `lg`, each lot is a block with its name and price first and every value labeled.
 - **Altitude mark (lot):** a 64 px line, 52 px on phones, with a 3 px tick. **The scale runs from 1,300 m at the bottom to 1,850 m at the top**, not from sea level. Position from the bottom is `(altitude - 1300) / 550`: 82% for 1,750 m, 55% for 1,600 m and 18% for 1,400 m. The column name states the scale: "Altitude (scale 1,300–1,850 m)"; on phones it is written once above the lots. The mark is `aria-hidden`, because the altitude is always written beside it.

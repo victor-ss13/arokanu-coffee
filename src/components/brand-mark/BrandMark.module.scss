@@ -1,0 +1,10 @@
+.mark {
+  flex: none; // keeps its size when the name needs the space
+  width: auto; // from the viewBox
+  height: 1.15em; // grows with the name beside it
+  fill: currentColor;
+}
+
+.cherry {
+  fill: var(--color-accent); // gold on dark, bronze on paper
+}
