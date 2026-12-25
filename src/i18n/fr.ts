@@ -6,7 +6,7 @@ export const fr: Dictionary = {
     home: {
       title: "Arokanu Coffee\u00a0: café vert de Kainantu, Papouasie-Nouvelle-Guinée",
       description:
-        "Café vert traité à Kainantu et préparé pour l'exportation. Une entreprise fictive.",
+        "Café vert de Kainantu, traité sur place et préparé pour l'exportation. Une entreprise fictive.",
     },
     coffees: {
       title: "Cafés\u00a0: Arokanu Coffee",
@@ -15,12 +15,12 @@ export const fr: Dictionary = {
     origin: {
       title: "Origine\u00a0: Arokanu Coffee",
       description:
-        "Où pousse le café près de Kainantu, en Papouasie-Nouvelle-Guinée, et comment il est traité.",
+        "À quelle altitude pousse le café près de Kainantu, en Papouasie-Nouvelle-Guinée, et comment il est traité.",
     },
     quality: {
       title: "Qualité et export\u00a0: Arokanu Coffee",
       description:
-        "Comment le café vert est classé et préparé pour l'exportation depuis la Papouasie-Nouvelle-Guinée.",
+        "Grades, cribles et documents\u00a0: comment le café vert quitte la Papouasie-Nouvelle-Guinée.",
     },
     request: {
       title: "Demander un échantillon\u00a0: Arokanu Coffee",
@@ -47,9 +47,9 @@ export const fr: Dictionary = {
   illustrativeVideo: "Vidéo d'illustration",
   illustrativeModel: "Modèle 3D d'illustration",
   home: {
-    title: "Des hauts plateaux à votre torréfaction.",
-    text: "Café vert traité à Kainantu et préparé pour l'exportation.",
-    viewLots: "Voir les lots actuels",
+    title: "Des hautes terres à votre atelier.",
+    text: "Café vert de Kainantu, traité sur place et préparé pour l'exportation.",
+    viewLots: "Découvrir les lots",
     photoAlt: "Rangées de caféiers sur un coteau vert",
     meter: {
       farms: {
@@ -60,7 +60,7 @@ export const fr: Dictionary = {
     },
   },
   lots: {
-    title: "Lots actuels",
+    title: "Les lots du moment",
     exampleData: "Données d'exemple",
     columns: {
       lot: "Lot",
@@ -71,15 +71,16 @@ export const fr: Dictionary = {
     },
     scale: "échelle",
     processes: { natural: "Nature", washed: "Lavé" },
-    pricesTitle: "Prix selon la quantité",
+    pricesTitle: "Les prix par quantité",
     orderSize: "Quantité commandée",
     bag: "sac",
     bags: "sacs",
-    bagNote: "Chaque sac contient 60\u00a0kg de café vert, soit environ 132\u00a0lb.",
+    bagNote:
+      "Un sac contient 60\u00a0kg de café vert, soit environ 132\u00a0lb. Une livre anglo-saxonne (lb) équivaut à 0,454\u00a0kg.",
   },
   coffees: {
-    title: "Le café vert, lot par lot.",
-    text: "Plus la commande est grande, plus le prix à la livre (lb) baisse. Ouvrez un lot pour voir sa fiche complète, prête à imprimer ou à enregistrer en PDF.",
+    title: "Des cafés verts, lot par lot.",
+    text: "Plus vous commandez de sacs, plus le prix par lb baisse. Chaque lot a sa fiche complète, à imprimer ou à enregistrer en PDF.",
     stack: "Pile de sacs de café en 3D. Les flèches gauche et droite la font tourner.",
     bagCount: "Nombre de sacs",
   },
@@ -90,25 +91,25 @@ export const fr: Dictionary = {
     print: "Imprimer ou enregistrer en PDF",
     processes: {
       natural: {
-        text: "Séché en cerises entières, le fruit encore autour des grains.",
+        text: "La cerise sèche entière, le fruit encore autour des grains.",
         photoAlt: "Cerises de café en train de sécher, certaines foncées, d'autres encore rouges",
       },
       washed: {
-        text: "Le fruit est retiré et les grains sont lavés avant le séchage.",
+        text: "Le fruit est d'abord retiré, puis les grains sont lavés et séchés.",
         photoAlt: "Grains de café en train de sécher dans des bacs en bois",
       },
     },
   },
   processing: {
-    title: "De la cerise au grain vert.",
+    title: "De la cerise au café vert.",
     process: "Procédé lavé",
     steps: ["Cueillette", "Dépulpage", "Fermentation", "Lavage", "Séchage", "Tri"],
     photoAlt: "Grains de café vert vus de dessus",
     turnBean: "Faire tourner le grain de café vert",
   },
   origin: {
-    title: "Les hauts plateaux autour de Kainantu.",
-    text: "Ici, les plantations de café se situent entre 1\u00a0300 et 1\u00a0850\u00a0m, selon deux importateurs.",
+    title: "Les hautes terres de Kainantu.",
+    text: "Ici, le café se cultive entre 1\u00a0300 et 1\u00a0850\u00a0m, selon deux importateurs.",
     photoAlt: "Cerises de café, vertes et rouges, le long d'une branche",
     source: "Source\u00a0:",
     sources: "Sources\u00a0:",
@@ -119,16 +120,16 @@ export const fr: Dictionary = {
       },
       growers: {
         value: "Au moins 85\u00a0%",
-        text: "Part du café du pays cultivée par de petits producteurs.",
+        text: "Part du café du pays qui vient de petits producteurs.",
       },
       harvest: {
         value: "De mai à septembre",
-        text: "Récolte principale en Papouasie-Nouvelle-Guinée. Une plus petite suit en janvier et février.",
+        text: "La récolte principale en Papouasie-Nouvelle-Guinée. Une autre, plus petite, suit en janvier et février.",
       },
     },
     relief: {
-      title: "Le pays du café, par altitude.",
-      text: "La bande claire couvre toutes les terres situées à l'altitude de ces plantations. Elle ne montre pas où le café est planté, et Arokanu n'y possède aucune plantation.",
+      title: "Le café prend de l'altitude.",
+      text: "En clair, toutes les terres à l'altitude de ces plantations. La maquette ne dit pas où le café est planté, et Arokanu n'y possède aucune plantation.",
       above: "Au-dessus de 1\u00a0850\u00a0m",
       inside: "1\u00a0300–1\u00a0850\u00a0m",
       below: "Au-dessous de 1\u00a0300\u00a0m",
@@ -141,8 +142,8 @@ export const fr: Dictionary = {
       turnRight: "Tourner à droite",
     },
     processes: {
-      title: "Deux chemins de la cerise au grain vert.",
-      note: "Durées habituelles, non mesurées chez Arokanu.",
+      title: "Lavé ou nature, deux chemins.",
+      note: "Durées habituelles, qui n'ont pas été mesurées chez Arokanu.",
       washed: {
         name: "Procédé lavé",
         steps: [
@@ -177,13 +178,13 @@ export const fr: Dictionary = {
     },
   },
   quality: {
-    title: "Du grade au port.",
-    text: "Comment le café vert quitte la Papouasie-Nouvelle-Guinée, selon les règles publiées. Arokanu est fictive et n'exporte rien.",
+    title: "Du tri à l'embarquement.",
+    text: "Comment le café vert quitte la Papouasie-Nouvelle-Guinée, d'après les règles publiées. Arokanu est fictive et n'exporte rien.",
     photoAlt:
       "Sac de jute portant l'inscription Papua New Guinea, des grains d'arabica crus et le numéro 166",
     grades: {
-      title: "La lettre compte les défauts.",
-      text: "Les fèves noires, les fèves aigres, les bouts de bois et les pierres sont des défauts. Moins il y en a dans un kilogramme, plus le grade est élevé.",
+      title: "Une lettre pour les défauts.",
+      text: "Grains noirs, grains aigres, morceaux de bois et pierres sont des défauts. Moins on en trouve dans un kilo, plus le grade est élevé.",
       list: [
         {
           grade: "A",
@@ -213,35 +214,35 @@ export const fr: Dictionary = {
       ],
       tray: {
         alt: "Plateau de grains de café vert, vu de dessus",
-        start: "Retirez les défauts.",
+        start: "À vous de trier\u00a0: retirez les défauts.",
         perKilo: "défauts par kg",
         remove: "Retirer\u00a0:",
         once: "compte une fois.",
         twice: "compte deux fois.",
-        good: "Un bon grain. Il reste.",
+        good: "Ce grain est bon. Il reste.",
         almost: "C'est assez pour le grade A.",
-        clean: "Il n'y a plus rien à retirer.",
+        clean: "Le tri est terminé.",
         reset: "Remettre les défauts",
         note: "Une illustration. Le plateau représente 100 grammes\u00a0: un défaut compte donc comme dix dans un kilogramme, et seule une partie des bons grains est montrée. Un vrai grade dépend aussi de la couleur, de l'odeur et de la tasse.",
         defects: {
-          black: "Fève noire",
-          sour: "Fève aigre",
+          black: "Grain noir",
+          sour: "Grain aigre",
           largeStone: "Grosse pierre",
           mediumStone: "Pierre moyenne",
-          largeStick: "Gros bout de bois",
-          mediumStick: "Bout de bois moyen",
+          largeStick: "Gros morceau de bois",
+          mediumStick: "Morceau de bois moyen",
         },
       },
     },
     screens: {
-      title: "Le chiffre indique la taille.",
-      text: "Les grains passent par des cribles à trous ronds. A-18 désigne le grade A avec des grains au-dessus du crible 18. Un grade sans chiffre mélange les tailles.",
+      title: "Un chiffre pour le crible.",
+      text: "Les grains passent sur des cribles à trous ronds. A-18, c'est le grade A avec des grains au-dessus du crible 18. Sans chiffre, les tailles sont mélangées.",
       screen: "Crible",
       note: "Les trous sont dessinés plus grands que nature, tous à la même échelle.",
     },
     mark: {
-      title: "Trois numéros ramènent à un seul lot.",
-      text: "Chaque sac d'exportation les porte dans un cadre, comme celui de la photo ci-dessus.",
+      title: "Trois numéros, un seul lot.",
+      text: "Ils figurent dans un cadre sur chaque sac d'exportation, comme sur la photo ci-dessus.",
       parts: [
         {
           digits: "166",
@@ -276,7 +277,7 @@ export const fr: Dictionary = {
       },
     },
     documents: {
-      title: "Les papiers qui l'accompagnent.",
+      title: "Les papiers du voyage.",
       list: {
         inspection: {
           name: "Contrôle de qualité",
@@ -302,17 +303,17 @@ export const fr: Dictionary = {
       note: "Un résumé pour un projet d'étude. Les règles changent\u00a0: vérifiez-les auprès de chaque autorité.",
     },
     port: {
-      title: "Puis le navire, à Lae.",
+      title: "À Lae, le café prend la mer.",
       value: "Environ 90\u00a0%",
       text: "des exportations de café du pays partent de Lae, son plus grand port. La Highlands Highway le relie aux régions du café.",
     },
   },
   request: {
-    title: "Commencez par un échantillon.",
-    text: "Choisissez les lots et indiquez leur destination. Les devis et les autres questions passent par le même formulaire.",
+    title: "Tout commence par un échantillon.",
+    text: "Choisissez vos lots et indiquez leur destination. Le même formulaire sert pour un devis ou pour toute autre question.",
     demo: "Ce formulaire est une démonstration. Rien de ce que vous saisissez n'est envoyé ni conservé.",
     noScript: "Ce formulaire nécessite JavaScript.",
-    topic: "De quoi avez-vous besoin\u00a0?",
+    topic: "Que souhaitez-vous\u00a0?",
     topics: { sample: "Un échantillon", quote: "Un devis", question: "Autre chose" },
     lots: "Quels lots\u00a0?",
     details: "Vos coordonnées",
@@ -340,8 +341,8 @@ export const fr: Dictionary = {
     },
   },
   closing: {
-    title: "Goûtez-le avant de l'acheter.",
-    text: "Dites-nous quels lots vous intéressent et où envoyer l'échantillon.",
+    title: "Goûtez d'abord, achetez ensuite.",
+    text: "Dites-nous quels lots vous tentent et où envoyer l'échantillon.",
     videoAlt: "Café versé d'une carafe en verre dans une tasse blanche",
     playVideo: "Lire la vidéo",
     pauseVideo: "Mettre la vidéo en pause",

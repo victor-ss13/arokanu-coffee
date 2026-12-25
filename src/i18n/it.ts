@@ -4,27 +4,26 @@ import type { Dictionary } from "@/i18n/en";
 export const it: Dictionary = {
   meta: {
     home: {
-      title: "Arokanu Coffee: caffè verde da Kainantu, Papua Nuova Guinea",
+      title: "Arokanu Coffee: caffè crudo da Kainantu, Papua Nuova Guinea",
       description:
-        "Caffè verde lavorato a Kainantu e preparato per l'esportazione. Un'azienda fittizia.",
+        "Caffè crudo di Kainantu, lavorato all'origine e preparato per l'esportazione. Un'azienda fittizia.",
     },
     coffees: {
       title: "Caffè: Arokanu Coffee",
-      description: "Lotti di esempio di caffè verde di un esportatore fittizio di Kainantu.",
+      description: "Lotti di esempio di caffè crudo di un esportatore fittizio di Kainantu.",
     },
     origin: {
       title: "Origine: Arokanu Coffee",
       description:
-        "Dove cresce il caffè vicino a Kainantu, in Papua Nuova Guinea, e come viene lavorato.",
+        "A che quota cresce il caffè vicino a Kainantu, in Papua Nuova Guinea, e come viene lavorato.",
     },
     quality: {
       title: "Qualità ed export: Arokanu Coffee",
-      description:
-        "Come il caffè verde viene classificato e preparato per l'esportazione dalla Papua Nuova Guinea.",
+      description: "Gradi, crivelli e documenti: come il caffè crudo lascia la Papua Nuova Guinea.",
     },
     request: {
       title: "Richiedi un campione: Arokanu Coffee",
-      description: "Richieste di campioni e preventivi a un esportatore fittizio di caffè verde.",
+      description: "Richieste di campioni e preventivi a un esportatore fittizio di caffè crudo.",
     },
   },
   nav: {
@@ -48,8 +47,8 @@ export const it: Dictionary = {
   illustrativeModel: "Modello 3D illustrativo",
   home: {
     title: "Dagli altopiani alla tua torrefazione.",
-    text: "Caffè verde lavorato a Kainantu e preparato per l'esportazione.",
-    viewLots: "Vedi i lotti disponibili",
+    text: "Caffè crudo di Kainantu, lavorato all'origine e preparato per l'esportazione.",
+    viewLots: "Scopri i lotti",
     photoAlt: "Filari di piante di caffè su un pendio verde",
     meter: {
       farms: { place: "Piantagioni di caffè vicino a Kainantu", altitude: "1.300–1.850\u00a0m" },
@@ -68,44 +67,45 @@ export const it: Dictionary = {
     },
     scale: "scala",
     processes: { natural: "Naturale", washed: "Lavato" },
-    pricesTitle: "Prezzo per quantità",
+    pricesTitle: "Prezzi per quantità",
     orderSize: "Quantità ordinata",
     bag: "sacco",
     bags: "sacchi",
-    bagNote: "Ogni sacco contiene 60\u00a0kg di caffè verde, circa 132\u00a0lb.",
+    bagNote:
+      "Ogni sacco contiene 60\u00a0kg di caffè crudo, circa 132\u00a0lb. Una libbra (lb) equivale a 0,454\u00a0kg.",
   },
   coffees: {
-    title: "Caffè verde, lotto per lotto.",
-    text: "Più grande è l'ordine, più basso è il prezzo per libbra. Apri un lotto per vedere la scheda completa, pronta da stampare o salvare in PDF.",
+    title: "Caffè crudo, lotto per lotto.",
+    text: "Più sacchi ordini, meno costa la libbra. Ogni lotto ha la sua scheda completa, da stampare o salvare in PDF.",
     stack: "Pila di sacchi di caffè in 3D. Le frecce sinistra e destra la fanno ruotare.",
     bagCount: "Numero di sacchi",
   },
   lotSheet: {
-    metaDescription: "Lotto di esempio di caffè verde di un esportatore fittizio di Kainantu.",
+    metaDescription: "Lotto di esempio di caffè crudo di un esportatore fittizio di Kainantu.",
     back: "Tutti i caffè",
     region: { label: "Regione", value: "Kainantu, Papua Nuova Guinea" },
     print: "Stampa o salva in PDF",
     processes: {
       natural: {
-        text: "Essiccato in ciliegie intere, con il frutto ancora attorno ai chicchi.",
+        text: "La ciliegia si essicca intera, con il frutto ancora attorno ai chicchi.",
         photoAlt: "Ciliegie di caffè in essiccazione, alcune scure e altre ancora rosse",
       },
       washed: {
-        text: "Il frutto viene rimosso e i chicchi vengono lavati prima dell'essiccazione.",
+        text: "Prima si toglie il frutto, poi i chicchi vengono lavati ed essiccati.",
         photoAlt: "Chicchi di caffè in essiccazione in cassoni di legno",
       },
     },
   },
   processing: {
-    title: "Dalla ciliegia al chicco verde.",
+    title: "Dalla ciliegia al caffè crudo.",
     process: "Processo lavato",
     steps: ["Raccolta", "Spolpatura", "Fermentazione", "Lavaggio", "Essiccazione", "Selezione"],
-    photoAlt: "Chicchi di caffè verde visti dall'alto",
-    turnBean: "Ruota il chicco di caffè verde",
+    photoAlt: "Chicchi di caffè crudo visti dall'alto",
+    turnBean: "Ruota il chicco di caffè crudo",
   },
   origin: {
-    title: "Gli altopiani intorno a Kainantu.",
-    text: "Qui le piantagioni di caffè si trovano tra 1.300 e 1.850\u00a0m, secondo due importatori.",
+    title: "Gli altopiani di Kainantu.",
+    text: "Qui il caffè si coltiva tra 1.300 e 1.850\u00a0m, secondo due importatori.",
     photoAlt: "Ciliegie di caffè, verdi e rosse, lungo un ramo",
     source: "Fonte:",
     sources: "Fonti:",
@@ -116,16 +116,16 @@ export const it: Dictionary = {
       },
       growers: {
         value: "Almeno l'85%",
-        text: "Quota del caffè del Paese coltivata da piccoli produttori.",
+        text: "Quanta parte del caffè del Paese nasce da piccoli produttori.",
       },
       harvest: {
         value: "Da maggio a settembre",
-        text: "Raccolto principale in Papua Nuova Guinea. Uno più piccolo segue a gennaio e febbraio.",
+        text: "Il raccolto principale in Papua Nuova Guinea. Tra gennaio e febbraio ce n'è un altro, più piccolo.",
       },
     },
     relief: {
-      title: "Terra di caffè, per altitudine.",
-      text: "La fascia chiara è tutto il territorio all'altitudine di quelle piantagioni. Non indica dove si coltiva il caffè, e Arokanu non vi possiede alcuna piantagione.",
+      title: "Le quote del caffè.",
+      text: "La fascia chiara è tutta la terra alla quota di quelle piantagioni. Non dice dove il caffè è piantato, e Arokanu lì non ha piantagioni.",
       above: "Sopra 1.850\u00a0m",
       inside: "1.300–1.850\u00a0m",
       below: "Sotto 1.300\u00a0m",
@@ -138,8 +138,8 @@ export const it: Dictionary = {
       turnRight: "Ruota a destra",
     },
     processes: {
-      title: "Due strade dalla ciliegia al chicco verde.",
-      note: "Tempi tipici, non misurati da Arokanu.",
+      title: "Lavato o naturale, due strade.",
+      note: "Tempi abituali, non misurati da Arokanu.",
       washed: {
         name: "Processo lavato",
         steps: [
@@ -177,13 +177,13 @@ export const it: Dictionary = {
     },
   },
   quality: {
-    title: "Dal grado al porto.",
-    text: "Come il caffè verde lascia la Papua Nuova Guinea, secondo le regole pubblicate. Arokanu è fittizia e non esporta nulla.",
+    title: "Dal crivello alla nave.",
+    text: "Il viaggio del caffè crudo fuori dalla Papua Nuova Guinea, secondo le regole pubblicate. Arokanu è fittizia e non esporta nulla.",
     photoAlt:
       "Sacco di iuta con la scritta Papua New Guinea, chicchi di arabica crudi e il numero 166",
     grades: {
-      title: "La lettera conta i difetti.",
-      text: "Chicchi neri, chicchi acidi, legnetti e pietre sono difetti. Meno ce ne sono in un chilogrammo, più alto è il grado.",
+      title: "La lettera parla dei difetti.",
+      text: "Chicchi neri, chicchi acidi, legnetti e pietre sono difetti. Meno ne trovi in un chilo, più alto è il grado.",
       list: [
         {
           grade: "A",
@@ -212,15 +212,15 @@ export const it: Dictionary = {
         },
       ],
       tray: {
-        alt: "Vassoio di chicchi di caffè verde, visto dall'alto",
-        start: "Togli i difetti.",
+        alt: "Vassoio di chicchi di caffè crudo, visto dall'alto",
+        start: "Prova tu: togli i difetti.",
         perKilo: "difetti per kg",
         remove: "Togli:",
         once: "conta una volta.",
         twice: "conta due volte.",
-        good: "Un chicco buono. Resta qui.",
+        good: "Questo chicco è buono. Resta.",
         almost: "Basta per il grado A.",
-        clean: "Non c'è più nulla da togliere.",
+        clean: "Vassoio pulito. Non c'è altro da togliere.",
         reset: "Rimetti i difetti",
         note: "È un'illustrazione. Il vassoio rappresenta 100 grammi, quindi un difetto vale come dieci in un chilogrammo, e si vede solo una parte dei chicchi buoni. Un grado reale dipende anche dal colore, dall'odore e dalla tazza.",
         defects: {
@@ -234,14 +234,14 @@ export const it: Dictionary = {
       },
     },
     screens: {
-      title: "Il numero è la dimensione.",
-      text: "I chicchi passano per crivelli con fori rotondi. A-18 è il grado A con chicchi sopra il crivello 18. Un grado senza numero mescola le dimensioni.",
+      title: "Il numero parla del crivello.",
+      text: "I chicchi passano su crivelli a fori rotondi. A-18 vuol dire grado A, chicchi sopra il crivello 18. Senza numero, le dimensioni sono miste.",
       screen: "Crivello",
       note: "I fori sono disegnati più grandi del vero, tutti nella stessa scala.",
     },
     mark: {
-      title: "Tre numeri riportano a un solo lotto.",
-      text: "Ogni sacco da esportazione li porta in un riquadro, come quello nella foto in alto.",
+      title: "Tre numeri, un solo lotto.",
+      text: "Sono nel riquadro di ogni sacco da esportazione, come nella foto in alto.",
       parts: [
         {
           digits: "166",
@@ -264,7 +264,7 @@ export const it: Dictionary = {
     facts: {
       moisture: {
         value: "8–12,5%",
-        text: "Umidità ammessa nel caffè verde al momento dell'esportazione.",
+        text: "Umidità ammessa nel caffè crudo al momento dell'esportazione.",
       },
       bag: {
         value: "60\u00a0kg",
@@ -276,7 +276,7 @@ export const it: Dictionary = {
       },
     },
     documents: {
-      title: "I documenti che lo accompagnano.",
+      title: "I documenti di viaggio.",
       list: {
         inspection: {
           name: "Ispezione di qualità",
@@ -302,17 +302,17 @@ export const it: Dictionary = {
       note: "Un riassunto per un progetto di studio. Le regole cambiano: verificale con ciascuna autorità.",
     },
     port: {
-      title: "Poi la nave, a Lae.",
+      title: "Da Lae, via mare.",
       value: "Circa il 90%",
       text: "delle esportazioni di caffè del Paese parte da Lae, il suo porto più grande. La Highlands Highway lo collega alle regioni del caffè.",
     },
   },
   request: {
-    title: "Inizia da un campione.",
-    text: "Scegli i lotti e indica dove devono arrivare. Preventivi e altre domande usano lo stesso modulo.",
+    title: "Tutto parte da un campione.",
+    text: "Scegli i lotti e dicci dove spedirli. Con lo stesso modulo puoi chiedere un preventivo o farci altre domande.",
     demo: "Questo modulo è una demo. Nulla di ciò che scrivi viene inviato o salvato.",
     noScript: "Questo modulo richiede JavaScript.",
-    topic: "Di cosa hai bisogno?",
+    topic: "Cosa ti serve?",
     topics: { sample: "Un campione", quote: "Un preventivo", question: "Altro" },
     lots: "Quali lotti?",
     details: "I tuoi dati",
@@ -340,8 +340,8 @@ export const it: Dictionary = {
     },
   },
   closing: {
-    title: "Assaggialo prima di comprarlo.",
-    text: "Dicci quali lotti ti interessano e dove spedire il campione.",
+    title: "Prima l'assaggio, poi l'ordine.",
+    text: "Dicci quali lotti vuoi assaggiare e dove spedire il campione.",
     videoAlt: "Caffè versato da una caraffa di vetro in una tazza bianca",
     playVideo: "Riproduci il video",
     pauseVideo: "Metti in pausa il video",

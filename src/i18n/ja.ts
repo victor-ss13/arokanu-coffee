@@ -7,7 +7,7 @@ export const ja: Dictionary = {
   meta: {
     home: {
       title: "Arokanu Coffee：パプアニューギニア、カイナントゥのコーヒー生豆",
-      description: "カイナントゥで精製し、輸出用に仕上げたコーヒー生豆。架空の会社です。",
+      description: "カイナントゥで精製し、輸出の準備を整えたコーヒー生豆。架空の会社です。",
     },
     coffees: {
       title: "コーヒー：Arokanu Coffee",
@@ -19,7 +19,7 @@ export const ja: Dictionary = {
     },
     quality: {
       title: "品質と輸出：Arokanu Coffee",
-      description: "パプアニューギニアのコーヒー生豆が格付けされ、輸出されるまで。",
+      description: "等級、スクリーン、書類。パプアニューギニアの生豆が輸出されるまで。",
     },
     request: {
       title: "サンプル請求：Arokanu Coffee",
@@ -46,9 +46,9 @@ export const ja: Dictionary = {
   illustrativeVideo: "映像はイメージです",
   illustrativeModel: "3Dモデルはイメージです",
   home: {
-    title: "高地から、あなたの\u200b焙煎所へ。",
-    text: "カイナントゥで精製し、輸出用に仕上げたコーヒー生豆です。",
-    viewLots: "現在のロットを見る",
+    title: "高地の\u200b生豆を、\u200b焙煎の\u200b現場へ。",
+    text: "カイナントゥで精製し、輸出の準備を整えたコーヒー生豆です。",
+    viewLots: "ロットを見る",
     photoAlt: "緑の斜面に並ぶコーヒーの木",
     meter: {
       farms: { place: "カイナントゥ周辺のコーヒー農園", altitude: "1,300–1,850\u00a0m" },
@@ -67,15 +67,16 @@ export const ja: Dictionary = {
     },
     scale: "目盛り",
     processes: { natural: "ナチュラル", washed: "ウォッシュト" },
-    pricesTitle: "注文量別の\u200b価格",
-    orderSize: "注文量",
+    pricesTitle: "数量別の\u200b価格",
+    orderSize: "ご注文数量",
     bag: "袋",
     bags: "袋",
-    bagNote: "1袋はコーヒー生豆60\u00a0kg（約132\u00a0lb）入りです。",
+    bagNote:
+      "1袋は生豆60\u00a0kg（約132\u00a0lb）入りです。1\u00a0lb（ポンド）は0.454\u00a0kgです。",
   },
   coffees: {
-    title: "生豆を、\u200bロット別に。",
-    text: "注文量が多いほど、1ポンドあたりの価格は下がります。ロットを開くと詳しい仕様書が表示され、印刷やPDF保存ができます。",
+    title: "ロットで\u200b選ぶ、\u200b生豆。",
+    text: "ご注文の袋数が増えるほど、1\u00a0lbあたりの価格は下がります。各ロットの仕様書は、印刷もPDF保存もできます。",
     stack: "コーヒー袋を積み上げた3Dモデル。左右の矢印キーで回転します。",
     bagCount: "袋の数",
   },
@@ -86,25 +87,25 @@ export const ja: Dictionary = {
     print: "印刷またはPDF保存",
     processes: {
       natural: {
-        text: "果肉を付けたまま、チェリーを丸ごと乾燥させます。",
+        text: "果肉を付けたまま、チェリーを丸ごと乾かします。",
         photoAlt: "乾燥中のコーヒーチェリー。黒ずんだものと、まだ赤いものがある",
       },
       washed: {
-        text: "果肉を取り除き、豆を水洗いしてから乾燥させます。",
+        text: "先に果肉を取り除き、豆を水で洗ってから乾かします。",
         photoAlt: "木枠の中で乾燥中のコーヒー豆",
       },
     },
   },
   processing: {
-    title: "チェリーから\u200b生豆へ。",
+    title: "チェリーが\u200b生豆に\u200bなるまで。",
     process: "ウォッシュト（水洗式）",
     steps: ["収穫", "果肉除去", "発酵", "水洗", "乾燥", "選別"],
     photoAlt: "上から見たコーヒー生豆",
     turnBean: "コーヒー生豆を回転させる",
   },
   origin: {
-    title: "カイナントゥを\u200b囲む\u200b高地。",
-    text: "輸入業者2社によると、この地域のコーヒー農園は標高1,300～1,850\u00a0mにあります。",
+    title: "カイナントゥの\u200b高地。",
+    text: "輸入業者2社によると、この一帯のコーヒー農園は標高1,300～1,850\u00a0mにあります。",
     photoAlt: "枝に連なる緑と赤のコーヒーチェリー",
     source: "出典：",
     sources: "出典：",
@@ -115,7 +116,7 @@ export const ja: Dictionary = {
       },
       growers: {
         value: "85%以上",
-        text: "国内のコーヒーのうち、小規模農家が栽培する割合。",
+        text: "国内のコーヒーのうち、小規模農家が育てている割合です。",
       },
       harvest: {
         value: "5月～9月",
@@ -123,8 +124,8 @@ export const ja: Dictionary = {
       },
     },
     relief: {
-      title: "標高で見る\u200bコーヒーの\u200b土地。",
-      text: "明るい帯は、上記の農園と同じ標高にある土地すべてを示します。コーヒーの栽培地を示すものではなく、Arokanuの農園もありません。",
+      title: "農園と\u200b同じ\u200b高さの\u200b土地。",
+      text: "明るい帯は、上記の農園と同じ標高の土地です。実際の栽培地を示すものではなく、Arokanuの農園もありません。",
       above: "1,850\u00a0mより上",
       inside: "1,300–1,850\u00a0m",
       below: "1,300\u00a0mより下",
@@ -136,8 +137,8 @@ export const ja: Dictionary = {
       turnRight: "右に回す",
     },
     processes: {
-      title: "チェリーから\u200b生豆への\u200b二つの道。",
-      note: "一般的な時間です。Arokanuでの実測ではありません。",
+      title: "水洗式と\u200b乾燥式、\u200b二つの\u200b精製。",
+      note: "一般的な目安です。Arokanuでの実測値ではありません。",
       washed: {
         name: "ウォッシュト（水洗式）",
         steps: [
@@ -163,12 +164,12 @@ export const ja: Dictionary = {
     },
   },
   quality: {
-    title: "格付けから\u200b港まで。",
-    text: "パプアニューギニアの生豆が輸出されるまでを、公表された規則に沿って紹介します。Arokanuは架空の会社で、何も輸出していません。",
+    title: "格付けから\u200b船積みまで。",
+    text: "パプアニューギニアの生豆が国を出るまでを、公表された規則に沿ってたどります。Arokanuは架空の会社で、何も輸出していません。",
     photoAlt: "Papua New Guineaの文字、アラビカの生豆、番号166が見える麻袋",
     grades: {
-      title: "文字は\u200b欠点の数を\u200b表します。",
-      text: "黒豆、発酵豆、木片、石は欠点として数えます。1キログラムあたりの数が少ないほど、等級は高くなります。",
+      title: "文字で\u200bわかる、\u200b欠点の\u200b数。",
+      text: "黒豆、サワー豆、木片、石が欠点です。1キログラムに含まれる数が少ないほど、等級は上がります。",
       list: [
         {
           grade: "A",
@@ -194,19 +195,19 @@ export const ja: Dictionary = {
       ],
       tray: {
         alt: "上から見た、コーヒー生豆のトレー",
-        start: "欠点を取り除いてください。",
+        start: "ハンドピックで欠点を取り除いてください。",
         perKilo: "欠点/kg",
         remove: "取り除く：",
         once: "欠点1つと数えます。",
         twice: "欠点2つと数えます。",
-        good: "良い豆です。そのまま残します。",
+        good: "良い豆です。そのままで大丈夫です。",
         almost: "等級Aの基準に届きました。",
-        clean: "取り除くものはもうありません。",
+        clean: "ハンドピック完了です。",
         reset: "欠点を元に戻す",
         note: "これはイメージです。トレーは100グラムに相当するため、欠点1つは1キログラムあたり10と数えます。良い豆は一部だけを表示しています。実際の等級は、色、香り、カップの味にも左右されます。",
         defects: {
           black: "黒豆",
-          sour: "発酵豆",
+          sour: "サワー豆",
           largeStone: "大きな石",
           mediumStone: "中くらいの石",
           largeStick: "大きな木片",
@@ -215,14 +216,14 @@ export const ja: Dictionary = {
       },
     },
     screens: {
-      title: "数字は\u200b豆の\u200b大きさです。",
-      text: "豆は丸い穴の開いたふるい（スクリーン）で選別します。A-18は、スクリーン18を超える大きさの等級Aです。数字のない等級には、さまざまな大きさが混ざります。",
+      title: "数字で\u200bわかる、\u200b豆の\u200b大きさ。",
+      text: "豆は丸い穴のスクリーン（ふるい）で大きさを分けます。A-18は、スクリーン18を超える等級Aの豆です。数字がなければ、大きさは混ざっています。",
       screen: "スクリーン",
       note: "穴は実物より大きく、すべて同じ縮尺で描いています。",
     },
     mark: {
-      title: "三つの番号が\u200b一つのロットを\u200b示します。",
-      text: "輸出用の袋にはすべて、上の写真のように番号が枠の中に記されています。",
+      title: "番号は\u200b三つ、\u200bロットは\u200b一つ。",
+      text: "輸出用の袋には必ず、上の写真のような枠の中に番号が入ります。",
       parts: [
         {
           digits: "166",
@@ -251,7 +252,7 @@ export const ja: Dictionary = {
       },
     },
     documents: {
-      title: "一緒に\u200b送られる\u200b書類。",
+      title: "生豆と\u200b旅する\u200b書類。",
       list: {
         inspection: {
           name: "品質検査",
@@ -277,18 +278,18 @@ export const ja: Dictionary = {
       note: "学習用プロジェクトのための要約です。規則は変わるため、各当局でご確認ください。",
     },
     port: {
-      title: "そして\u200bラエから\u200b船へ。",
+      title: "ラエ港\u200bから、\u200b海へ。",
       value: "約90%",
       text: "がラエから。国全体のコーヒー輸出に占める割合です。ラエは国内最大の港で、Highlands Highwayがコーヒー産地と結んでいます。",
     },
   },
   request: {
     title: "まずは\u200bサンプルから。",
-    text: "ロットを選び、送り先をお知らせください。見積やその他のご質問も同じフォームで受け付けます。",
+    text: "ロットを選び、お届け先をお知らせください。お見積もりやその他のご質問も、このフォームで承ります。",
     demo: "このフォームはデモです。入力内容は送信も保存もされません。",
     noScript: "このフォームにはJavaScriptが必要です。",
     topic: "ご用件をお選びください",
-    topics: { sample: "サンプル", quote: "見積", question: "その他" },
+    topics: { sample: "サンプル", quote: "お見積もり", question: "その他" },
     lots: "ご希望のロット",
     details: "お客様の情報",
     fields: {
@@ -315,8 +316,8 @@ export const ja: Dictionary = {
     },
   },
   closing: {
-    title: "買う前に、\u200bまず\u200b味わう。",
-    text: "気になるロットとサンプルの送り先をお知らせください。",
+    title: "買う前に、\u200bまず\u200bカッピング。",
+    text: "気になるロットと、サンプルのお届け先をお知らせください。",
     videoAlt: "ガラスのジャグから白いカップに注がれるコーヒー",
     playVideo: "動画を再生",
     pauseVideo: "動画を一時停止",

@@ -7,7 +7,7 @@ export const de: Dictionary = {
     home: {
       title: "Arokanu Coffee: Rohkaffee aus Kainantu, Papua-Neuguinea",
       description:
-        "Rohkaffee, in Kainantu aufbereitet und für den Export vorbereitet. Ein fiktives Unternehmen.",
+        "Rohkaffee aus Kainantu, vor Ort aufbereitet und für den Export vorbereitet. Ein fiktives Unternehmen.",
     },
     coffees: {
       title: "Kaffees: Arokanu Coffee",
@@ -15,12 +15,12 @@ export const de: Dictionary = {
     },
     origin: {
       title: "Herkunft: Arokanu Coffee",
-      description: "Wo bei Kainantu in Papua-Neuguinea Kaffee wächst und wie er aufbereitet wird.",
+      description:
+        "Auf welcher Höhe bei Kainantu in Papua-Neuguinea Kaffee wächst und wie er aufbereitet wird.",
     },
     quality: {
       title: "Qualität & Export: Arokanu Coffee",
-      description:
-        "Wie Rohkaffee in Papua-Neuguinea klassifiziert und für den Export vorbereitet wird.",
+      description: "Klassen, Siebgrößen und Papiere: wie Rohkaffee Papua-Neuguinea verlässt.",
     },
     request: {
       title: "Muster anfordern: Arokanu Coffee",
@@ -47,9 +47,9 @@ export const de: Dictionary = {
   illustrativeVideo: "Symbolvideo",
   illustrativeModel: "Illustratives 3D-Modell",
   home: {
-    title: "Vom Hochland in Ihre Rösterei.",
-    text: "Rohkaffee, in Kainantu aufbereitet und für den Export vorbereitet.",
-    viewLots: "Aktuelle Partien ansehen",
+    title: "Aus dem Hochland in Ihre Rösterei.",
+    text: "Rohkaffee aus Kainantu, vor Ort aufbereitet und für den Export vorbereitet.",
+    viewLots: "Zu den aktuellen Partien",
     photoAlt: "Reihen von Kaffeepflanzen an einem grünen Hang",
     meter: {
       farms: { place: "Kaffeefarmen bei Kainantu", altitude: "1.300–1.850\u00a0m" },
@@ -68,15 +68,16 @@ export const de: Dictionary = {
     },
     scale: "Skala",
     processes: { natural: "Natural", washed: "Gewaschen" },
-    pricesTitle: "Preis nach Bestellmenge",
+    pricesTitle: "Preise nach Menge",
     orderSize: "Bestellmenge",
     bag: "Sack",
     bags: "Säcke",
-    bagNote: "Jeder Sack enthält 60\u00a0kg Rohkaffee, etwa 132\u00a0lb.",
+    bagNote:
+      "Ein Sack enthält 60\u00a0kg Rohkaffee, rund 132\u00a0lb. 1\u00a0lb (US-Pfund) entspricht 0,454\u00a0kg.",
   },
   coffees: {
     title: "Rohkaffee nach Partien.",
-    text: "Je größer die Bestellung, desto niedriger der Preis pro Pfund (lb). Öffnen Sie eine Partie, um das vollständige Datenblatt zu sehen, zu drucken oder als PDF zu speichern.",
+    text: "Je mehr Säcke Sie bestellen, desto niedriger der Preis pro lb. Zu jeder Partie gibt es ein Datenblatt, zum Drucken oder als PDF.",
     stack: "3D-Stapel aus Kaffeesäcken. Mit den Pfeiltasten links und rechts drehen Sie ihn.",
     bagCount: "Anzahl der Säcke",
   },
@@ -87,25 +88,25 @@ export const de: Dictionary = {
     print: "Drucken oder als PDF speichern",
     processes: {
       natural: {
-        text: "Als ganze Kirsche getrocknet, das Fruchtfleisch bleibt um die Bohnen.",
+        text: "In der ganzen Kirsche getrocknet, das Fruchtfleisch bleibt bis zum Schluss an der Bohne.",
         photoAlt: "Kaffeekirschen beim Trocknen, einige dunkel, einige noch rot",
       },
       washed: {
-        text: "Das Fruchtfleisch wird entfernt, die Bohnen werden vor dem Trocknen gewaschen.",
+        text: "Erst wird das Fruchtfleisch entfernt, dann wird die Bohne gewaschen und getrocknet.",
         photoAlt: "Kaffeebohnen beim Trocknen in Holzkästen",
       },
     },
   },
   processing: {
-    title: "Von der Kirsche zur Rohbohne.",
+    title: "Von der Kirsche zum Rohkaffee.",
     process: "Gewaschene Aufbereitung",
     steps: ["Ernten", "Entpulpen", "Fermentieren", "Waschen", "Trocknen", "Sortieren"],
     photoAlt: "Rohe Kaffeebohnen von oben gesehen",
     turnBean: "Rohkaffeebohne drehen",
   },
   origin: {
-    title: "Das Hochland um Kainantu.",
-    text: "Die Kaffeefarmen liegen hier auf 1.300 bis 1.850\u00a0m, so die Angaben zweier Importeure.",
+    title: "Das Hochland rund um Kainantu.",
+    text: "Die Kaffeefarmen liegen hier auf 1.300 bis 1.850\u00a0m. Die Angaben stammen von zwei Importeuren.",
     photoAlt: "Grüne und rote Kaffeekirschen an einem Zweig",
     source: "Quelle:",
     sources: "Quellen:",
@@ -116,16 +117,16 @@ export const de: Dictionary = {
       },
       growers: {
         value: "Mindestens 85\u00a0%",
-        text: "Anteil des Kaffees im Land, den Kleinbauern anbauen.",
+        text: "So viel vom Kaffee des Landes bauen Kleinbauern an.",
       },
       harvest: {
         value: "Mai bis September",
-        text: "Haupternte in Papua-Neuguinea. Eine kleinere folgt im Januar und Februar.",
+        text: "Haupternte in Papua-Neuguinea. Im Januar und Februar folgt eine kleinere Ernte.",
       },
     },
     relief: {
-      title: "Kaffeeland nach Höhe.",
-      text: "Das helle Band zeigt alles Land auf der Höhe dieser Farmen. Es zeigt nicht, wo Kaffee angebaut wird, und Arokanu hat dort keine Farm.",
+      title: "Kaffeehöhen auf einen Blick.",
+      text: "Hell markiert ist alles Land auf der Höhe dieser Farmen. Wo tatsächlich Kaffee steht, zeigt das Modell nicht. Arokanu hat dort keine Farm.",
       above: "Über 1.850\u00a0m",
       inside: "1.300–1.850\u00a0m",
       below: "Unter 1.300\u00a0m",
@@ -138,8 +139,8 @@ export const de: Dictionary = {
       turnRight: "Nach rechts drehen",
     },
     processes: {
-      title: "Zwei Wege von der Kirsche zur Rohbohne.",
-      note: "Übliche Zeiten, nicht bei Arokanu gemessen.",
+      title: "Zwei Wege zum Rohkaffee.",
+      note: "Übliche Richtwerte, nicht bei Arokanu gemessen.",
       washed: {
         name: "Gewaschene Aufbereitung",
         steps: [
@@ -174,12 +175,12 @@ export const de: Dictionary = {
     },
   },
   quality: {
-    title: "Von der Klasse bis zum Hafen.",
-    text: "Wie Rohkaffee Papua-Neuguinea verlässt, nach den veröffentlichten Regeln des Landes. Arokanu ist fiktiv und exportiert nichts.",
+    title: "Geprüft, verpackt, verschifft.",
+    text: "So verlässt Rohkaffee Papua-Neuguinea, nach den veröffentlichten Regeln des Landes. Arokanu ist fiktiv und exportiert nichts.",
     photoAlt: "Jutesack mit dem Aufdruck Papua New Guinea, rohen Arabica-Bohnen und der Nummer 166",
     grades: {
-      title: "Der Buchstabe zählt die Defekte.",
-      text: "Schwarze Bohnen, saure Bohnen, Holzstücke und Steine sind Defekte. Je weniger davon in einem Kilogramm, desto höher die Klasse.",
+      title: "Der Buchstabe steht für die Defekte.",
+      text: "Schwarze und saure Bohnen, Holz und Steine gelten als Defekte. Je weniger in einem Kilogramm stecken, desto höher die Klasse.",
       list: [
         {
           grade: "A",
@@ -205,14 +206,14 @@ export const de: Dictionary = {
       ],
       tray: {
         alt: "Tablett mit rohen Kaffeebohnen, von oben gesehen",
-        start: "Nehmen Sie die Defekte heraus.",
+        start: "Sortieren Sie die Defekte aus.",
         perKilo: "Defekte pro kg",
-        remove: "Herausnehmen:",
+        remove: "Aussortieren:",
         once: "zählt einfach.",
         twice: "zählt doppelt.",
-        good: "Eine gute Bohne. Sie bleibt.",
+        good: "Eine gute Bohne. Sie bleibt drin.",
         almost: "Das reicht für Klasse A.",
-        clean: "Es gibt nichts mehr herauszunehmen.",
+        clean: "Alles aussortiert.",
         reset: "Defekte zurücklegen",
         note: "Eine Illustration. Das Tablett steht für 100 Gramm, ein Defekt zählt also wie zehn in einem Kilogramm, und nur ein Teil der guten Bohnen ist zu sehen. Eine echte Einstufung hängt auch von Farbe, Geruch und Geschmack in der Tasse ab.",
         defects: {
@@ -226,14 +227,14 @@ export const de: Dictionary = {
       },
     },
     screens: {
-      title: "Die Zahl ist die Größe.",
-      text: "Die Bohnen laufen durch Siebe mit runden Löchern. A-18 steht für Klasse A mit Bohnen über Sieb 18. Eine Klasse ohne Zahl mischt die Größen.",
+      title: "Die Zahl steht für die Siebgröße.",
+      text: "Die Bohnen laufen über Siebe mit runden Löchern. A-18 heißt: Klasse A, Bohnen über Sieb 18. Fehlt die Zahl, sind die Größen gemischt.",
       screen: "Sieb",
       note: "Die Löcher sind größer als in Wirklichkeit gezeichnet, alle im selben Maßstab.",
     },
     mark: {
-      title: "Drei Nummern führen zu einer Partie zurück.",
-      text: "Jeder Exportsack trägt sie in einem Kasten, wie auf dem Foto oben.",
+      title: "Drei Nummern, eine Partie.",
+      text: "Sie stehen auf jedem Exportsack in einem Kasten, wie auf dem Foto oben.",
       parts: [
         {
           digits: "166",
@@ -268,7 +269,7 @@ export const de: Dictionary = {
       },
     },
     documents: {
-      title: "Die Papiere, die mitreisen.",
+      title: "Diese Papiere reisen mit.",
       list: {
         inspection: {
           name: "Qualitätsprüfung",
@@ -294,18 +295,18 @@ export const de: Dictionary = {
       note: "Eine Zusammenfassung für ein Studienprojekt. Regeln ändern sich: Prüfen Sie sie bei der jeweiligen Behörde.",
     },
     port: {
-      title: "Dann das Schiff, in Lae.",
+      title: "Ab Lae geht es aufs Schiff.",
       value: "Rund 90\u00a0%",
       text: "der Kaffeeexporte des Landes gehen über Lae, den größten Hafen. Der Highlands Highway verbindet ihn mit den Kaffeeregionen.",
     },
   },
   request: {
-    title: "Beginnen Sie mit einem Muster.",
-    text: "Wählen Sie die Partien und nennen Sie das Ziel. Für Angebote und andere Fragen dient dasselbe Formular.",
+    title: "Fordern Sie Ihr Muster an.",
+    text: "Wählen Sie die Partien und geben Sie das Ziel an. Auch Angebote und andere Fragen laufen über dieses Formular.",
     demo: "Dieses Formular ist eine Demo. Ihre Eingaben werden weder gesendet noch gespeichert.",
     noScript: "Dieses Formular benötigt JavaScript.",
-    topic: "Was benötigen Sie?",
-    topics: { sample: "Ein Muster", quote: "Ein Angebot", question: "Etwas anderes" },
+    topic: "Worum geht es?",
+    topics: { sample: "Muster", quote: "Angebot", question: "Andere Frage" },
     lots: "Welche Partien?",
     details: "Ihre Angaben",
     fields: {
@@ -315,7 +316,7 @@ export const de: Dictionary = {
       address: "Lieferadresse mit Land",
       port: "Zielhafen oder Zielland",
       question: "Ihre Frage",
-      message: "Noch etwas? (optional)",
+      message: "Möchten Sie etwas ergänzen? (optional)",
     },
     errors: {
       lots: "Wählen Sie mindestens eine Partie.",
@@ -332,8 +333,8 @@ export const de: Dictionary = {
     },
   },
   closing: {
-    title: "Erst probieren, dann kaufen.",
-    text: "Sagen Sie uns, welche Partien Sie interessieren und wohin das Muster gehen soll.",
+    title: "Erst verkosten, dann kaufen.",
+    text: "Nennen Sie uns die Partien und die Lieferadresse für Ihr Muster.",
     videoAlt: "Kaffee wird aus einer Glaskanne in eine weiße Tasse gegossen",
     playVideo: "Video abspielen",
     pauseVideo: "Video anhalten",
