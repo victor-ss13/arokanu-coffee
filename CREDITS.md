@@ -77,7 +77,7 @@ pyftsubset NotoSerifJP-400.ttf --text-file=src/i18n/ja.ts --flavor=woff2 --layou
 
 ## Translations
 
-German, Italian, French, Brazilian Portuguese and Japanese were written with Claude on 2026-12-25, from the English text and its sources. **No native speaker has reviewed German, Italian, French or Japanese.** The names of the companies, of the lots and of the public bodies are not translated, and the credit of the elevation data stays in English, as its license asks.
+German, Italian, French, Brazilian Portuguese and Japanese were written with Claude on 2026-12-25. Each one has its own copy, for the roasters and importers who read it, and not a word for word translation; the facts, the numbers and the sources are those of the English text. **No native speaker has reviewed German, Italian, French or Japanese.** The names of the companies, of the lots and of the public bodies are not translated, and the credit of the elevation data stays in English, as its license asks.
 
 ## Icons
 

@@ -8,7 +8,7 @@ Arokanu Coffee, website of a fictional green coffee exporter (Kainantu, Papua Ne
 
 - Main goal: request a sample or a quote.
 - Audience: international buyers of green coffee, not café customers.
-- Languages: English at `/`, then German, Italian, French, Brazilian Portuguese and Japanese at `/de`, `/it`, `/fr`, `/pt` and `/ja`. English is the base: a changed text changes in the six dictionaries.
+- Languages: English at `/`, then German, Italian, French, Brazilian Portuguese and Japanese at `/de`, `/it`, `/fr`, `/pt` and `/ja`. Each language has its own copy, written for its coffee trade: "caffè crudo" and "café cru", never "caffè verde" or "café verde". The facts, numbers, sources and demo notices are the same in all six: when one changes, change the six.
 - A component with `"use client"` never imports `src/i18n/locales.ts` or a dictionary: it receives its texts as props.
 - The site stays in preview (`noindex`), because the company does not exist.
 
