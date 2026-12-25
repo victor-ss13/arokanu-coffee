@@ -17,7 +17,9 @@ export default function GlobalNotFound() {
           <h1>{dict.notFound.title}</h1>
           <p>{dict.notFound.text}</p>
           {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- <Link> here would also send JavaScript to the home page */}
-          <a href="/">{dict.notFound.home}</a>
+          <a className="page-link" href="/">
+            {dict.notFound.home}
+          </a>
         </div>
       </PageShell>
     </RootDocument>

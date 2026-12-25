@@ -7,22 +7,24 @@ import styles from "./GreenBean.module.scss";
 const TURN = 2 * Math.PI; // one full turn, in radians
 const TURN_SECONDS = 4.5; // under 5 s, movement needs no pause button (WCAG 2.2.2)
 const PER_PIXEL = 0.009; // radians per pixel of drag
+const MAX_LOSSES = 3; // after that the image stays
 
 // Starts as an image. The 3D code loads when the visitor gets near, and replaces it.
 // Without WebGL the image stays
 export function GreenBean({ label, caption }: { label: string; caption: string }) {
   const button = useRef<HTMLButtonElement>(null);
   const [ready, setReady] = useState(false);
+  const [losses, setLosses] = useState(0); // times the browser took the 3D away
 
   useEffect(() => {
     const stage = button.current;
-    if (!stage) return;
+    if (!stage || losses > MAX_LOSSES) return;
 
     const reduced = matchMedia("(prefers-reduced-motion: reduce)");
     let bean: Bean | undefined;
     let closed = false; // the component left the page
     let visible = false;
-    let turned = false; // the first turn, which happens alone, is done
+    let turned = losses > 0; // the first turn, which happens alone, is done
     let left = 0; // radians still to turn
     let frame = 0;
     let before = 0;
@@ -71,6 +73,8 @@ export function GreenBean({ label, caption }: { label: string; caption: string }
           return; // no WebGL or no network: the image stays
         }
         stage.append(bean.canvas);
+        // A phone may drop the 3D of a page in the background. The image comes back, and the 3D starts again
+        bean.canvas.addEventListener("webglcontextlost", () => setLosses((n) => n + 1));
         bean.draw(bean.canvas.clientWidth);
         setReady(true);
         firstTurn();
@@ -147,7 +151,7 @@ export function GreenBean({ label, caption }: { label: string; caption: string }
       bean?.dispose();
       setReady(false);
     };
-  }, []);
+  }, [losses]);
 
   return (
     <figure className={styles.bean}>

@@ -7,6 +7,7 @@ import styles from "./Relief.module.scss";
 const PER_PIXEL = 0.006; // radians per pixel of drag
 const BUTTON_TURN = 0.35; // radians
 const SCROLL_TURN = 0.5; // radians to each side, while the page scrolls
+const MAX_LOSSES = 3; // after that the image stays
 // To turn the land to the right, the camera goes to the left: hence the minus sign
 const KEYS: Record<string, [sideways: number, upward: number]> = {
   ArrowLeft: [0.17, 0],
@@ -29,12 +30,13 @@ export function Relief({ town, label, turnLeft, turnRight }: ReliefProps) {
   const pinRef = useRef<HTMLDivElement>(null);
   const turnRef = useRef<(sideways: number, upward?: number) => void>(null);
   const [ready, setReady] = useState(false);
+  const [losses, setLosses] = useState(0); // times the browser took the 3D away
 
   // Like ngAfterViewInit in Angular
   useEffect(() => {
     const stage = stageRef.current;
     const pin = pinRef.current;
-    if (!stage || !pin) return;
+    if (!stage || !pin || losses > MAX_LOSSES) return;
 
     const reduced = matchMedia("(prefers-reduced-motion: reduce)");
     const controller = new AbortController(); // removes every listener at once
@@ -83,6 +85,10 @@ export function Relief({ town, label, turnLeft, turnRight }: ReliefProps) {
           return; // no WebGL or no network: the image stays
         }
         stage.append(relief.canvas);
+        // A phone may drop the 3D of a page in the background. The image comes back, and the 3D starts again
+        relief.canvas.addEventListener("webglcontextlost", () => setLosses((n) => n + 1), {
+          signal,
+        });
         draw();
         setReady(true);
       },
@@ -138,7 +144,7 @@ export function Relief({ town, label, turnLeft, turnRight }: ReliefProps) {
       relief?.dispose();
       setReady(false);
     };
-  }, []);
+  }, [losses]);
 
   return (
     <div className="screen-only">

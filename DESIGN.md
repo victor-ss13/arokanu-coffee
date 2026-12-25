@@ -199,7 +199,7 @@ These numbers belong to the generated photo of the mockup. Measure again with th
 
 ## Typography
 
-Newsreader for headings, lot names and altitudes: an editorial serif that stays calm at large sizes. Hanken Grotesk for everything a buyer reads or compares. Both are loaded with `next/font`, so they are served by the site itself. Check the license of each when it is installed and record it in `CREDITS.md`.
+Newsreader for headings, lot names and altitudes: an editorial serif that stays calm at large sizes. Hanken Grotesk for everything a buyer reads or compares. Both are loaded with `next/font`, so they are served by the site itself. The licenses are in `CREDITS.md`. The file of Newsreader holds only weights 400 to 500 and sizes from 20 px up: do not use it outside them.
 
 | Role    | Size, phone to 1440 px / line height | Used for                                 |
 | ------- | ------------------------------------ | ---------------------------------------- |
@@ -336,7 +336,7 @@ The meter shows height, the steps line shows order, the bean shows the product f
 
 **With the scroll:** each movement ends while its element is still on the screen, except the long lines of the Origin page, which follow the reading. On paper, and in a browser without scroll animations, everything is in its final state.
 
-**Library:** Three.js, only for the 3D models. It loads when the model is near the screen, never with the page. The bags are on the first screen, so they load right after it.
+**Library:** Three.js, only for the 3D models. It loads when the model is near the screen, never with the page. The bags are on the first screen, so they load right after it. If the browser drops a model, as phones do with pages in the background, its image comes back and the model starts again, up to three times.
 
 ## Named rules
 

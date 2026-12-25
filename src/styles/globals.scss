@@ -127,6 +127,12 @@ img {
   }
 }
 
+// A link alone on its line, outside a sentence: a target of 48 px
+.page-link {
+  @include tap-target;
+  justify-content: flex-start;
+}
+
 // The message below a form field
 .field-error {
   margin-block: var(--space-8) 0;
@@ -160,5 +166,10 @@ img {
 
   .screen-only {
     display: none !important; // wins over the display of any component
+  }
+
+  // Browsers print no backgrounds: light text on a dark label would vanish
+  figcaption {
+    color: var(--color-text) !important;
   }
 }

@@ -50,6 +50,7 @@ No push, PR, merge or deploy without an explicit request.
 
 - The images in `design/` are AI-generated placeholders and never go to `public/`.
 - Final photos come from Unsplash, with the caption "Illustrative image".
+- Exception to "No metadata" (I3), decided by Victor on 2026-12-25: images made with Claude keep their Content Credentials (C2PA), and an sRGB profile if they have one. They hold no personal or location data. Photos still carry none.
 
 ## Next.js agent rules
 

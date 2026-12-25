@@ -9,6 +9,7 @@ import styles from "./BagStack.module.scss";
 
 const PER_PIXEL = 0.008; // radians per pixel of drag
 const PER_SCROLL = 0.0015; // radians per pixel of scroll
+const MAX_LOSSES = 3; // after that the image stays
 const KEYS: Record<string, number> = { ArrowLeft: -0.2, ArrowRight: 0.2 }; // radians
 
 type BagStackProps = { locale: Locale; bags: number; label: string; caption: string };
@@ -20,12 +21,13 @@ export function BagStack({ locale, bags, label, caption }: BagStackProps) {
   const markRef = useRef<HTMLDivElement>(null);
   const showRef = useRef<(bags: number) => void>(null); // exists once the 3D is ready
   const [height, setHeight] = useState<number>(); // meters. Without it, there is no 3D
+  const [losses, setLosses] = useState(0); // times the browser took the 3D away
 
-  // Like ngAfterViewInit in Angular: runs once, with the elements on the page
+  // Like ngAfterViewInit in Angular: runs with the elements on the page, and again if the 3D is lost
   useEffect(() => {
     const stage = stageRef.current;
     const mark = markRef.current;
-    if (!stage || !mark) return;
+    if (!stage || !mark || losses > MAX_LOSSES) return;
 
     const reduced = matchMedia("(prefers-reduced-motion: reduce)");
     const controller = new AbortController(); // removes every listener at once
@@ -83,6 +85,10 @@ export function BagStack({ locale, bags, label, caption }: BagStackProps) {
       const created = createStack([serif, sans]);
       stack = created;
       stage.append(created.canvas);
+      // A phone may drop the 3D of a page in the background. The image comes back, and the 3D starts again
+      created.canvas.addEventListener("webglcontextlost", () => setLosses((n) => n + 1), {
+        signal,
+      });
 
       let first = true;
       showRef.current = (count) => {
@@ -151,7 +157,7 @@ export function BagStack({ locale, bags, label, caption }: BagStackProps) {
       stack?.dispose();
       setHeight(undefined);
     };
-  }, []);
+  }, [losses]);
 
   // Runs again whenever `bags` changes, like ngOnChanges
   useEffect(() => showRef.current?.(bags), [bags]);
