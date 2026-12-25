@@ -3,6 +3,7 @@
 // Phones: heading, tray, table. From lg: the tray on the right of the other two
 .layout {
   display: grid;
+  grid-template-columns: minmax(0, 1fr); // a long German word breaks instead of widening the page
   gap: var(--space-32) var(--space-64);
 
   @include from(lg) {
@@ -143,7 +144,7 @@
 
   div {
     display: grid;
-    grid-template-columns: min(2.5em, 16vw) 1fr; // very large text on a phone leaves room for the words
+    grid-template-columns: min(2.5em, 16vw) minmax(0, 1fr); // very large text on a phone leaves room for the words
     column-gap: var(--space-16);
     padding-block: var(--space-16);
     border-top: var(--hairline) solid var(--color-line);
@@ -158,6 +159,8 @@
 
   dd {
     margin: 0;
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
 
   .limit {

@@ -97,6 +97,7 @@
   th {
     font-weight: 400;
     text-align: left;
+    overflow-wrap: anywhere; // "Bestellmenge", with large text on a phone
   }
 
   thead th {

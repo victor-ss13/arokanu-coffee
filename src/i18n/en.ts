@@ -42,6 +42,7 @@ export const en = {
     menu: "Menu",
     mainNav: "Main",
     footerNav: "Footer",
+    language: "Language",
   },
   demoNotice: "Demo project. Arokanu Coffee is a fictional company.",
   illustrativeImage: "Illustrative image",

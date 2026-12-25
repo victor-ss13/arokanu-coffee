@@ -5,16 +5,16 @@ import styles from "./CoffeesPage.module.scss";
 import { OrderPicker } from "@/components/order-picker/OrderPicker";
 
 export function CoffeesPage({ locale }: { locale: Locale }) {
-  const { title, text } = locales[locale].dict.coffees;
+  const { coffees, lots, illustrativeModel } = locales[locale].dict;
 
   return (
     <PageShell locale={locale} page="coffees">
       <div className={styles.page}>
         <div className={styles.opening} data-theme="dark">
           <div className="container">
-            <OrderPicker locale={locale}>
-              <h1>{title}</h1>
-              <p>{text}</p>
+            <OrderPicker locale={locale} texts={{ coffees, lots, illustrativeModel }}>
+              <h1>{coffees.title}</h1>
+              <p>{coffees.text}</p>
             </OrderPicker>
           </div>
         </div>

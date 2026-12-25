@@ -1,11 +1,14 @@
+import { LanguageSwitcher } from "@/components/language-switcher/LanguageSwitcher";
 import { NavMenu } from "@/components/nav-menu/NavMenu";
 import { menuPages, type PageKey } from "@/config/pages";
 import { site } from "@/config/site";
-import { locales, pathFor, type Locale } from "@/i18n/locales";
+import { locales, pathFor, type Locale, type PathIn } from "@/i18n/locales";
 import styles from "./SiteHeader.module.scss";
 import { BrandMark } from "@/components/brand-mark/BrandMark";
 
-export function SiteHeader({ locale, page }: { locale: Locale; page?: PageKey }) {
+type SiteHeaderProps = { locale: Locale; page?: PageKey; pathIn: PathIn };
+
+export function SiteHeader({ locale, page, pathIn }: SiteHeaderProps) {
   const { dict } = locales[locale];
   const linkTo = (key: PageKey) => ({
     href: pathFor(locale, key),
@@ -28,11 +31,14 @@ export function SiteHeader({ locale, page }: { locale: Locale; page?: PageKey })
             <BrandMark />
             {site.name}
           </a>
-          <NavMenu
-            links={menuPages.map(linkTo)}
-            action={linkTo("request")}
-            labels={{ nav: dict.a11y.mainNav, toggle: dict.a11y.menu }}
-          />
+          <div className={styles.tools}>
+            <LanguageSwitcher locale={locale} label={dict.a11y.language} pathIn={pathIn} />
+            <NavMenu
+              links={menuPages.map(linkTo)}
+              action={linkTo("request")}
+              labels={{ nav: dict.a11y.mainNav, toggle: dict.a11y.menu }}
+            />
+          </div>
         </div>
       </div>
     </header>

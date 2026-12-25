@@ -76,6 +76,13 @@ h3 {
   letter-spacing: -0.01em;
 }
 
+// Japanese: full letters need more air, and a line breaks only where the dictionary says (\u200b)
+:root:lang(ja) :is(h1, h2, h3) {
+  line-height: 1.25;
+  letter-spacing: 0;
+  word-break: keep-all;
+}
+
 // :where() weighs nothing, so any class of a component wins over it
 :where(a) {
   color: var(--color-link);

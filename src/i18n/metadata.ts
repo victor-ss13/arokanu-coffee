@@ -2,7 +2,15 @@ import type { Metadata } from "next";
 import type { PageKey } from "@/config/pages";
 import { site } from "@/config/site";
 import type { Lot } from "@/data/lots";
-import { allLocales, locales, lotPath, pathFor, rootLocale, type Locale } from "@/i18n/locales";
+import {
+  allLocales,
+  locales,
+  lotPath,
+  pathFor,
+  rootLocale,
+  type Locale,
+  type PathIn,
+} from "@/i18n/locales";
 
 // Built by scripts/make-share-image.mjs. No text in it, so every language shares it
 const shareImage = { url: "/images/share.jpg", width: 1200, height: 630 };
@@ -12,9 +20,6 @@ export const baseMetadata: Metadata = {
   metadataBase: new URL(site.url), // makes the URLs of each page absolute
   robots: site.preview ? { index: false, follow: false } : undefined,
 };
-
-// The address of one page in each language
-type PathIn = (locale: Locale) => string;
 
 // hreflang, only when there is more than one language
 function languageAlternates(pathIn: PathIn): Metadata["alternates"] {
@@ -55,6 +60,6 @@ export const pageMetadata = (locale: Locale, page: PageKey) =>
 // For the sheet of a lot. The browser suggests the title as the name of the PDF
 export const lotMetadata = (locale: Locale, lot: Lot) =>
   buildMetadata(locale, (each) => lotPath(each, lot.slug), {
-    title: `${lot.name}: ${site.name}`,
+    title: `${lot.name}${locales[locale].colon}${site.name}`,
     description: locales[locale].dict.lotSheet.metaDescription,
   });
