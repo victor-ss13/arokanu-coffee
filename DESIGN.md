@@ -321,7 +321,6 @@ An A made of a coffee leaf, a stem and a cherry, to the left of the name in the 
 | Processing lines             | Draw with the scroll (`animation-timeline`)  | Scroll   | linear                        |
 | Green bean                   | One full turn when it appears, then on demand | 4.5s     | linear                        |
 | Bags                         | Fall into place, one after another, on demand | Under 2.5s | Accelerates, as in a fall     |
-| Stack of bags | Turns with the scroll until the visitor turns it | Scroll | linear |
 | Relief                       | Turns with the scroll until the visitor turns it | Scroll | linear                   |
 | Defects of the tray          | Rise 24 px and fade out when taken out        | 300ms    | ease-out                      |
 | Closing video                | Repeats while on screen, with a pause button  | 6s       | None                          |
@@ -332,7 +331,7 @@ The meter shows height, the steps line shows order, the bean shows the product f
 
 **Never animated:** the demo notice, "Example data", captions, headings, prices and every photo but the hero (a panel moves as one piece, with what is in it). The mark of the chosen size changes at once.
 
-**Reduced motion:** every line, tick, hole, photo and block is complete and in place, pages change at once, the bean, the bags and the relief turn only by hand, the bags appear in place, the defects disappear at once, the phone menu opens and closes at once, and the video starts only with its button. Color changes remain.
+**Reduced motion:** every line, tick, hole, photo and block is complete and in place, pages change at once, the bean and the relief turn only by hand, the bags appear in place, the defects disappear at once, the phone menu opens and closes at once, and the video starts only with its button. Color changes remain.
 
 **With the scroll:** each movement ends while its element is still on the screen, except the long lines of the Origin page, which follow the reading. On paper, and in a browser without scroll animations, everything is in its final state.
 
