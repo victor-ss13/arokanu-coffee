@@ -54,7 +54,9 @@ npx tsc --noEmit
 
 ## Publish
 
-Not published yet. `wrangler.jsonc` is ready for Cloudflare Workers Static Assets, as in `docs/hosting.md` of the standards.
+The demo is at https://arokanu-coffee.vsampaio-dev.workers.dev, on Cloudflare Workers Static Assets, as in `docs/hosting.md` of the standards.
+
+Cloudflare builds from this repository: a merge into `main` publishes the site, and a push to another branch builds a preview.
 
 ## Set up another computer
 
