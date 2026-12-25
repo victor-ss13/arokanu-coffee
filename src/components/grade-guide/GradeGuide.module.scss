@@ -27,6 +27,7 @@
 
 // The holes stand on one line, so the eye compares their heights
 .screens {
+  view-timeline: --screens;
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
@@ -53,6 +54,14 @@
     print-color-adjust: exact;
   }
 
+  // The holes open one after another, from the largest to the smallest
+  @for $i from 1 through 6 {
+    li:nth-child(#{$i})::before {
+      $start: 10% + $i * 4%;
+      @include on-scroll(open, cover $start, cover $start + 14%, --screens);
+    }
+  }
+
   strong {
     font-weight: 600;
   }
@@ -62,4 +71,10 @@
   margin-top: var(--space-16);
   color: var(--color-muted);
   font-size: var(--text-label);
+}
+
+@keyframes open {
+  from {
+    scale: 0;
+  }
 }
