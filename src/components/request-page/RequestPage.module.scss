@@ -41,6 +41,7 @@
 
 .panel {
   @include from(lg) {
+    @include arrive;
     padding: var(--space-48);
     border-radius: var(--radius-md);
     background: var(--color-surface);

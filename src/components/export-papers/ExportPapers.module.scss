@@ -30,6 +30,7 @@
   list-style: none;
 
   li {
+    @include rise;
     padding-block: var(--space-16);
     border-top: var(--hairline) solid var(--color-line);
   }

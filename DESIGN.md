@@ -310,21 +310,31 @@ An A made of a coffee leaf, a stem and a cherry, to the left of the name in the 
 
 | What                         | Effect                                        | Duration | Curve                         |
 | ---------------------------- | --------------------------------------------- | -------- | ----------------------------- |
-| Hero meter line              | Draws once from the port up to the farms      | 500ms    | cubic-bezier(0.22, 1, 0.36, 1) |
-| Processing line              | Draws with the scroll (`animation-timeline`)  | Scroll   | linear                        |
+| Hero meter line              | Draws once from the port up to the farms, 500ms after the page opens | 1.2s | ease-out |
+| Hero photo | Starts 12% larger and comes to rest, once | 2s | cubic-bezier(0.22, 1, 0.36, 1) |
+| Panels over a dark opening | Rise 96 px into place, once, from 1024 px | 900ms | cubic-bezier(0.22, 1, 0.36, 1) |
+| Altitude mark of a lot | The tick climbs from the base to its altitude | Scroll | linear |
+| Facts, parts of the bag mark, papers | Rise into place as they enter the screen | Scroll | linear |
+| Holes of the screens | Open from the largest to the smallest | Scroll | linear |
+| Bag mark | Printed from left to right | Scroll | linear |
+| Page change | One page fades into the next | Browser default | Browser default |
+| Processing lines             | Draw with the scroll (`animation-timeline`)  | Scroll   | linear                        |
 | Green bean                   | One full turn when it appears, then on demand | 4.5s     | linear                        |
 | Bags                         | Fall into place, one after another, on demand | Under 2.5s | Accelerates, as in a fall     |
+| Stack of bags | Turns with the scroll until the visitor turns it | Scroll | linear |
 | Relief                       | Turns with the scroll until the visitor turns it | Scroll | linear                   |
 | Defects of the tray          | Rise 24 px and fade out when taken out        | 300ms    | ease-out                      |
 | Closing video                | Repeats while on screen, with a pause button  | 6s       | None                          |
 | Buttons and links            | Color change on hover                         | 200ms    | ease-out                      |
-| Phone menu                   | Opens with opacity and a short vertical move  | 200ms    | ease-out                      |
+| Phone menu                   | Opens and closes with opacity and an 8 px vertical move | 200ms    | ease-out                      |
 
-The meter shows height, the steps line shows order, the bean shows the product from every side, the bags show how much an order is, the relief shows the land from more than one side, a defect leaves the tray so that the grade can rise, and the video shows the cup it becomes; that is their reason to move. Sections do not fade in.
+The meter shows height, the steps line shows order, the bean shows the product from every side, the bags show how much an order is, the relief shows the land from more than one side, a defect leaves the tray so that the grade can rise, and the video shows the cup it becomes; that is their reason to move. Blocks that rise never fade, so their text can be read at any moment. The hero is the only photo with a zoom.
 
-**Never animated:** the demo notice, "Example data", captions, the hero photo, headings and prices. The mark of the chosen size changes at once.
+**Never animated:** the demo notice, "Example data", captions, headings, prices and every photo but the hero (a panel moves as one piece, with what is in it). The mark of the chosen size changes at once.
 
-**Reduced motion:** both lines are complete and still, the bean and the relief turn only by hand, the bags appear in place, the defects disappear at once, and the video starts only with its button. Color changes remain.
+**Reduced motion:** every line, tick, hole, photo and block is complete and in place, pages change at once, the bean, the bags and the relief turn only by hand, the bags appear in place, the defects disappear at once, the phone menu opens and closes at once, and the video starts only with its button. Color changes remain.
+
+**With the scroll:** each movement ends while its element is still on the screen, except the long lines of the Origin page, which follow the reading. On paper, and in a browser without scroll animations, everything is in its final state.
 
 **Library:** Three.js, only for the 3D models. It loads when the model is near the screen, never with the page. The bags are on the first screen, so they load right after it.
 

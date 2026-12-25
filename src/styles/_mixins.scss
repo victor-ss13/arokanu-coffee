@@ -23,6 +23,44 @@ $breakpoints: (
   }
 }
 
+// An animation moved by the scroll instead of the clock. $timeline: whose way across the
+// screen counts. On paper, and in a browser without this, the element is in its final state
+@mixin on-scroll($name, $from, $to, $timeline: view()) {
+  @include motion-ok {
+    @supports (animation-timeline: view()) {
+      @media screen {
+        animation: $name linear both;
+        animation-timeline: $timeline; // after animation, which resets it
+        animation-range: $from $to;
+      }
+    }
+  }
+}
+
+// Comes up into its place while it enters the screen. Never fades: text is always readable
+@mixin rise {
+  @include on-scroll(rise, entry 0%, cover 35%);
+
+  @keyframes rise {
+    from {
+      translate: 0 var(--rise, var(--space-48));
+    }
+  }
+}
+
+// A panel of paper comes up over the dark opening, once, when the page opens
+@mixin arrive {
+  @include motion-ok {
+    animation: arrive var(--duration-arrive) var(--ease-emphasis) backwards;
+  }
+
+  @keyframes arrive {
+    from {
+      translate: 0 var(--space-96);
+    }
+  }
+}
+
 @mixin tap-target {
   display: inline-flex;
   align-items: center;
