@@ -8,7 +8,6 @@ import type { Stack } from "./createStack";
 import styles from "./BagStack.module.scss";
 
 const PER_PIXEL = 0.008; // radians per pixel of drag
-const PER_SCROLL = 0.0015; // radians per pixel of scroll
 const MAX_LOSSES = 3; // after that the image stays
 const KEYS: Record<string, number> = { ArrowLeft: -0.2, ArrowRight: 0.2 }; // radians
 
@@ -36,8 +35,6 @@ export function BagStack({ locale, bags, label, caption }: BagStackProps) {
     let frame = 0;
     let before = 0;
     let dragX: number | null = null;
-    let taken = false; // the visitor turned it, so the scroll no longer does
-    let scrolled = scrollY;
 
     const draw = () => {
       const { clientWidth: width, clientHeight } = stage;
@@ -112,7 +109,6 @@ export function BagStack({ locale, bags, label, caption }: BagStackProps) {
       "pointermove",
       (event) => {
         if (dragX === null || !event.isPrimary) return;
-        taken = true;
         turn((event.clientX - dragX) * PER_PIXEL);
         dragX = event.clientX;
       },
@@ -126,19 +122,9 @@ export function BagStack({ locale, bags, label, caption }: BagStackProps) {
       (event) => {
         if (!(event.key in KEYS)) return;
         event.preventDefault();
-        taken = true;
         turn(KEYS[event.key]);
       },
       { signal },
-    );
-
-    addEventListener(
-      "scroll",
-      () => {
-        if (!taken && !reduced.matches) turn((scrollY - scrolled) * PER_SCROLL);
-        scrolled = scrollY;
-      },
-      { passive: true, signal },
     );
 
     const size = new ResizeObserver(ask);
