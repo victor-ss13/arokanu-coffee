@@ -87,6 +87,7 @@ spacing:
 rounded:
   sm: "2px"
   md: "4px"
+  lg: "8px"
 ---
 
 # Arokanu Coffee: DESIGN.md
@@ -249,6 +250,7 @@ Depth is paper over a photo. One shadow exists, on the lots panel, the price pan
 ## Shapes
 
 - Buttons, fields, panel and steps block: `md` (4 px).
+- `lg` (8 px): the card of a lot on phones, nothing else.
 - `sm` (2 px): skip link and small marks.
 - Photos are square and run to the edge of the screen. No pills, no circles, except the screen holes of the Quality & Export page, which are round in reality.
 
@@ -272,11 +274,12 @@ An A made of a coffee leaf, a stem and a cherry, to the left of the name in the 
 - **Demo notice:** first line of every page: "Demo project. Arokanu Coffee is a fictional company." It contains nothing else.
 - **Header:** over the photo on the home page, not sticky. Logo, Coffees, Origin, Quality & Export, and "Request a sample". On phones, the logo and a 48 px menu button. The language switcher has its place reserved beside the menu and renders only when a second language exists.
 - **Altitude meter (hero):** a vertical line with two ends, "Coffee farms near Kainantu, 1,300–1,850 m" and "Port of Lae, Sea level". The range joins two published sources about real farms in the region. The Origin page cites both, and the site never says that it is the altitude of an Arokanu farm.
-- **Lots panel:** columns Lot, Altitude, Grade, Process, Price and the action, with "Example data" beside the heading. Below `lg`, each lot is a block with its name and price first and every value labeled.
+- **Lots panel:** columns Lot, Altitude, Grade, Process, Price and the action, with "Example data" beside the heading. Below `lg`, each lot is a card with its name and price first and every value labeled.
+- **Card of a lot (phones and tablets):** in the lots panel and the price panel below `lg`, a `bg` card on the `surface` band, with the `lg` radius, 12 px between cards and no border or shadow. It reaches 12 px past the text on both sides, so the text stays in line with the heading. The name in the h3 size opens each card, so the background is never the only separation. In print, a line separates the lots instead.
 - **Altitude mark (lot):** a 64 px line, 52 px on phones, with a 3 px tick. **The scale runs from 1,300 m at the bottom to 1,850 m at the top**, not from sea level. Position from the bottom is `(altitude - 1300) / 550`: 82% for 1,750 m, 55% for 1,600 m and 18% for 1,400 m. The column name states the scale: "Altitude (scale 1,300–1,850 m)"; on phones it is written once above the lots. The mark is `aria-hidden`, because the altitude is always written beside it.
 - **Order sizes (Coffees):** three buttons, 1–9, 10–49 and 50+ bags, showing 1, 10 and 50 bags. The chosen one has a `surface` background, a `text` border and a 3 px line. A slider below them picks any number from 1 to 50. The page opens with 10 bags.
 - **Stack of bags (Coffees):** a 3D stack on wooden platforms, 25 bags on each, with the number of bags, their weight and a height mark beside it. Dragging sideways or the arrow keys turn it. An image takes its place until the 3D loads, and stays if there is no WebGL. Caption: "Illustrative 3D model". It is not printed.
-- **Price panel (Coffees):** one row per lot, one column per order size (1–9, 10–49 and 50+ bags), with "Example data" beside the heading. The first size has the price of the home page. Lot names link to the sheets. The chosen order size is in `text` and bold, with a 3 px `accent` line under its column name; the other prices are `muted`. Below `lg`, each size is a line with its price on the right.
+- **Price panel (Coffees):** one row per lot, one column per order size (1–9, 10–49 and 50+ bags), with "Example data" beside the heading. The first size has the price of the home page. Lot names link to the sheets. The chosen order size is in `text` and bold, with a 3 px `accent` line under its column name; the other prices are `muted`. Below `lg`, each lot is a card and each size is a line with its price on the right.
 - **Lot sheet:** altitude with its mark and scale, grade, region, process and the prices by order size, under "Example data". Actions: "Request a sample" as the button and "Print or save as PDF" as a text link. The photo shows the drying of the lot's own process.
 - **Print:** the sheet fits one page, A4 or Letter. Navigation, actions and photos stay on the screen; the demo notice, "Example data" and the demo statement are always printed. Dark sections print with the light values.
 - **Processing steps:** an ordered list with a line and ticks in `accent`: Picking, Pulping, Fermenting, Washing, Drying, Sorting. **The label "Washed process" stands directly above the list**, because this sequence is not true for the natural lot. The natural process is explained on the Origin page.

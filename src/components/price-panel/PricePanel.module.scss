@@ -97,6 +97,8 @@
     border-top: var(--hairline) solid var(--color-line);
   }
 
+  @include lot-card;
+
   h3 {
     margin: 0;
   }

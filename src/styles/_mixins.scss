@@ -61,6 +61,21 @@ $breakpoints: (
   }
 }
 
+// Where the lots are blocks, each one is a card. It reaches 12 px past the text on both
+// sides, so the text stays in line with the heading. On paper the dividing line stays
+@mixin lot-card {
+  @media screen and (width < 64rem) {
+    margin: var(--space-12) calc(-1 * var(--space-12)) 0;
+    padding-inline: var(--space-12);
+    border-radius: var(--radius-lg);
+    background: var(--color-bg);
+
+    & + & {
+      border-top: 0;
+    }
+  }
+}
+
 @mixin tap-target {
   display: inline-flex;
   align-items: center;
