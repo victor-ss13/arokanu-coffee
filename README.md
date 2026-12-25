@@ -4,7 +4,7 @@ Website for a fictional green coffee exporter in Kainantu, Papua New Guinea, in 
 
 Next.js (App Router), TypeScript and SCSS Modules, exported as static files. No backend.
 
-**Status:** the base of the project is ready. The pages are not built yet.
+**Status:** every page is built: home, coffees, a sheet for each lot, origin, quality & export and the request form, which sends nothing.
 
 ## Run
 
@@ -17,6 +17,15 @@ npm run dev
 
 The dev server runs at http://localhost:3000. `npm run build` writes the static site to `out/`.
 
+To try the site on a phone in the same network, build it and serve `out/`:
+
+```sh
+npm run build
+npx wrangler@4.173.1 dev --ip 0.0.0.0
+```
+
+Then open `http://<IP of the computer>:8787` on the phone.
+
 ## Where things live
 
 | What                              | Where                 |
@@ -25,7 +34,7 @@ The dev server runs at http://localhost:3000. `npm run build` writes the static 
 | Languages and their paths         | `src/i18n/locales.ts` |
 | List of pages                     | `src/config/pages.ts` |
 | Site address and preview mode     | `src/config/site.ts`  |
-| Lots and prices (not created yet) | `src/data/`           |
+| Lots, prices, photos and sources  | `src/data/`           |
 | Design rules                      | `DESIGN.md`           |
 | Credits and sources               | `CREDITS.md`          |
 | Briefs and pen.dev mockups        | `design/`             |

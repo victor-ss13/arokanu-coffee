@@ -58,7 +58,9 @@ The company, its lots and its prices are invented. The facts about the region ar
 
 ## Fonts
 
-Loaded with `next/font` in `src/styles/fonts.ts`, which downloads them at build time. The site serves the files itself.
+Loaded with `next/font` in `src/styles/fonts.ts`. The site serves the files itself. Hanken Grotesk is downloaded from Google Fonts at build time.
+
+`src/styles/fonts/newsreader-latin.woff2` is the Latin file of Google Fonts, collected 2026-12-25 and cut with the instancer of fonttools 4.69.1 to `opsz` 20 to 72 and `wght` 400 to 500. The drawing is the same and the file goes from 132 KB to 65 KB. The copyright and the license stay inside it.
 
 | Font | Copyright | License |
 | --- | --- | --- |
