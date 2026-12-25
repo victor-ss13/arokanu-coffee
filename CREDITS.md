@@ -62,10 +62,22 @@ Loaded with `next/font` in `src/styles/fonts.ts`. The site serves the files itse
 
 `src/styles/fonts/newsreader-latin.woff2` is the Latin file of Google Fonts, collected 2026-12-25 and cut with the instancer of fonttools 4.69.1 to `opsz` 20 to 72 and `wght` 400 to 500. The drawing is the same and the file goes from 132 KB to 65 KB. The copyright and the license stay inside it.
 
+`src/styles/fonts/noto-serif-jp-headings.woff2` is Noto Serif JP of Google Fonts, collected 2026-12-25 and cut with fonttools 4.69.1 to weight 400 and to the Japanese characters of `src/i18n/ja.ts`. Only the Japanese pages download it. A character that is not in it shows in the font of the visitor's system. To cut it again, with `NotoSerifJP[wght].ttf` from Google Fonts and Python (`pip install fonttools brotli`):
+
+```sh
+fonttools varLib.instancer "NotoSerifJP[wght].ttf" wght=400 -o NotoSerifJP-400.ttf
+pyftsubset NotoSerifJP-400.ttf --text-file=src/i18n/ja.ts --flavor=woff2 --layout-features=palt,kern,locl --name-IDs='*' --output-file=src/styles/fonts/noto-serif-jp-headings.woff2
+```
+
 | Font | Copyright | License |
 | --- | --- | --- |
 | [Newsreader](https://github.com/productiontype/Newsreader) | 2020 The Newsreader Project Authors | [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/newsreader/OFL.txt) |
+| [Noto Serif JP](https://github.com/notofonts/noto-cjk) | 2012 Google Inc. | [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/notoserifjp/OFL.txt) |
 | [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) | 2021 The Hanken Grotesk Project Authors | [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/hankengrotesk/OFL.txt) |
+
+## Translations
+
+German, Italian, French, Brazilian Portuguese and Japanese were written with Claude on 2026-12-25, from the English text and its sources. **No native speaker has reviewed German, Italian, French or Japanese.** The names of the companies, of the lots and of the public bodies are not translated, and the credit of the elevation data stays in English, as its license asks.
 
 ## Icons
 

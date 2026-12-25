@@ -213,6 +213,8 @@ Newsreader for headings, lot names and altitudes: an editorial serif that stays 
 | label   | 16 px / 1.3                          | Column names, captions, "Example data"   |
 | small   | 14 px / 1.35                         | The demo notice on phones, nothing else  |
 
+**Japanese:** Newsreader and Hanken Grotesk have no Japanese characters. Headings use Noto Serif JP 400, cut to the characters of the dictionary, with a line height of 1.25, no negative letter spacing and line breaks only where the dictionary marks them. Text uses the sans of the visitor's system.
+
 Wordmark: Newsreader 500, 24 px on phones and 30 px from `lg`. Links and navigation use weight 500; buttons and lot actions use 600. Text lines stay under 65 characters. Headings are in sentence case.
 
 ## Layout
@@ -270,7 +272,8 @@ An A made of a coffee leaf, a stem and a cherry, to the left of the name in the 
 - **Text link:** underlined, at least 48 px high as a target. `text` on dark, `accent` on paper.
 - **Focus:** 2 px `focus` outline with a 3 px offset on every control.
 - **Demo notice:** first line of every page: "Demo project. Arokanu Coffee is a fictional company." It contains nothing else.
-- **Header:** over the photo on the home page, not sticky. Logo, Coffees, Origin, Quality & Export, and "Request a sample". On phones, the logo and a 48 px menu button. The language switcher has its place reserved beside the menu and renders only when a second language exists.
+- **Header:** over the photo on the home page, not sticky. Logo, Coffees, Origin, Quality & Export, and "Request a sample". On phones, the logo and a 48 px menu button. The language switcher closes the row on desktop and stands beside the menu button on phones.
+- **Language switcher:** a 48 px box with a `line-strong` border and the code of the language, such as EN. It opens a list with the name of each language, written in that language, and each one leads to the same page. The current one is underlined and in 600. It works without JavaScript and is not printed.
 - **Altitude meter (hero):** a vertical line with two ends, "Coffee farms near Kainantu, 1,300–1,850 m" and "Port of Lae, Sea level". The range joins two published sources about real farms in the region. The Origin page cites both, and the site never says that it is the altitude of an Arokanu farm.
 - **Lots panel:** columns Lot, Altitude, Grade, Process, Price and the action, with "Example data" beside the heading. Below `lg`, each lot is a block with its name and price first and every value labeled.
 - **Altitude mark (lot):** a 64 px line, 52 px on phones, with a 3 px tick. **The scale runs from 1,300 m at the bottom to 1,850 m at the top**, not from sea level. Position from the bottom is `(altitude - 1300) / 550`: 82% for 1,750 m, 55% for 1,600 m and 18% for 1,400 m. The column name states the scale: "Altitude (scale 1,300–1,850 m)"; on phones it is written once above the lots. The mark is `aria-hidden`, because the altitude is always written beside it.
@@ -367,7 +370,7 @@ Made while writing this file, to fit the standards:
 
 10. "Current lots" (44 px) and "From cherry to green bean." (52 px) share one h2 size, 48 px. Lot names and steps share one h3 size.
 11. Spacing moves to the scale, as listed under Layout.
-12. The language switcher is hidden while English is the only language.
+12. The language switcher, hidden while English was the only language, appears with the other five (2026-12-25).
 13. Data labels on phones go from 14 to 16 px.
 
 ## Do's and don'ts
@@ -376,7 +379,7 @@ Made while writing this file, to fit the standards:
 
 - **Do** keep "Request a sample" as the only filled button in a section.
 - **Do** let a photo or an overlap mark the change of section.
-- **Do** write units and currency in full: 1,750 m, US$5.60/lb.
+- **Do** write units and currency in full, in the format of each language: 1,750 m and US$5.60/lb in English, 1.750 m and 5,60 US$/lb in German.
 
 ### Don't
 

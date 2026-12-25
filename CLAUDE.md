@@ -8,14 +8,15 @@ Arokanu Coffee, website of a fictional green coffee exporter (Kainantu, Papua Ne
 
 - Main goal: request a sample or a quote.
 - Audience: international buyers of green coffee, not café customers.
-- Languages: English at `/`. The structure is ready for a second language.
+- Languages: English at `/`, then German, Italian, French, Brazilian Portuguese and Japanese at `/de`, `/it`, `/fr`, `/pt` and `/ja`. English is the base: a changed text changes in the six dictionaries.
+- A component with `"use client"` never imports `src/i18n/locales.ts` or a dictionary: it receives its texts as props.
 - The site stays in preview (`noindex`), because the company does not exist.
 
 ## Stack
 
 As in `docs/stack.md` and `docs/architecture.md`. What differs from the standards:
 
-- The site has several pages. `src/config/pages.ts` lists them; the sitemap, the paths and the metadata follow from it. A new page needs an entry there, its title and description in the dictionary, and its `page.tsx`.
+- The site has several pages. `src/config/pages.ts` lists them; the sitemap, the paths and the metadata follow from it. A new page needs an entry there, its title and description in every dictionary, and its `page.tsx` in `app/(default)/` and in `app/[lang]/`.
 - The structured data is `Organization`, not `LocalBusiness`: an exporter has no shop to visit.
 - Lots and prices will live in `src/data/`, typed, and are always shown as example data.
 - The name "Arokanu Coffee" is never translated or explained.
