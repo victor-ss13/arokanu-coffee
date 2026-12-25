@@ -1,3 +1,5 @@
+@use "../../styles/mixins" as *;
+
 .meter {
   position: relative; // the line below is placed from here
   display: flex;
@@ -17,6 +19,11 @@
     width: var(--space-12);
     border: var(--hairline) solid var(--color-text);
     border-left: 0;
+
+    // Drawn once when the page opens, from the port up to the farms
+    @include motion-ok {
+      animation: draw-up var(--duration-draw) var(--ease-out) var(--duration-slow) backwards;
+    }
   }
 }
 
@@ -31,4 +38,15 @@
   font-family: var(--font-heading);
   font-size: var(--text-figure);
   line-height: 1.2;
+}
+
+// Cut off at the top: all of it at first, nothing at the end
+@keyframes draw-up {
+  from {
+    clip-path: inset(100% 0 0);
+  }
+
+  to {
+    clip-path: inset(0); // without this end, the line would jump instead of growing
+  }
 }

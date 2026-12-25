@@ -1,6 +1,7 @@
 @use "../../styles/mixins" as *;
 
 .mark {
+  view-timeline: --mark; // the tick climbs while the mark enters the screen
   position: relative; // the tick is placed from here
   display: block;
   width: var(--space-12);
@@ -22,5 +23,12 @@
     background: var(--color-accent);
     print-color-adjust: exact; // printed too, although it is a background
     transform: translateY(50%); // the middle of the tick is on the altitude
+    @include on-scroll(climb, entry 0%, cover 30%, --mark);
+  }
+}
+
+@keyframes climb {
+  from {
+    bottom: 0;
   }
 }
