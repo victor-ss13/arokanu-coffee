@@ -62,6 +62,9 @@
   --duration-fast: 200ms;
   --duration-base: 300ms;
   --duration-slow: 500ms;
+  --duration-draw: 1200ms; // the line of the hero meter
+  --duration-arrive: 900ms; // panels over a dark opening
+  --duration-settle: 2000ms; // the hero photo
   --stagger: 80ms;
   --ease-out: ease-out;
   --ease-emphasis: cubic-bezier(0.22, 1, 0.36, 1);

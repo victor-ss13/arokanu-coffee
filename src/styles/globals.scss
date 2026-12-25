@@ -15,6 +15,11 @@ html {
   html {
     scroll-behavior: smooth;
   }
+
+  // One page fades into the next
+  @view-transition {
+    navigation: auto;
+  }
 }
 
 // An open modal dialog stops the page behind it from scrolling
